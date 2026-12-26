@@ -4,7 +4,7 @@ A tool for ArcGIS Pro. You give it one land use layer. It draws the buildings, f
 
 ![Job heat map and pressure zones of San Francisco](docs/images/result_map.png)
 
-**Version 1.0.2.** [Download the tool with the San Francisco sample](https://github.com/eyadban7-png/functional-pressure-analyzer/releases/latest). Free to use when you name the author. Selling it or publishing it again needs permission: see the [licence](LICENSE.md).
+**Version 1.0.2.** [Download the tool with the San Francisco sample](https://eyadban7-png.github.io/functional-pressure-analyzer/). Free to use when you name the author. Selling it or publishing it again needs permission: see the [licence](LICENSE.md).
 
 Made by **Eyad Bandar Alsulami** · إياد بندر السلمي · [LinkedIn](https://www.linkedin.com/in/eyad-alsulami-782717363)
 
