@@ -1,0 +1,296 @@
+# Land use classes as laws, standards and city plans write them: language|use|names. "A/B" means that both are right.
+en|MIX_OFFICE/OFFICE/RETAIL|Downtown; Downtown Core; City Centre; Town Center; Urban Core; Regional Center; Activity Centre Zone; District Centre; Central Area
+en|OFFICE|Business Park; Office Park; Research & Development; Technology Park; Employment Center; Science Park
+en|INDUSTRY|Employment Areas; General Employment; Mixed Employment; Light Industrial; Flex Industrial; Mining
+en|LOGISTICS|Storage or distribution; Warehousing; Free Trade Zone
+en|RETAIL2/RETAIL|Local Centre; Neighborhood Center; Neighborhood Commercial; Highway Commercial; General Commercial; Local Shopping Centre
+en|MIX_HOME|Main Street; High Street; Transit Oriented Development; Urban Village; Old Town; Mixed Use Zone; Mixed Urban or Built-up Land
+en|COMMUNITY/PUBLIC|Public/Semi-Public; Public and Semi-public; Quasi-public; Institutional; Public Use Zone; Post Office; Military; Civic
+en|NONE|Rural Residential; Primary Production; Conservation; Farming Zone; Green Belt; Open Space; Right of Way; General Residential Zone; Manufactured Homes
+en|OTHER|Utilities; Infrastructure; Transportation
+en|NONE/UNKNOWN|Planned Unit Development; Built-up area; Urban; Special Purpose; Overlay; Continuous urban fabric; Discontinuous dense urban fabric; Isolated structures
+en|INDUSTRY/RETAIL/OFFICE/PUBLIC/MIX_OFFICE|Industrial, commercial, public, military and private units
+en|NONE|Other roads and associated land; Fast transit roads and associated land; Green urban areas; Land without current use; Construction sites; Arable land (annual crops); Pastures; Forests; Wetlands
+en|LEISURE|Sports and leisure facilities; Entertainment District
+en|LOGISTICS/OTHER|Port areas; Airports
+en|INDUSTRY/NONE|Mineral extraction and dump sites; Extractive
+nl|NONE|Agrarisch met waarden; Natuur; Tuin; Verkeer; Water; Wonen; Woongebied
+nl|INDUSTRY|Bedrijf; Bedrijventerrein
+nl|MIX_OFFICE/RETAIL|Centrum; Stadscentrum; Binnenstad
+nl|LEISURE|Cultuur en ontspanning; Recreatie; Sport
+nl|RETAIL|Detailhandel; Horeca
+nl|OFFICE|Dienstverlening; Kantoor
+nl|MIX_HOME|Gemengd
+nl|COMMUNITY/PUBLIC|Maatschappelijk
+de|NONE|Reines Wohngebiet; Allgemeines Wohngebiet; Kleinsiedlungsgebiet; Wohnbaufläche; Grünfläche; Verkehrsfläche; Fläche für die Landwirtschaft; Fläche für Wald; Wasserfläche; Friedhof; Straßenverkehr
+de|MIX_HOME|Mischgebiet; Urbanes Gebiet; Gemischte Baufläche; Fläche gemischter Nutzung; Altstadt
+de|MIX_OFFICE/OFFICE/RETAIL|Kerngebiet; Stadtzentrum; Innenstadt; Zentrumszone; Stadtmitte
+de|INDUSTRY|Gewerbegebiet; Industriegebiet; Gewerbliche Baufläche; Industrie- und Gewerbefläche; Bergbaubetrieb
+de|RETAIL/RETAIL2|Sondergebiet Einzelhandel; Nahversorgungszentrum; Ortszentrum
+de|COMMUNITY/PUBLIC|Fläche für den Gemeinbedarf; Gemeinbedarfsfläche
+de|OTHER|Versorgungsanlagen; Flugverkehr
+de|LEISURE|Sport-, Freizeit- und Erholungsfläche
+fr|NONE|Habitat individuel; Habitat collectif; Zone agricole; Zone naturelle; Espaces verts; Voirie; Forêts; Zone à urbaniser
+fr|INDUSTRY/OFFICE/RETAIL|Zone d'activités; Activités économiques
+fr|COMMUNITY/PUBLIC|Équipements; Équipements publics; Équipements collectifs
+fr|OFFICE|Bureaux; Activités tertiaires
+fr|MIX_OFFICE/OFFICE/RETAIL|Centre-ville; Centre urbain; Zone centrale; Hypercentre
+fr|MIX_HOME|Centre historique; Centre ancien; Vieille ville; Habitat et commerces; Zone mixte
+fr|INDUSTRY|Zone artisanale; Zone industrielle
+it|NONE|Residenziale; Residenziale di completamento; Verde pubblico; Viabilità; Parcheggi; Zona agricola; Aree boscate
+it|MIX_HOME|Centro storico; Zona mista
+it|OFFICE|Direzionale; Terziario direzionale
+it|RETAIL|Commerciale; Commercio al dettaglio
+it|INDUSTRY|Produttivo; Artigianale; Zona industriale; Insediamenti produttivi
+it|COMMUNITY/PUBLIC|Attrezzature e servizi; Servizi pubblici; Attrezzature di interesse comune
+it|HOTEL|Turistico-ricettivo; Alberghiero
+it|EDUCATION|Istruzione
+it|MIX_OFFICE/OFFICE/RETAIL|Centro città; Zona centrale
+es|NONE|Residencial; Espacios libres; Viario; Suelo no urbanizable; Zonas verdes; Áreas verdes
+es|MIX_OFFICE/OFFICE/RETAIL|Centro urbano; Zona centro; Centro de ciudad; Subcentro urbano; Área central; Centro
+es|MIX_HOME|Casco antiguo; Centro histórico; Corredor urbano; Uso mixto
+es|RETAIL2/RETAIL|Centro de barrio; Comercio de barrio; Comercio y servicios
+es|OFFICE/RETAIL|Terciario; Terciario oficinas
+es|COMMUNITY/PUBLIC|Dotacional; Equipamiento; Equipamiento comunitario; Equipamiento social
+es|INDUSTRY|Industria pesada; Parque industrial
+es|LOGISTICS|Logístico
+pt|NONE|Espaços verdes; Espaços habitacionais; Zona residencial; Espaços agrícolas; Zona rural; Sistema viário
+pt|MIX_OFFICE/OFFICE/RETAIL|Espaços centrais; Área central; Zona de centralidade; Centro da cidade
+pt|MIX_HOME|Centro histórico; Zona mista; Uso misto
+pt|INDUSTRY/OFFICE/RETAIL|Espaços de atividades económicas; Zona predominantemente industrial; Distrito industrial
+pt|COMMUNITY|Espaços de equipamentos
+pt|COMMUNITY/PUBLIC|Institucional; Equipamento público
+pt|HOTEL|Espaços turísticos
+pt|RETAIL|Corredor de comércio e serviços
+tr|NONE|Gelişme konut alanı; Yeşil alan; Otopark; Tarım alanı; Mezarlık; Ağaçlandırılacak alan
+tr|RETAIL|Ticaret alanı; Akaryakıt istasyonu; Pazar alanı
+tr|MIX_HOME|Ticaret + Konut; Ticaret ve konut
+tr|MIX_OFFICE/OFFICE/RETAIL|Merkezi iş alanı; Kent merkezi; Şehir merkezi
+tr|INDUSTRY|Küçük sanayi alanı; Organize sanayi bölgesi
+tr|LOGISTICS|Depolama alanı; Lojistik tesis alanı
+tr|EDUCATION|Eğitim tesisi; İlkokul alanı
+tr|HEALTH|Sağlık tesisi
+tr|WORSHIP|İbadet alanı
+tr|PUBLIC|Resmi kurum alanı; Belediye hizmet alanı; Askeri alan
+tr|COMMUNITY|Sosyal tesis alanı
+tr|LEISURE|Kültürel tesis alanı; Spor alanı
+tr|OTHER|Teknik altyapı alanı; Trafo alanı
+tr|HOTEL|Turizm tesis alanı
+zh|NONE|居住用地; 绿地与广场用地; 城市道路用地; 水域; 农林用地; 公园绿地; 防护绿地; 耕地; 林地; 空闲地
+zh|PUBLIC|行政办公用地
+zh|LEISURE|文化设施用地; 体育用地; 娱乐康体用地
+zh|EDUCATION|教育科研用地
+zh|HEALTH|医疗卫生用地
+zh|COMMUNITY|社会福利用地
+zh|RETAIL|商业服务业设施用地; 商业用地
+zh|OFFICE|商务用地; 商务金融用地
+zh|INDUSTRY|工业用地
+zh|LOGISTICS|物流仓储用地; 仓储用地
+zh|OTHER|公用设施用地; 交通枢纽用地
+zh|MIX_OFFICE/OFFICE/RETAIL|市中心; 城市中心区; 镇中心
+zh|MIX_HOME|商住混合用地; 商住用地; 老城区
+ja|NONE|第一種低層住居専用地域; 第二種中高層住居専用地域; 第一種住居地域; 準住居地域; 田園住居地域; 山林; 道路用地; 公園・緑地; 住宅用地; 共同住宅用地
+ja|RETAIL|近隣商業地域; 商業地域; 商業用地; 商業施設
+ja|INDUSTRY|準工業地域; 工業地域; 工業専用地域; 工業用地
+ja|OFFICE|業務施設; 業務用地
+ja|MIX_HOME|店舗等併用住宅
+ja|PUBLIC|官公庁施設
+ja|EDUCATION/COMMUNITY/HEALTH|文教厚生施設
+ja|LOGISTICS|運輸倉庫施設
+ja|OTHER|供給処理施設; 交通施設用地
+ja|HOTEL|宿泊施設
+ja|MIX_OFFICE/OFFICE/RETAIL|中心市街地; 都心部
+ko|NONE|제1종일반주거지역; 전용주거지역; 보전녹지지역; 자연녹지지역; 단독주택; 공동주택; 농림지역
+ko|RETAIL|중심상업지역; 일반상업지역; 근린상업지역; 판매시설; 제1종근린생활시설
+ko|INDUSTRY|전용공업지역; 일반공업지역; 준공업지역
+ko|OFFICE|업무시설
+ko|LOGISTICS|창고시설
+ko|HOTEL|숙박시설
+ko|HEALTH|의료시설
+ko|EDUCATION|교육연구시설
+ko|WORSHIP|종교시설
+ko|LEISURE|운동시설; 문화및집회시설; 위락시설
+ko|OTHER|발전시설; 운수시설
+ko|MIX_OFFICE/OFFICE/RETAIL|도심; 도심지
+ru|NONE|Зона застройки индивидуальными жилыми домами; Зона застройки многоэтажными жилыми домами; Зона сельскохозяйственного использования; Зона озеленённых территорий; Зона кладбищ
+ru|MIX_OFFICE/OFFICE/RETAIL/COMMUNITY|Общественно-деловая зона; Зона делового, общественного и коммерческого назначения; Центр города
+ru|INDUSTRY|Производственная зона; Промышленная зона
+ru|LOGISTICS|Коммунально-складская зона
+ru|OTHER|Зона транспортной инфраструктуры; Зона инженерной инфраструктуры
+ru|EDUCATION|Зона объектов образования
+ru|HEALTH|Зона объектов здравоохранения
+ru|WORSHIP|Религиозное использование
+ru|MIX_HOME|Старый город; Исторический центр
+uk|NONE|Житлова забудова; Землі сільськогосподарського призначення
+uk|RETAIL|Землі комерційного використання
+uk|MIX_OFFICE/OFFICE/RETAIL|Центр міста
+id|NONE|Perumahan kepadatan tinggi; Ruang Terbuka Hijau; Pertanian; Sawah; Badan air; Badan jalan; Hutan lindung
+id|RETAIL|Perdagangan dan Jasa
+id|OFFICE|Perkantoran
+id|INDUSTRY|Kawasan peruntukan industri
+id|LOGISTICS|Pergudangan
+id|MIX_HOME|Campuran perumahan dan perdagangan
+id|HOTEL|Pariwisata
+id|PUBLIC|Pertahanan dan keamanan
+id|WORSHIP|Peribadatan
+id|COMMUNITY/PUBLIC|Sarana pelayanan umum
+id|MIX_OFFICE/OFFICE/RETAIL|Pusat kota
+ms|RETAIL/OFFICE|Perniagaan
+ms|NONE|Kediaman; Kawasan lapang
+ms|INDUSTRY|Perindustrian
+ms|COMMUNITY/PUBLIC|Kemudahan masyarakat
+ms|OTHER|Pengangkutan; Infrastruktur dan utiliti
+ms|MIX_OFFICE/OFFICE/RETAIL|Pusat bandar
+vi|NONE|Đất ở tại đô thị; Đất trồng lúa; Đất rừng sản xuất; Đất giao thông; Đất nghĩa trang; Đất chưa sử dụng
+vi|RETAIL|Đất thương mại, dịch vụ
+vi|INDUSTRY|Đất khu công nghiệp; Đất cơ sở sản xuất phi nông nghiệp
+vi|PUBLIC|Đất xây dựng trụ sở cơ quan; Đất quốc phòng
+vi|EDUCATION|Đất cơ sở giáo dục và đào tạo
+vi|HEALTH|Đất cơ sở y tế
+vi|WORSHIP|Đất cơ sở tôn giáo
+vi|MIX_OFFICE/OFFICE/RETAIL|Trung tâm thành phố
+th|NONE|ที่ดินประเภทอยู่อาศัยหนาแน่นน้อย; ที่ดินประเภทอยู่อาศัยหนาแน่นมาก; ที่ดินประเภทชนบทและเกษตรกรรม
+th|RETAIL|ที่ดินประเภทพาณิชยกรรม
+th|INDUSTRY|ที่ดินประเภทอุตสาหกรรม
+th|LOGISTICS|ที่ดินประเภทคลังสินค้า
+th|PUBLIC|ที่ดินประเภทสถาบันราชการ
+th|EDUCATION|สถาบันการศึกษา
+th|MIX_OFFICE/OFFICE/RETAIL|ใจกลางเมือง
+fa|NONE|مسکونی تراکم متوسط; فضای سبز; باغ; کشاورزی; معابر; بایر; پارکینگ
+fa|RETAIL|تجاری
+fa|OFFICE|اداری
+fa|MIX_HOME|تجاری مسکونی; مختلط; بافت تاریخی
+fa|MIX_OFFICE/OFFICE/RETAIL|تجاری اداری; مرکز شهر
+fa|EDUCATION|آموزشی
+fa|HEALTH|بهداشتی درمانی
+fa|LEISURE|ورزشی; فرهنگی; تفریحی
+fa|INDUSTRY|کارگاهی
+fa|LOGISTICS|انبارداری
+fa|OTHER|تأسیسات و تجهیزات شهری; حمل و نقل
+fa|PUBLIC|نظامی; انتظامی
+fa|HOTEL|جهانگردی و پذیرایی
+fa|RETAIL2/RETAIL|مرکز محله
+ur|NONE|رہائشی; زرعی; قبرستان
+ur|RETAIL|تجارتی
+ur|INDUSTRY|صنعتی
+ur|EDUCATION|تعلیمی
+ur|PUBLIC|سرکاری
+ur|MIX_OFFICE/OFFICE/RETAIL|شہر کا مرکز
+ar|MIX_OFFICE/OFFICE/RETAIL|وسط المدينة; المنطقة المركزية; محور تجاري رئيسي; محور رئيسي; مركز حضري; مركز المدينة
+ar|RETAIL2/RETAIL|مركز الحي; مركز محلي; محطة محروقات
+ar|MIX_HOME|المدينة القديمة
+ar|LOGISTICS|المنطقة الحرة
+ar|COMMUNITY/PUBLIC|خدمات; خدمات بريدية; كتابة عدل
+ar|LEISURE|مكتبة
+ar|HOTEL|شاليهات
+ar|HEALTH|مختبر; هلال أحمر
+he|NONE|מגורים; שטח ציבורי פתוח; דרך מוצעת; קרקע חקלאית; חניון
+he|RETAIL|מסחר
+he|OFFICE/INDUSTRY|משרדים; תעסוקה
+he|INDUSTRY|תעשייה קלה
+he|MIX_HOME|מגורים ומסחר; עירוני מעורב; העיר העתיקה
+he|MIX_OFFICE/OFFICE/RETAIL|מסחר ומשרדים; מסחר ותעסוקה; מרכז העיר
+he|COMMUNITY/PUBLIC|מבנים ומוסדות ציבור
+he|HOTEL|מלונאות
+he|OTHER|מתקנים הנדסיים
+he|LEISURE|ספורט ונופש
+sv|NONE|Bostäder; Natur; Parkering
+sv|MIX_OFFICE/OFFICE/RETAIL|Stadskärna; Centrumverksamhet
+sv|RETAIL|Handel; Drivmedel
+sv|INDUSTRY/OFFICE|Industri; Verksamheter
+sv|HEALTH|Vård
+sv|OTHER|Tekniska anläggningar
+sv|HOTEL|Tillfällig vistelse
+sv|LOGISTICS|Lager
+no|NONE|Boligbebyggelse; Fritidsbebyggelse; Grønnstruktur; Veg
+no|MIX_OFFICE/OFFICE/RETAIL|Sentrumsformål; Bysentrum
+no|RETAIL|Forretning; Kjøpesenter
+no|INDUSTRY/OFFICE/RETAIL|Næringsbebyggelse
+no|COMMUNITY/PUBLIC|Offentlig eller privat tjenesteyting
+no|LEISURE|Idrettsanlegg
+da|NONE|Boligområde; Sommerhusområde; Landområde
+da|MIX_HOME|Blandet bolig og erhverv
+da|INDUSTRY/OFFICE|Erhvervsområde
+da|MIX_OFFICE/OFFICE/RETAIL|Centerområde; Bymidte
+da|LEISURE/NONE|Rekreativt område
+da|COMMUNITY|Område til offentlige formål
+da|OTHER|Tekniske anlæg
+fi|NONE|Asuinkerrostalojen korttelialue; Virkistysalue; Maa- ja metsätalousalue
+fi|MIX_OFFICE/OFFICE/RETAIL|Keskustatoimintojen alue; Keskusta
+fi|RETAIL|Liikerakennusten korttelialue
+fi|OFFICE|Toimistorakennusten korttelialue
+fi|INDUSTRY|Teollisuusrakennusten korttelialue
+fi|INDUSTRY/OFFICE|Työpaikka-alue
+fi|COMMUNITY/PUBLIC/OFFICE|Palvelujen ja hallinnon alue
+fi|LOGISTICS|Varastoalue
+pl|NONE|Tereny zabudowy mieszkaniowej jednorodzinnej; Zabudowa mieszkaniowa wielorodzinna; Tereny rolnicze; Lasy; Tereny zieleni urządzonej; Drogi publiczne; Cmentarz
+pl|RETAIL/OFFICE/COMMUNITY|Tereny zabudowy usługowej
+pl|INDUSTRY/LOGISTICS|Tereny obiektów produkcyjnych, składów i magazynów
+pl|OTHER|Infrastruktura techniczna
+pl|EDUCATION|Usługi oświaty
+pl|HEALTH|Usługi zdrowia
+pl|WORSHIP|Usługi kultu religijnego
+pl|RETAIL|Handel wielkopowierzchniowy
+pl|MIX_OFFICE/OFFICE/RETAIL/MIX_HOME|Zabudowa śródmiejska; Centrum miasta; Śródmieście
+pl|LEISURE|Sport i rekreacja
+cs|NONE|Plochy bydlení; Bydlení v rodinných domech; Veřejná prostranství; Plochy zemědělské; Plochy lesní
+cs|MIX_HOME|Plochy smíšené obytné; Historické jádro
+cs|COMMUNITY/PUBLIC|Plochy občanského vybavení; Občanská vybavenost
+cs|INDUSTRY/LOGISTICS|Plochy výroby a skladování
+cs|OTHER|Technická infrastruktura
+cs|MIX_OFFICE/OFFICE/RETAIL|Centrum města
+sk|NONE|Obytné územie
+sk|MIX_HOME|Zmiešané územie
+sk|INDUSTRY|Výrobné územie
+sk|MIX_OFFICE/OFFICE/RETAIL|Centrum mesta
+hu|NONE|Nagyvárosias lakóterület; Kertvárosias lakóterület; Zöldterület; Erdőterület; Mezőgazdasági terület
+hu|MIX_HOME/MIX_OFFICE|Településközponti vegyes terület
+hu|RETAIL|Kereskedelmi, szolgáltató terület
+hu|INDUSTRY|Ipari terület
+hu|MIX_OFFICE/OFFICE/RETAIL|Városközpont; Belváros
+ro|MIX_OFFICE/OFFICE/RETAIL|Zona centrală; Centrul orașului
+ro|NONE|Locuințe individuale; Locuințe colective; Spații verzi
+ro|COMMUNITY/PUBLIC/OFFICE|Instituții publice și servicii
+ro|INDUSTRY|Unități industriale
+ro|MIX_HOME|Zona mixtă; Centrul istoric
+bg|NONE|Жилищна зона; Озеленени площи
+bg|MIX_HOME|Смесена многофункционална зона
+bg|INDUSTRY|Производствена зона
+bg|COMMUNITY/PUBLIC|Зона за обществено обслужване
+bg|MIX_OFFICE/OFFICE/RETAIL|Градски център
+hr|NONE|Stambena namjena; Zelene površine
+hr|OFFICE/RETAIL|Poslovna namjena
+hr|INDUSTRY|Gospodarska namjena
+hr|MIX_HOME|Mješovita namjena
+hr|COMMUNITY/PUBLIC|Javna i društvena namjena
+hr|HOTEL|Ugostiteljsko-turistička namjena
+hr|LEISURE|Sportsko-rekreacijska namjena
+hr|MIX_OFFICE/OFFICE/RETAIL|Centar grada
+sr|NONE|Становање; Зелене површине
+sr|MIX_OFFICE/OFFICE/RETAIL|Центар града
+sl|NONE|Območja stanovanj; Kmetijska zemljišča
+sl|MIX_OFFICE/OFFICE/RETAIL|Območja centralnih dejavnosti; Mestno središče
+sl|INDUSTRY|Površine za industrijo
+el|NONE|Αμιγής κατοικία; Γενική κατοικία; Ελεύθεροι χώροι
+el|MIX_OFFICE/OFFICE/RETAIL/MIX_HOME|Πολεοδομικό κέντρο; Κέντρο πόλης
+el|COMMUNITY/PUBLIC|Κοινωφελείς εγκαταστάσεις
+el|INDUSTRY|Βιομηχανία; Βιοτεχνία
+el|EDUCATION|Εκπαίδευση
+el|HOTEL/LEISURE|Τουρισμός - αναψυχή
+hi|NONE|आवासीय; कृषि
+hi|RETAIL|वाणिज्यिक
+hi|INDUSTRY|औद्योगिक
+hi|COMMUNITY/PUBLIC|सार्वजनिक एवं अर्द्ध सार्वजनिक
+hi|MIX_HOME|मिश्रित उपयोग
+hi|MIX_OFFICE/OFFICE/RETAIL|शहर का केंद्र
+bn|NONE|আবাসিক; কৃষি
+bn|RETAIL|বাণিজ্যিক
+bn|INDUSTRY|শিল্প
+bn|MIX_HOME|মিশ্র ব্যবহার
+bn|MIX_OFFICE/OFFICE/RETAIL|শহরের কেন্দ্র
+sw|NONE|Makazi; Kilimo
+sw|RETAIL|Biashara
+sw|INDUSTRY|Viwanda
+sw|MIX_HOME|Makazi na biashara
+sw|COMMUNITY/PUBLIC|Huduma za jamii
+sw|MIX_OFFICE/OFFICE/RETAIL|Katikati ya jiji

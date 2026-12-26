@@ -1,0 +1,65 @@
+# Known uses beside words that say nothing about the use (zone, area, land for, building), and detailed activities.
+# Lines: language|use|names
+en|RETAIL|proposed retail; Clothing store; Food truck area; Shoe repair; Restaurant building; Food & Beverage zone; Hair salon premises; Truck stop; Tailor
+en|RETAIL2|Local commercial area; Local centre
+en|OFFICE|existing office buildings; Law firm; Tax law; Radio station; Film production; Real estate office; Insurance company; Architects; Office land use
+en|INDUSTRY|Vehicle assembly plant; Food processing; Gravel pit; Chemical plant; Petroleum; Pharmaceuticals; Auto repair; land for factory
+en|LOGISTICS|Truck terminal; Courier; Warehouse district; Self storage facility
+en|HEALTH|Pathology; Drug treatment center; Physiotherapy; Veterinary clinic; hospital grounds; Site for clinic
+en|EDUCATION|Child care center; planned school site; University land; Driving school
+en|HOTEL|Hospitality; Hospitality use; Hospitality zone; Hotel area; RV park area
+en|LEISURE|Self service cinema building; Yoga studio; Sports ground; Bowling alley; Aquarium
+en|PUBLIC|Presidential palace; Town council; Legislative assembly; Naval base; Police building; Postal services
+en|COMMUNITY|Non-governmental organization; Child protection services; Labor union
+en|OTHER|Electricity distribution; Desalination plant; Water treatment; Recycling center; Water facility; Solar farm area; Power distribution
+en|NONE|Transitional area; Wildlife sanctuary; Mobile home park; Rental housing; Buildings under construction; Vacant commercial land; Wasteland; residential zone
+ar|RETAIL|منطقة مطاعم; مبنى محلات; أدوات صحية; عقاقير وصيدلية; مغسلة ملابس; تموينات; عطور; قطع غيار سيارات; خياط; نشاط تجاري
+ar|RETAIL2|تجاري محلي; منطقة تجارية محلية; مركز الحي
+ar|OFFICE|عقارات; مكتب سفر وسياحة; محاماة; الغرفة التجارية; مبنى مكاتب; أرض بنك; دعاية وإعلان; مقاولات; تأمين
+ar|INDUSTRY|ميكانيكا سيارات; سمكرة ودهان; منطقة ورش; أراضي صناعية; ألمنيوم; خرسانة جاهزة
+ar|LOGISTICS|نقل عفش; منطقة مستودعات; ساحة حاويات; نقليات
+ar|HEALTH|مبنى مستوصف; غسيل كلى; مركز أشعة; عيادة بيطرية; تمريض; موقع مستشفى
+ar|EDUCATION|مركز ضيافة أطفال; مبنى مدرسة; أرض جامعة; مدرسة قيادة; ابتدائية بنات
+ar|LEISURE|ملعب بلدي; صالة بولينج; جيم; قاعة أفراح; منطقة ترفيهية
+ar|PUBLIC|القاعدة البحرية; القصر الملكي; رئاسة الوزراء; الضمان الاجتماعي; مبنى حكومي; منطقة عسكرية
+ar|OTHER|محطة شحن سيارات كهربائية; خزانات مياه; إعادة تدوير; محول كهرباء
+ar|NONE|أرض معروضة للبيع; منازل متنقلة; تشجير وتجميل; منطقة سكنية; أرض فضاء; مباني سكنية; سكن ممرضات
+es|OFFICE|Zona de oficinas; edificio de oficinas; uso oficinas
+es|RETAIL|zona de comercio; suelo comercial; Zona comercial
+fr|OFFICE|Zone de bureaux; immeuble de bureaux
+fr|INDUSTRY|terrain industriel; zone d'usines
+pt|HEALTH|zona hospitalar; área de hospital
+it|EDUCATION|zona scuola; edificio scolastico; area per scuole
+de|EDUCATION|Schulgelände; Fläche für Schule
+de|HEALTH|Klinikgelände; Gebiet für Krankenhaus
+de|LEISURE|Sportnutzung; Sportfläche
+nl|OFFICE|kantoorgebouwen; terrein voor kantoor
+sv|INDUSTRY|industriområde; område för industri
+da|RETAIL|butiksområde; område til butikker
+fi|INDUSTRY|teollisuusalue; tehdas alue
+pl|INDUSTRY|teren przemysłowy; tereny fabryki
+cs|EDUCATION|plocha školy; plochy škola
+hu|OFFICE|iroda terület; irodaépület
+ro|RETAIL|zonă magazine; teren comerț
+el|EDUCATION|ζώνη σχολείο; κτίριο σχολείο
+ru|OFFICE|зона офисы; здание офисы
+ru|INDUSTRY|территория завод; земли промышленности
+uk|HEALTH|територія лікарня; будівля лікарня
+bg|EDUCATION|терен училище; сграда училище
+tr|HEALTH|hastane alanı; hastane binası
+tr|OFFICE|ofis alanları; ofis binası
+fa|EDUCATION|کاربری مدرسه; زمین مدرسه
+ur|EDUCATION|سکول زون; سکول عمارت
+he|OFFICE|אזור משרדים; מבנה משרדים
+hi|EDUCATION|विद्यालय भूमि; स्कूल क्षेत्र
+bn|HEALTH|হাসপাতাল এলাকা; হাসপাতাল ভবন
+id|INDUSTRY|kawasan pabrik; lahan pabrik
+id|OFFICE|area kantor; bangunan kantor
+ms|LOGISTICS|kawasan gudang; tanah gudang
+vi|EDUCATION|đất trường học; khu trường học
+th|EDUCATION|ที่ดินโรงเรียน; พื้นที่โรงเรียน
+zh|HEALTH|医院用地; 医院建筑; 医院区
+zh|OFFICE|办公楼用地; 写字楼区
+ja|EDUCATION|学校用地; 学校施設
+ko|HEALTH|병원 지역; 병원시설; 병원용지
+sw|EDUCATION|eneo la shule; ardhi ya shule

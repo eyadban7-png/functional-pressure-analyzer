@@ -1,0 +1,19 @@
+﻿code,name,parts
+OFFICE,Offices,OFFICE:all
+RETAIL,Shops and food,RETAIL:all
+RETAIL2,Local shops (two lower floors),RETAIL:two
+MIX_HOME,"Mixed: shops below, homes above",RETAIL:ground
+MIX_OFFICE,"Mixed: shops below, offices above",RETAIL:ground;OFFICE:above
+MIX_HALF,"Mixed: half homes, half offices",OFFICE:half
+HOTEL,Hotels,HOTEL:all
+INDUSTRY,Factories and workshops,INDUSTRY:all
+LOGISTICS,Warehouses and ports,LOGISTICS:all
+LEISURE,"Culture, sport and leisure",LEISURE:all
+PUBLIC,Government,PUBLIC:all
+EDUCATION,Education,EDUCATION:all
+HEALTH,Health,HEALTH:all
+WORSHIP,Places of worship,WORSHIP:all
+COMMUNITY,Community services,COMMUNITY:all
+OTHER,Transport and utilities,OTHER:all
+NONE,"No jobs (homes, open land, roads)",
+UNKNOWN,Not known (left out),

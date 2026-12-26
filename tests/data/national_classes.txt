@@ -1,0 +1,307 @@
+# Classes of national and city standards that many layers use: language|use|names. "A/B" means that both are right.
+# United Kingdom (NLUD), United States (LBCS), India (URDPFI), New South Wales and Victoria
+en|NONE|Agriculture and fisheries; Forestry; Vacant and derelict; Residential; R2 Low Density Residential; C1 National Parks and Nature Reserves; W1 Natural Waterways; Neighbourhood Residential Zone; Green Wedge Zone; Primary Residential Zone; Unplanned/Informal Residential Zone; Cremation and Burial Grounds; Parks & Gardens Public Open Spaces; Rural Settlements; Poultry and Dairy Farming; Water bodies; Nature conservation; Grazing native vegetation; Railways; Construction site
+en|INDUSTRY|Minerals; Industry and business; Mining and extraction establishments; E4 General Industrial; Industrial 1 Zone; Service and Light Industry; Extensive and Heavy Industry; Special Industrial Zone Hazardous; Brick Kiln and Extractive Areas; Manufacturing and industrial
+en|LEISURE|Recreation and leisure; Arts, entertainment, and recreation; RE2 Private Recreation; Playgrounds/Stadium/Sports Complex
+en|LEISURE/NONE|RE1 Public Recreation; Public Park and Recreation Zone
+en|OTHER|Transport; Utilities and infrastructure; Transportation, communication, information, and utilities; SP2 Infrastructure; Transport Zone; Utilities and Services; Transport and communication; Waste treatment and disposal; Airport
+en|COMMUNITY/PUBLIC|Community services; Defence; Government/Semi Government/Public Offices
+en|RETAIL|Retail; General sales or services; Commercial 1 Zone; Retail Shopping Zone; E2 Commercial Centre
+en|RETAIL/OFFICE/MIX_OFFICE|General Business and Commercial District/Centers; Capital City Zone; Activity Centre Zone; Central Business District
+en|RETAIL2|E1 Local Centre
+en|MIX_HOME|MU1 Mixed Use
+en|LOGISTICS|Wholesale, Godowns, Warehousing/Regulated Markets; Sea Ports and Dockyards; Bus Depots/Truck Terminals and Freight Complexes
+en|INDUSTRY/LOGISTICS/RETAIL|Manufacturing and wholesale trade
+en|EDUCATION|Educational and Research
+en|HEALTH|Medical and Health
+en|WORSHIP/COMMUNITY/LEISURE|Social Cultural and Religious
+en|HOTEL|SP3 Tourist
+# Brazil (São Paulo), Portugal
+pt|NONE|Residencial horizontal baixo padrão; Residencial vertical médio/alto padrão; Garagens; Terrenos vagos; Habitação unifamiliar; Rede rodoviária; Espaços florestais; Chácaras; Reflorestamento; Terreno sem uso
+pt|RETAIL|Comércio e serviços; Comércio de alimentação; Comércio atacadista
+pt|INDUSTRY|Indústria e armazéns
+pt|MIX_HOME|Residencial e comércio/serviços
+pt|COMMUNITY/PUBLIC|Equipamentos públicos; Uso institucional
+pt|EDUCATION|Escolas; Equipamentos de ensino
+pt|UNKNOWN/NONE|Outros; Sem predominância; Uso não identificado
+# Mexico, Argentina, Colombia, Chile, Spain
+es|NONE|Habitacional; Habitacional rural; Espacios abiertos; Áreas verdes; Baldío; En construcción; Estacionamiento; Sitio eriazo; Forestal; Agropecuario; Parqueaderos; Vialidades; Casa habitación; Propiedad horizontal residencial; Suelo urbanizable; Red viaria; Vivienda colectiva; Vivienda en altura
+es|MIX_HOME|Habitacional con comercio; Habitacional mixto; Residencial con comercio en planta baja
+es|MIX_HALF|Habitacional con oficinas
+es|RETAIL|Comercio puntual; Corredor comercial; Centro comercial; Comercio; Comercio minorista; Grandes superficies comerciales
+es|RETAIL/HOTEL/LEISURE|Ocio y hostelería
+es|RETAIL2/RETAIL|Centro de barrio
+es|OFFICE|Oficina; Oficinas y consultorios; Terciario de oficinas
+es|INDUSTRY|Industria; Minería; Taller mecánico; Agroindustrial
+es|LOGISTICS|Depósito; Bodega y almacenaje; Bodega de almacenamiento
+es|COMMUNITY/PUBLIC|Equipamiento; Dotacional; Edificio público; Administración pública y defensa; Dotacional público
+es|COMMUNITY/PUBLIC/OTHER|Servicios urbanos básicos
+es|EDUCATION|Educación y cultura; Equipamiento escolar
+es|HEALTH|Salud; Sanidad y beneficencia; Equipamiento sanitario
+es|WORSHIP|Culto
+es|LEISURE|Deporte y recreación; Espectáculos; Equipamiento deportivo; Cultural
+es|HOTEL|Hotel, motel; Alojamiento temporal
+es|OTHER|Transporte y telecomunicaciones; Infraestructuras de transporte; Servicios técnicos
+# France (MOS)
+fr|NONE|Habitat continu bas; Habitat collectif discontinu; Parcs ou jardins; Chantiers; Voies ferrées; Cours d'eau; Parkings de surface; Habitat individuel; Bois ou forêts; Terres labourées; Terrains vacants; Emprises ferroviaires
+fr|RETAIL|Commerces; Grandes surfaces alimentaires; Stations-service; Centres commerciaux
+fr|OFFICE|Bureaux
+fr|LEISURE|Sports (construits); Cinémas; Équipements sportifs couverts
+fr|EDUCATION|Établissements d'enseignement; Enseignement secondaire
+fr|HEALTH|Hôpitaux, cliniques; Équipements de santé
+fr|LOGISTICS|Entrepôts logistiques; Transport et logistique
+fr|PUBLIC/COMMUNITY/OFFICE|Administrations, organismes; Équipements locaux d'administration
+fr|WORSHIP|Lieux de culte
+fr|INDUSTRY/MIX_HOME|Activités en tissu urbain mixte
+fr|INDUSTRY|Industries; Grandes emprises d'activités
+fr|OTHER|Production d'électricité; Assainissement; Installations aéroportuaires
+# Germany (ALKIS, building uses)
+de|NONE|Wohnbaufläche; Straßenverkehr; Weg; Platz; Landwirtschaft; Wald; Gehölz; Heide; Moor; Fließgewässer; Stehendes Gewässer; Unland, vegetationslose Fläche; Wohnhaus; Garage; Reihenhaus; Gartenland
+de|INDUSTRY|Industrie- und Gewerbefläche; Tagebau, Grube, Steinbruch; Industrie und Gewerbe; Produktionsgebäude
+de|RETAIL|Handel und Dienstleistung; Kaufhaus; Einkaufszentrum; Gebäude für Handel und Dienstleistungen; Laden
+de|MIX_HOME|Fläche gemischter Nutzung; Gebäude für Wohnen und Handel; Wohngebäude mit Handel und Dienstleistungen
+de|OTHER/NONE|Bahnverkehr
+de|OTHER|Versorgungsanlage; Entsorgung; Umspannstation; Bahnhofsgebäude
+de|PUBLIC/COMMUNITY|Fläche besonderer funktionaler Prägung; Gebäude für öffentliche Zwecke; Verwaltung; Öffentliche Verwaltung
+de|OFFICE|Bürogebäude; Büro und Verwaltung
+de|EDUCATION|Bildung und Forschung; Allgemeinbildende Schule; Kinderkrippe, Kindergarten, Kindertagesstätte
+de|HEALTH|Gesundheit und Kur; Heilanstalt, Pflegeanstalt, Pflegestation
+de|WORSHIP|Religiöse Einrichtung
+de|LEISURE|Sportanlage; Freizeitanlage; Kulturelle Zwecke
+de|HOTEL|Beherbergung; Hotel, Motel, Pension
+# Netherlands (BAG, CBS)
+nl|NONE|woonfunctie; Woonterrein; Wegverkeersterrein; Spoorterrein; Begraafplaats; Bouwterrein; Park en plantsoen; Volkstuin; Overig agrarisch terrein; Bos; Terrein voor glastuinbouw
+nl|RETAIL|winkelfunctie; Terrein voor detailhandel en horeca
+nl|OFFICE|kantoorfunctie
+nl|INDUSTRY|industriefunctie; Bedrijventerrein
+nl|HOTEL|logiesfunctie
+nl|LEISURE/COMMUNITY|bijeenkomstfunctie
+nl|HEALTH|gezondheidszorgfunctie
+nl|EDUCATION|onderwijsfunctie
+nl|LEISURE|sportfunctie; Sportterrein; Dagrecreatief terrein
+nl|PUBLIC|celfunctie
+nl|PUBLIC/COMMUNITY|Terrein voor openbare voorzieningen; Terrein voor sociaal-culturele voorzieningen
+nl|UNKNOWN/NONE|overige gebruiksfunctie
+nl|OTHER|Vliegveld; Stortplaats
+# Russia
+ru|NONE|Малоэтажная многоквартирная жилая застройка; Блокированная жилая застройка; Хранение автотранспорта; Водные объекты; Ведение огородничества; Ведение садоводства; Запас; Ритуальная деятельность; Для индивидуального жилищного строительства; Растениеводство; Улично-дорожная сеть
+ru|RETAIL|Объекты торговли; Рынки; Магазины; Общественное питание; Бытовое обслуживание; Объекты дорожного сервиса
+ru|OFFICE|Деловое управление; Банковская и страховая деятельность; Предпринимательство
+ru|PUBLIC|Общественное управление; Обеспечение обороны и безопасности; Государственное управление
+ru|COMMUNITY|Социальное обслуживание
+ru|EDUCATION|Образование и просвещение; Дошкольное, начальное и среднее общее образование
+ru|EDUCATION/OFFICE|Обеспечение научной деятельности
+ru|HEALTH|Здравоохранение; Ветеринарное обслуживание; Амбулаторно-поликлиническое обслуживание
+ru|LEISURE|Культурное развитие; Развлечения; Спорт; Отдых (рекреация)
+ru|HOTEL|Гостиничное обслуживание; Туристическое обслуживание
+ru|INDUSTRY|Производственная деятельность; Недропользование; Тяжелая промышленность; Легкая промышленность; Пищевая промышленность
+ru|LOGISTICS|Склады
+ru|OTHER|Коммунальное обслуживание; Энергетика; Связь; Транспорт
+ru|LEISURE/RETAIL|Выставочно-ярмарочная деятельность
+# China, Taiwan
+zh|NONE|耕地; 园地; 草地; 住宅用地; 城镇住宅用地; 农村宅基地; 公园与绿地; 殡葬用地; 铁路用地; 公路用地; 城镇村道路用地; 河流水面; 盐田; 住宅區; 農業區; 保護區; 公園用地; 綠地用地; 停車場用地; 道路用地; 二类居住用地; 设施农用地
+zh|RETAIL|商服用地; 零售商业用地; 批发市场用地; 餐饮用地; 其他商服用地; 商業區; 市場用地; 加油站用地
+zh|OFFICE|商务金融用地
+zh|INDUSTRY|采矿用地; 工業區; 二类工业用地; 工矿仓储用地
+zh|HOTEL|旅馆用地
+zh|LEISURE|娱乐用地; 体育用地; 文化设施用地
+zh|PUBLIC|机关团体用地; 军事设施用地; 使领馆用地; 行政區; 機關用地; 监教场所用地
+zh|PUBLIC/COMMUNITY|公共管理与公共服务用地
+zh|EDUCATION|教育用地; 科研用地; 文教區; 學校用地; 高等院校用地
+zh|HEALTH|医疗卫生用地; 医院用地
+zh|COMMUNITY|社会福利用地
+zh|WORSHIP|宗教用地
+zh|OTHER/NONE|轨道交通用地
+zh|OTHER|公用设施用地; 机场用地; 交通服务场站用地
+zh|LOGISTICS|港口码头用地; 仓储用地; 物流仓储用地
+zh|UNKNOWN/NONE|其他土地; 特殊用地
+# Japan
+ja|NONE|住宅; 共同住宅; 農林漁業用施設; 宅地; 水面; 山林; 道路用地; 畑
+ja|OFFICE|業務施設
+ja|RETAIL|商業施設; 商業系用途複合施設; 専用店舗施設
+ja|HOTEL|宿泊施設
+ja|MIX_HOME|店舗等併用住宅; 店舗等併用共同住宅
+ja|INDUSTRY|工場; 重工業施設; 軽工業施設
+ja|INDUSTRY/MIX_HOME/NONE|作業所併用住宅
+ja|PUBLIC|官公庁施設; 防衛施設
+ja|EDUCATION/HEALTH/COMMUNITY|文教厚生施設
+ja|LOGISTICS|運輸倉庫施設
+ja|OTHER|供給処理施設
+ja|LEISURE|遊戯施設; 娯楽施設; スポーツ施設
+ja|UNKNOWN|その他; 不明
+# Korea
+ko|NONE|단독주택; 공동주택; 동식물관련시설; 묘지관련시설; 대지; 임야
+ko|RETAIL|제2종근린생활시설; 판매시설
+ko|LEISURE|문화및집회시설; 운동시설; 위락시설; 관광휴게시설
+ko|WORSHIP|종교시설
+ko|OTHER|운수시설; 방송통신시설; 발전시설; 자원순환관련시설
+ko|HEALTH|의료시설
+ko|EDUCATION|교육연구시설
+ko|HEALTH/COMMUNITY|노유자시설
+ko|EDUCATION/LEISURE/COMMUNITY/HOTEL|수련시설
+ko|OFFICE|업무시설
+ko|HOTEL|숙박시설
+ko|INDUSTRY|공장; 자동차관련시설
+ko|LOGISTICS|창고시설; 위험물저장및처리시설
+ko|PUBLIC|교정및군사시설
+ko|WORSHIP/COMMUNITY/OTHER/NONE|장례시설
+# Sweden, Denmark, Norway, Finland
+sv|NONE|Odling och djurhållning; Gata; Torg; Begravning; Allmän plats; Bostadsändamål; Fritidshus
+sv|EDUCATION|Skola; Skolverksamhet
+sv|LEISURE|Idrott; Besöksanläggningar
+sv|PUBLIC|Kriminalvård
+sv|PUBLIC/COMMUNITY|Samhällsservice
+sv|LOGISTICS|Hamn; Lagerverksamhet
+sv|OTHER|Trafik; Flygtrafik; Transformatorstation
+sv|OFFICE|Kontorsändamål
+sv|MIX_HOME|Bostäder och centrum
+da|NONE|Fritliggende enfamiliehus; Række-, kæde- eller dobbelthus; Etageboligbygning; Landzone; Grønt område
+da|RETAIL|Butiksområde; Detailhandel; Butik
+da|OFFICE|Kontorbygning; Kontor og administration
+da|INDUSTRY|Industri og håndværk; Tung industri; Værksted
+da|LOGISTICS|Lager; Lager og logistik
+da|EDUCATION|Skole; Undervisning og forskning
+da|HEALTH|Sygehus; Hospital og lignende
+da|HOTEL|Hotel; Hotel og overnatning
+no|NONE|Frittliggende småhusbebyggelse; Blokkbebyggelse; Landbruksområde; Friområde; Kjøreveg; Gang- og sykkelveg
+no|OFFICE|Kontor; Kontor og tjenesteyting
+no|INDUSTRY|Industri; Industri og lager; Steinbrudd og masseuttak
+no|MIX_HOME|Bolig og forretning
+no|MIX_HOME/MIX_HALF|Bolig, forretning og kontor
+no|EDUCATION|Skole; Barnehage; Undervisning
+no|HOTEL|Hotell og overnatting
+fi|NONE|Erillispientalojen korttelialue; Lähivirkistysalue; Autopaikkojen korttelialue; Katualue; Suojaviheralue
+fi|OFFICE/RETAIL/MIX_OFFICE|Liike- ja toimistorakennusten korttelialue
+fi|PUBLIC/COMMUNITY|Yleisten rakennusten korttelialue; Julkisten palvelujen alue
+fi|INDUSTRY/LOGISTICS|Teollisuus- ja varastorakennusten korttelialue
+fi|OTHER|Yhdyskuntateknisen huollon alue; Rautatiealue
+fi|EDUCATION|Opetustoimintaa palvelevien rakennusten korttelialue
+# Poland, Czechia
+pl|NONE|Zabudowa jednorodzinna; Drogi dojazdowe; Zieleń parkowa; Wody powierzchniowe; Zabudowa zagrodowa; Teren zieleni naturalnej; Garaże i parkingi; Tereny leśne
+pl|RETAIL|Usługi handlu i gastronomii; Tereny usług komercyjnych; Targowisko
+pl|MIX_HOME|Zabudowa mieszkaniowo-usługowa; Tereny zabudowy mieszkaniowej z usługami
+pl|INDUSTRY|Zabudowa przemysłowa; Tereny produkcyjne; Rzemiosło
+pl|LOGISTICS|Bazy, składy i magazyny
+pl|PUBLIC/COMMUNITY|Usługi administracji; Usługi publiczne
+pl|PUBLIC/COMMUNITY/UNKNOWN/NONE|Tereny zamknięte
+pl|EDUCATION|Szkolnictwo wyższe; Oświata i wychowanie
+pl|HEALTH|Ochrona zdrowia i opieka społeczna
+pl|HOTEL|Usługi turystyki i hotelarstwa
+pl|OTHER|Elektroenergetyka; Gospodarka odpadami; Komunikacja kolejowa
+cs|NONE|Plochy veřejných prostranství; Vodní plochy; Rodinná rekreace; Zeleň; Plochy vodní a vodohospodářské
+cs|NONE/OTHER|Plochy dopravní infrastruktury silniční
+cs|RETAIL|Komerční zařízení; Obchod a služby; Maloobchod
+cs|INDUSTRY|Lehký průmysl; Plochy těžby nerostů; Průmyslová výroba; Těžký průmysl
+cs|LEISURE|Tělovýchova a sport; Kultura
+cs|MIX_HOME|Smíšené obytné městské
+# Italy
+it|NONE|Tessuto residenziale discontinuo; Aree verdi urbane; Reti stradali; Zone boscate; Edilizia residenziale; Verde privato; Zone agricole; Corsi d'acqua
+it|INDUSTRY|Aree industriali; Aree estrattive; Insediamenti artigianali; Attività produttive
+it|RETAIL|Aree commerciali; Grandi strutture di vendita; Pubblici esercizi
+it|OFFICE|Terziario; Attività direzionali
+it|COMMUNITY/PUBLIC|Attrezzature collettive; Uffici pubblici; Servizi di interesse generale; Pubblica amministrazione
+it|EDUCATION|Attrezzature scolastiche; Istruzione superiore
+it|HEALTH|Attrezzature sanitarie; Strutture sanitarie
+it|WORSHIP|Attrezzature religiose; Edifici di culto
+it|LEISURE|Aree sportive; Attrezzature sportive; Attività ricreative e culturali
+it|HOTEL|Attività ricettive; Strutture turistiche
+it|LOGISTICS|Depositi e magazzini; Logistica
+it|MIX_HOME|Residenziale misto; Tessuto misto residenziale e commerciale
+it|OTHER|Impianti tecnologici
+it|OTHER/NONE|Aree ferroviarie
+# Turkey
+tr|NONE|Yerleşik konut alanı; Ağaçlık alan; Rekreasyon ve yeşil alan; Yaya yolu; Konut; Tarımsal niteliği korunacak alan; Bağ ve bahçe
+tr|RETAIL|Toptan ticaret alanı; Akaryakıt ve LPG istasyonu; Ticaret; Günübirlik ticaret
+tr|INDUSTRY|Sanayi alanı; Sanayi tesis alanı; Maden sahası
+tr|PUBLIC|Kamu hizmet alanı; Resmi kurum; Kaymakamlık binası
+tr|EDUCATION|Ortaokul alanı; Yükseköğretim alanı; Kreş alanı
+tr|HEALTH|Hastane alanı; Aile sağlık merkezi
+tr|MIX_HOME|Konut + ticaret; Ticaret-konut alanı
+tr|MIX_HALF/MIX_OFFICE/HOTEL/RETAIL|Turizm-ticaret alanı
+tr|LOGISTICS|Lojistik bölge; Liman alanı
+tr|OTHER|Enerji üretim alanı; Demiryolu istasyonu
+# Arab cities
+ar|NONE|سكن نموذجي; سكن استثماري; إسكان قومي; إسكان اقتصادي; إسكان متوسط; مناطق خضراء; أراضي زراعية; اسطبلات; مساكن شعبية; سكني كثافة عالية; سكني منخفض الكثافة; حرم طريق; مجرى سيل; منطقة مفتوحة; ساحلي; مواقف عامة; سكن خاص; فلل متلاصقة
+ar|RETAIL|تجاري مركزي; تجاري عام; محلات بيع بالتجزئة; مركز تسوق; بيع بالجملة; مراكز تجارية; خدمات تجارية; سوق شعبي
+ar|MIX_HOME|سكني تجاري مختلط; استعمال مختلط; سكن مع محلات
+ar|MIX_OFFICE/OFFICE/RETAIL|مركز أعمال; تجاري ومكاتب; مركز رئيسي للمدينة; أعمال ومال
+ar|OFFICE|مكتبي; إداري; مكاتب
+ar|INDUSTRY|حرفي; قسائم صناعية; صناعي خفيف; ورش سيارات; صناعي وورش; صناعات غذائية
+ar|LOGISTICS|مخازن; تخزين ومستودعات; مناطق لوجستية
+ar|PUBLIC/COMMUNITY|خدمات محلية; خدمات حكومية; خدمات أمنية; خدمات اجتماعية; مباني حكومية; دوائر حكومية; استعمال عام
+ar|EDUCATION|تعليمي; مدارس حكومية; خدمات تعليمية; حرم جامعي
+ar|HEALTH|صحي; خدمات صحية; مركز صحي أولي
+ar|WORSHIP|ديني; خدمات دينية
+ar|LEISURE|ثقافي; رياضي; ترفيهي; نادي اجتماعي; خدمات رياضية وترفيهية
+ar|HOTEL|سياحي; فندقي; إيواء سياحي; منشآت سياحية
+ar|OTHER|بنية تحتية; خدمات إقليمية; مرافق ونقل; محطات خدمية; طاقة وكهرباء
+# Iran
+fa|NONE|مسکونی; مسکونی تراکم کم; مزروعی; رودخانه; اراضی بایر; شبکه معابر; پارک و فضای سبز; زراعی
+fa|RETAIL|تجاری محله ای; تجاری شهری; تجاری و خدماتی; عمده فروشی
+fa|OFFICE|اداری و خدماتی; دفاتر
+fa|PUBLIC|اداری انتظامی; دولتی
+fa|EDUCATION|آموزش عالی; آموزشی و تحقیقاتی
+fa|HEALTH|درمانی; بهداشتی
+fa|WORSHIP|مذهبی
+fa|LEISURE/HOTEL|تفریحی گردشگری
+fa|LEISURE| فرهنگی هنری
+fa|INDUSTRY|صنعتی; صنعتی کارگاهی
+fa|MIX_HOME|مختلط تجاری مسکونی
+fa|OTHER|تأسیسات شهری; پایانه مسافربری
+# Indonesia, Vietnam, Thailand
+id|NONE|Perumahan kepadatan rendah; Permukiman; Hutan produksi; Perkebunan; Sempadan sungai; Tegalan; Kawasan lindung; Tanaman pangan
+id|RETAIL|Perdagangan dan jasa skala kota; Pasar; Pertokoan
+id|OFFICE|Perkantoran swasta
+id|PUBLIC|Pemerintahan; Kantor pemerintah
+id|INDUSTRY|Industri; Industri dan pergudangan; Pertambangan
+id|EDUCATION|Pendidikan; Sarana pendidikan
+id|HEALTH|Kesehatan; Sarana kesehatan
+id|LEISURE|Olahraga; Rekreasi; Sarana olahraga
+id|OTHER|Transportasi; Pembangkit tenaga listrik; Terminal
+id|MIX_HOME|Zona campuran
+id|COMMUNITY|Sosial budaya
+vi|NONE|Đất ở; Đất ở nông thôn; Đất trồng cây hàng năm; Đất nuôi trồng thủy sản; Đất sông suối; Đất cây xanh; Đất rừng phòng hộ
+vi|RETAIL|Đất chợ; Đất thương mại dịch vụ; Trung tâm thương mại
+vi|INDUSTRY|Đất cụm công nghiệp; Đất sản xuất kinh doanh; Đất khai thác khoáng sản
+vi|PUBLIC|Đất an ninh; Đất trụ sở cơ quan
+vi|LEISURE|Đất cơ sở thể dục thể thao; Đất cơ sở văn hóa
+vi|OTHER|Đất công trình năng lượng; Đất bãi thải, xử lý chất thải
+vi|MIX_HOME|Đất hỗn hợp
+th|NONE|ที่อยู่อาศัยหนาแน่นปานกลาง; เกษตรกรรม; พื้นที่ป่าไม้; แหล่งน้ำ
+th|NONE/LEISURE|ที่โล่งเพื่อนันทนาการและการรักษาคุณภาพสิ่งแวดล้อม
+th|RETAIL|พาณิชยกรรม; ย่านการค้า
+th|RETAIL/MIX_HOME|พาณิชยกรรมและที่อยู่อาศัยหนาแน่นมาก
+th|INDUSTRY|อุตสาหกรรม; อุตสาหกรรมและคลังสินค้า
+th|EDUCATION|สถาบันการศึกษา
+th|WORSHIP|สถาบันศาสนา
+th|PUBLIC/COMMUNITY|สถาบันราชการ การสาธารณูปโภคและสาธารณูปการ
+# Greece, Hungary, Romania, Ukraine, Israel
+el|NONE|Κατοικία; Αγροτική γη; Κοινόχρηστοι χώροι; Δάσος; Χώροι πρασίνου
+el|RETAIL|Εμπόριο; Εμπορικά καταστήματα; Χονδρικό εμπόριο; Εστίαση
+el|OFFICE|Γραφεία; Γραφεία και τράπεζες
+el|LEISURE|Αθλητικές εγκαταστάσεις; Πολιτιστικές εγκαταστάσεις
+el|HEALTH|Υγεία; Περίθαλψη
+el|PUBLIC|Διοίκηση
+hu|NONE|Falusias lakóterület; Vízgazdálkodási terület; Üdülőházas terület; Kertes mezőgazdasági terület
+hu|NONE/OTHER|Közlekedési terület
+hu|INDUSTRY|Gazdasági terület; Egyéb ipari terület
+hu|RETAIL|Kereskedelem; Nagykereskedelem
+hu|EDUCATION|Oktatási intézmény
+hu|HEALTH|Egészségügyi intézmény
+ro|NONE|Zonă rezidențială; Terenuri agricole; Păduri; Zonă de locuit
+ro|NONE/OTHER|Căi de comunicație rutieră
+ro|RETAIL|Comerț; Comerț și servicii
+ro|INDUSTRY|Zonă industrială; Activități productive
+ro|PUBLIC/COMMUNITY|Administrație publică; Instituții de interes public
+ro|OTHER|Gospodărie comunală; Echipare tehnico-edilitară
+uk|NONE|Землі житлової забудови; Землі лісогосподарського призначення; Землі водного фонду; Для ведення особистого селянського господарства; Садибна забудова
+uk|RETAIL|Для будівництва та обслуговування будівель торгівлі; Заклади громадського харчування
+uk|INDUSTRY|Землі промисловості; Виробнича зона
+uk|OTHER|Землі транспорту; Землі зв'язку
+uk|EDUCATION|Для будівництва та обслуговування будівель закладів освіти
+he|NONE|מגורים א; מגורים ב; שצ"פ; דרך קיימת; שטח חקלאי; יער; שביל; שמורת טבע
+he|RETAIL|אזור מסחרי; מרכז מסחרי
+he|INDUSTRY|אזור תעשייה; תעשייה ומלאכה
+he|COMMUNITY/PUBLIC|שטח למבני ציבור; שב"צ
+he|OTHER|מתקן הנדסי; תחבורה; תחנת רכבת
+he|HOTEL|תיירות; אכסון מלונאי

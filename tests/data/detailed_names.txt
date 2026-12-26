@@ -1,0 +1,293 @@
+# Detailed land use names, the way city layers and building lists write them: language|use|names. "A/B" means that both are right.
+en|NONE|One & Two Family Buildings; Multi-Family Walk-Up Buildings; Multi-Family Elevator Buildings; Parking Facilities; Open Space & Outdoor Recreation; Vacant Land; Single-Family Detached; Rail ROW; Roadway; Row Crops, Grains, Grazing; Trail or Greenway; Non-Public Open Space; Vacant Residential Land; Under Construction; Freeways and Major Roads; Park-and-Ride Lots; Student Accommodation; House/Townhouse; Dwellinghouses; Beach Area; Village Type Development; Country Park; Waterbody; Senior Living Apartments; Nurseries, Greenhouses, Orchards
+en|MIX_HOME|Mixed Residential & Commercial Buildings; Urban Mix with Residential Component; Commercial & Residential; Residential with Commercial at 1st Storey; Shophouse; Live/Work; Apartments over Shops
+en|OFFICE/MIX_OFFICE/RETAIL|Commercial & Office Buildings; Offices with Ground Floor Retail; Retail/Office
+en|OFFICE|Business Park; Banks and Financial Institutions; Corporate Headquarters; Professional Services; Call Center; Coworking Space
+en|INDUSTRY|Industrial & Manufacturing; Manufacturing/Processing; General Industrial <100,000 sq. ft.; Manufacturing, Assembly, and Industrial Services; B2 General industrial; Auto Repair; Workshop; Packing Houses and Grain Elevators; Slaughterhouse; Printing Works
+en|LOGISTICS|Warehousing/Distribution; Wholesaling and Warehousing; Commercial Storage; Self Storage; B8 Storage or distribution; Open Storage; Cold Storage; Truck Terminal; Container Yard
+en|OTHER|Transportation & Utility; Utilities/Waste; Electrical Power Facilities; Aircraft Transportation; Mass Rapid Transit; Transport Facilities; Bus Terminal; Sewage Treatment Plant; Data Center
+en|PUBLIC/COMMUNITY|Public Facilities & Institutions; Government Administration and Services; Prison and Correctional Facilities; Police and Sheriff Stations; Fire Stations; Civic & Community Institution; Embassy; Town Hall; Government, Institution or Community
+en|RETAIL|Regional and Community Retail Centers; Single Large-Site Retail; Regional Shopping Center; Modern Strip Development; Retail - Showroom; Restaurants and cafes; Food and Beverage; Gas Station; Supermarket; Car Dealership; Vehicle Service Station; Pharmacy; Night Market; Hawker Centre; Food Court; Bakery; Beauty Salon
+en|HOTEL|Hotel/Motel; Hotels and Motels; C1 Hotels; Commercial Accommodation; Serviced Apartments Hotel; Resort
+en|HEALTH|Medical Facilities; Major Medical Health Care Facilities; Hospital/Clinic; Health & Medical Care; Nursing Home; Dental Clinic
+en|EDUCATION|Educational Facilities; Educational/Research; Pre-Schools/Day Care Centers; Trade Schools and Professional Training Facilities; Educational Institution; Kindergarten; University Campus
+en|WORSHIP|Religious Facilities; Place of Worship; Churches
+en|WORSHIP/EDUCATION|Mosque and Religious School
+en|LEISURE|Cultural/Entertainment; Commercial Recreation; Sports & Recreation; Performances, Conferences, Ceremonies; Assembly and leisure; Golf Courses; Cinema; Gym; Museum; Theme Park; Wedding Hall
+en|UNKNOWN/NONE|Reserve Site; Other Specified Uses; Special Use; White; Comprehensive Development Area; Sui generis; Common Area; No Data
+ar|NONE|سكني استثماري; سكني خاص; عمارة سكنية; فيلا; دوبلكس; مجمع سكني; سكن عمال; سكن طلاب; إسكان; أرض فضاء; أرض خام; تحت الإنشاء; مواقف سيارات; منتزه; حديقة عامة; مزرعة; مقبرة; وادي; ممر مشاة; ميدان; ارتداد; منطقة خضراء; شارع; بيت شعبي; شقق سكنية; ملحق سكني; أرض زراعية; جبل; شاطئ
+ar|RETAIL|مجمع تجاري; معارض سيارات; محطة وقود; مطعم; مقهى; سوبرماركت; مخبز; صيدلية; مشغل نسائي; حلاق; مغسلة ملابس; أغذية ومشروبات; تجاري أغذية ومشروبات; محلات تجارية; سوق خضار; سوق مركزي; بقالة; تجاري تجزئة; هايبر ماركت; معرض أثاث; تجاري استثماري; محل جوالات; سوق الذهب; مطاعم ومقاهي
+ar|OFFICE|مكتب عقاري; بنك; مكاتب إدارية; شركة; مكتب محاماة; مكاتب خاصة; مبنى مكاتب; برج مكاتب; مقر رئيسي لشركة
+ar|MIX_HOME|سكني تجاري; تجاري سكني; محلات أسفلها وشقق أعلاها; متعدد الاستخدامات; مختلط
+ar|MIX_OFFICE/OFFICE/RETAIL|تجاري إداري; تجاري مكتبي; مكاتب ومحلات
+ar|INDUSTRY|ورشة سيارات; مصنع; مصنع بلك; ورش صناعية; صناعات خفيفة; صناعات ثقيلة; منطقة صناعية; مسلخ; محطة خرسانة; منجرة; حدادة
+ar|LOGISTICS|مستودع أدوية; مستودعات; خدمات لوجستية; مخازن تبريد; ميناء; ساحة حاويات
+ar|PUBLIC/COMMUNITY|مركز شرطة; دفاع مدني; مبنى بلدية; محكمة; إمارة; جوازات; خدمات عامة; سفارة; سجن; مبنى حكومي; وزارة; جمعية خيرية; دار أيتام
+ar|EDUCATION|مدرسة خاصة; روضة أطفال; مدرسة بنات; جامعة; كلية تقنية; معهد تدريب; حضانة; مدرسة ابتدائية; تحفيظ قرآن; مدارس أهلية
+ar|HEALTH|عيادة; مستوصف; مستشفى خاص; مركز رعاية أولية; مركز أسنان; مجمع عيادات; مركز طبي; عيادة بيطرية
+ar|WORSHIP|مساجد; جامع; مصلى عيد; مسجد محلي; كنيسة
+ar|LEISURE|قاعة أفراح; صالة رياضية; نادي رياضي; سينما; متحف; مدينة ملاهي; مسرح; مركز ثقافي; قصر أفراح; قاعة مؤتمرات
+ar|LEISURE/HOTEL|استراحة
+ar|HOTEL|فندق; شقق مفروشة; شقق فندقية; منتجع; نزل; وحدات سكنية مفروشة
+ar|OTHER/PUBLIC/COMMUNITY|مرافق عامة
+ar|OTHER/NONE|خزان مياه
+ar|OTHER|محطة كهرباء; محطة تحلية; برج اتصالات; محطة قطار; مطار; محطة حافلات; محطة معالجة
+ar|UNKNOWN/NONE|أخرى; غير محدد; منطقة خاصة; قطعة رقم 5; غير معروف
+fr|RETAIL|Alimentation et boissons; Restaurants et cafés; Station-service; Concession automobile; Boulangerie; Grande surface; Marché couvert; Salon de coiffure
+fr|NONE|Maisons individuelles; Immeubles d'habitation; Logements sociaux; Terrain à bâtir; Parc de stationnement; Jardins familiaux; Résidence étudiante; Voie ferrée; Vergers
+fr|OFFICE|Immeuble de bureaux; Banques et assurances; Siège social
+fr|INDUSTRY|Usine; Atelier de réparation automobile; Industrie lourde; Industrie légère; Abattoir
+fr|LOGISTICS|Entrepôt; Plate-forme logistique; Entrepôts frigorifiques
+fr|MIX_HOME|Logements et commerces; Immeuble mixte habitation et commerce
+fr|PUBLIC/COMMUNITY|Hôtel de ville; Mairie; Gendarmerie; Caserne de pompiers; Tribunal; Prison
+fr|EDUCATION|Lycée; Crèche; École maternelle; Université
+fr|HEALTH/COMMUNITY|Maison de retraite
+fr|HEALTH|Hôpital; Cabinet médical; Clinique vétérinaire
+fr|WORSHIP|Église; Mosquée
+fr|LEISURE/COMMUNITY|Salle des fêtes
+fr|LEISURE|Gymnase; Musée; Piscine municipale; Parc d'attractions
+fr|HOTEL|Hôtel; Auberge de jeunesse
+fr|OTHER|Gare routière; Station d'épuration; Aéroport; Déchetterie
+es|RETAIL|Alimentos y bebidas; Restaurantes y cafeterías; Gasolinera; Supermercado; Tienda de abarrotes; Mercado municipal; Farmacia; Concesionario de automóviles; Panadería
+es|NONE|Viviendas unifamiliares; Edificio de apartamentos; Vivienda de interés social; Terreno en construcción; Aparcamiento; Parque urbano; Cementerio; Cultivos; Vías férreas; Residencia de estudiantes
+es|OFFICE|Edificio de oficinas; Bancos y servicios financieros; Notaría
+es|INDUSTRY|Fábrica; Taller mecánico; Industria ligera; Matadero; Imprenta
+es|LOGISTICS|Bodega de almacenamiento; Centro de distribución; Almacén frigorífico; Terminal de carga
+es|MIX_HOME|Vivienda con comercio; Habitacional mixto; Vivienda y comercio
+es|PUBLIC/COMMUNITY|Ayuntamiento; Comisaría de policía; Estación de bomberos; Juzgado; Cárcel; Centro comunitario
+es|EDUCATION|Escuela primaria; Jardín de infancia; Universidad; Guardería
+es|HEALTH/COMMUNITY|Residencia de ancianos
+es|HEALTH|Hospital general; Clínica dental
+es|WORSHIP|Iglesia; Templo; Capilla
+es|LEISURE/COMMUNITY|Salón de eventos
+es|LEISURE|Gimnasio; Estadio; Museo; Cine; Club deportivo
+es|HOTEL|Hotel; Hostal; Alojamiento turístico
+es|OTHER|Terminal de autobuses; Subestación eléctrica; Aeropuerto; Planta de tratamiento de agua
+pt|RETAIL|Alimentos e bebidas; Posto de gasolina; Supermercado; Restaurante; Padaria; Loja de roupas; Shopping center
+pt|NONE|Residencial unifamiliar; Residencial multifamiliar; Condomínio residencial; Terreno vazio; Estacionamento; Praça; Mata; Área de preservação permanente
+pt|OFFICE|Escritórios; Edifício de escritórios; Banco
+pt|INDUSTRY|Fábrica; Oficina mecânica; Indústria pesada
+pt|LOGISTICS|Armazém; Galpão; Centro de distribuição
+pt|PUBLIC/COMMUNITY|Prefeitura; Delegacia de polícia; Quartel; Assistência social
+pt|EDUCATION|Escola; Creche; Faculdade
+pt|HEALTH|Posto de saúde; Hospital; Clínica médica
+pt|WORSHIP|Igreja
+pt|LEISURE|Ginásio de esportes; Clube; Teatro
+pt|MIX_HOME|Residencial e comercial; Residencial com comércio no térreo
+de|RETAIL|Lebensmittel und Getränke; Tankstelle; Supermarkt; Gaststätte; Autohaus; Bäckerei; Möbelhaus; Einzelhandel
+de|NONE|Einfamilienhaus; Mehrfamilienhaus; Wohnheim; Baulücke; Parkplatz; Tiefgarage; Kleingärten; Spielplatz; Bahngelände; Ackerland
+de|OFFICE|Bürogebäude; Banken und Versicherungen
+de|INDUSTRY|Fabrik; Werkstatt; Autowerkstatt; Druckerei; Schlachthof
+de|LOGISTICS|Lagerhalle; Spedition; Kühlhaus; Logistikzentrum
+de|MIX_HOME|Wohn- und Geschäftshaus; Wohnen und Gewerbe
+de|PUBLIC/COMMUNITY|Rathaus; Polizei; Feuerwehr; Gericht; Kaserne; Bürgerhaus
+de|EDUCATION|Grundschule; Kindertagesstätte; Hochschule
+de|HEALTH|Krankenhaus; Arztpraxis; Pflegeheim
+de|WORSHIP|Kirche; Moschee
+de|LEISURE|Sporthalle; Freibad; Kino; Theater
+de|HOTEL|Hotel; Jugendherberge; Ferienwohnung
+de|OTHER|Busbahnhof; Kläranlage; Umspannwerk; Flughafen
+it|RETAIL|Alimentari e bevande; Distributore di carburante; Ristorante; Negozi; Supermercato; Concessionaria auto
+it|NONE|Case unifamiliari; Condominio; Terreno edificabile; Parcheggio pubblico; Seminativo; Vigneto; Giardino pubblico
+it|OFFICE|Uffici; Banche e assicurazioni; Studi professionali
+it|INDUSTRY|Fabbrica; Officina; Capannone industriale
+it|LOGISTICS|Magazzino; Deposito merci
+it|PUBLIC/COMMUNITY|Municipio; Carabinieri; Vigili del fuoco; Tribunale
+it|EDUCATION|Scuola elementare; Asilo nido; Università
+it|HEALTH|Ospedale; Casa di riposo; Ambulatorio
+it|LEISURE|Palestra; Impianti sportivi; Cinema; Museo
+tr|RETAIL|Yiyecek ve içecek; Restoran; Market; Alışveriş merkezi; Eczane; Fırın; Oto galeri; Lokanta
+tr|NONE|Apartman; Müstakil konut; Boş arsa; Park; Çocuk parkı; Yol; Mera; Zeytinlik; Otopark alanı; Öğrenci yurdu
+tr|OFFICE|Ofis; Banka; İş hanı
+tr|INDUSTRY|Fabrika; Oto tamirhanesi; İmalathane; Mezbaha
+tr|LOGISTICS|Depo; Antrepo; Soğuk hava deposu
+tr|MIX_HOME|Konut altı ticaret; Karma kullanım
+tr|PUBLIC|Belediye; Emniyet müdürlüğü; İtfaiye; Adliye; Kaymakamlık
+tr|EDUCATION|Lise; Anaokulu; Üniversite; Kreş
+tr|HEALTH|Hastane; Aile sağlığı merkezi; Poliklinik
+tr|WORSHIP|Cami; Mescit
+tr|LEISURE|Spor salonu; Stadyum; Düğün salonu; Müze; Sinema
+tr|HOTEL|Otel; Pansiyon
+tr|OTHER|Otogar; Havalimanı; Arıtma tesisi
+fa|RETAIL|رستوران; پمپ بنزین; سوپرمارکت; مغازه; نانوایی; بازار; مواد غذایی و نوشیدنی; مجتمع تجاری
+fa|NONE|آپارتمان مسکونی; زمین خالی; پارک; زمین بایر; گورستان; باغ میوه; خیابان
+fa|OFFICE|بانک; دفتر کار; شرکت
+fa|INDUSTRY|کارخانه; تعمیرگاه خودرو; صنایع سنگین
+fa|LOGISTICS|انبار; سردخانه
+fa|PUBLIC|شهرداری; کلانتری; دادگاه; آتش نشانی
+fa|EDUCATION|دبستان; دانشگاه; مهد کودک; دبیرستان
+fa|HEALTH|بیمارستان; درمانگاه; داروخانه و درمانگاه
+fa|WORSHIP|مسجد; حسینیه
+fa|LEISURE|باشگاه ورزشی; سینما; موزه; تالار عروسی
+fa|HOTEL|هتل; مهمانپذیر
+fa|OTHER|ترمینال اتوبوس; فرودگاه; پست برق
+ur|RETAIL|دکان; ریسٹورنٹ; بازار; پٹرول پمپ
+ur|NONE|مکان; خالی پلاٹ; پارک; فلیٹ
+ur|HEALTH|ہسپتال; کلینک
+ur|EDUCATION|سکول; یونیورسٹی
+ur|WORSHIP|مسجد
+ur|OFFICE|دفتر; بینک
+ru|RETAIL|Продукты питания и напитки; Ресторан; Магазины; АЗС; Супермаркет; Рынок; Аптека; Автосалон
+ru|NONE|Многоквартирный дом; Индивидуальная жилая застройка; Дачи; Гаражи; Парк; Лес; Пустырь; Автостоянка; Общежитие; Кладбище
+ru|OFFICE|Офисное здание; Банк; Бизнес-центр
+ru|INDUSTRY|Завод; Фабрика; Автосервис; Тяжёлая промышленность; Мясокомбинат
+ru|LOGISTICS|Склад; Логистический центр; Овощная база
+ru|PUBLIC|Администрация города; Отделение полиции; Пожарная часть; Суд
+ru|EDUCATION|Школа; Детский сад; Институт
+ru|HEALTH|Больница; Поликлиника; Стоматология
+ru|WORSHIP|Церковь; Мечеть
+ru|LEISURE|Спортзал; Дом культуры; Кинотеатр; Стадион
+ru|HOTEL|Гостиница; Хостел
+ru|OTHER|Автовокзал; Котельная; Аэропорт; Подстанция
+zh|RETAIL|餐饮用地; 食品饮料店; 加油站; 超市; 餐厅; 购物中心; 菜市场; 汽车销售店; 便利店
+zh|NONE|高层住宅; 别墅; 空地; 停车场; 公园; 农田; 学生宿舍; 在建工地; 河流
+zh|OFFICE|写字楼; 银行; 办公楼
+zh|INDUSTRY|工厂; 汽车修理厂; 一类工业用地; 屠宰场
+zh|LOGISTICS|仓库; 物流园区; 冷库
+zh|PUBLIC|市政府; 派出所; 消防站; 法院
+zh|EDUCATION|小学; 幼儿园; 大学; 中小学用地
+zh|HEALTH|医院; 诊所; 养老院
+zh|WORSHIP|寺庙; 教堂; 宗教设施用地
+zh|LEISURE|体育馆; 电影院; 博物馆; 游乐园
+zh|HOTEL|酒店; 旅馆用地
+zh|OTHER|公交总站; 污水处理厂; 机场; 变电站
+ja|RETAIL|飲食店; ガソリンスタンド; スーパーマーケット; 百貨店; コンビニ; 食料品店
+ja|NONE|戸建住宅; マンション; 空き地; 駐車場; 公園; 田; 畑; 学生寮
+ja|OFFICE|事務所; 銀行; オフィスビル
+ja|INDUSTRY|工場; 自動車修理工場; 印刷所
+ja|LOGISTICS|倉庫; 物流センター
+ja|PUBLIC|市役所; 警察署; 消防署; 裁判所
+ja|EDUCATION|小学校; 保育園; 大学
+ja|HEALTH|病院; 診療所; 老人ホーム
+ja|WORSHIP|神社; 寺院; 教会
+ja|LEISURE|体育館; 映画館; 美術館; パチンコ店
+ja|HOTEL|ホテル; 旅館
+ko|RETAIL|음식점; 주유소; 대형마트; 편의점; 시장; 식품점
+ko|NONE|아파트; 다세대주택; 나대지; 주차장; 공원; 논; 밭; 기숙사
+ko|OFFICE|사무실; 은행; 오피스텔 업무용
+ko|INDUSTRY|공장; 자동차정비소; 인쇄소
+ko|LOGISTICS|창고; 물류센터
+ko|PUBLIC|시청; 경찰서; 소방서; 법원
+ko|EDUCATION|초등학교; 어린이집; 대학교
+ko|HEALTH|병원; 의원; 요양원
+ko|WORSHIP|교회; 사찰
+ko|LEISURE|체육관; 영화관; 박물관
+ko|HOTEL|호텔; 여관
+hi|RETAIL|दुकान; रेस्टोरेंट; पेट्रोल पंप; खाद्य और पेय; बाजार
+hi|NONE|मकान; खाली भूमि; पार्क; पार्किंग; खेत
+hi|EDUCATION|विद्यालय; विश्वविद्यालय
+hi|HEALTH|अस्पताल; क्लिनिक
+hi|WORSHIP|मंदिर; मस्जिद
+hi|INDUSTRY|कारखाना
+hi|OFFICE|कार्यालय; बैंक
+bn|RETAIL|দোকান; রেস্তোরাঁ; বাজার
+bn|NONE|বাড়ি; খালি জমি; পার্ক
+bn|EDUCATION|বিদ্যালয়; বিশ্ববিদ্যালয়
+bn|HEALTH|হাসপাতাল
+id|RETAIL|Rumah makan; Toko; Pasar tradisional; SPBU; Pusat perbelanjaan; Makanan dan minuman; Minimarket
+id|NONE|Rumah tinggal; Rumah susun; Tanah kosong; Taman kota; Kebun; Pemakaman; Asrama mahasiswa
+id|OFFICE|Kantor swasta; Bank
+id|INDUSTRY|Pabrik; Bengkel; Industri kecil
+id|LOGISTICS|Gudang; Pelabuhan
+id|PUBLIC|Kantor kelurahan; Kantor polisi; Balai kota
+id|EDUCATION|Sekolah dasar; Universitas; Taman kanak-kanak
+id|HEALTH|Rumah sakit; Puskesmas; Klinik
+id|WORSHIP|Masjid; Gereja; Pura
+id|LEISURE|Lapangan olahraga; Bioskop; Gedung serbaguna
+id|HOTEL|Hotel; Penginapan
+vi|RETAIL|Nhà hàng; Siêu thị; Cửa hàng; Chợ; Trạm xăng; Thực phẩm và đồ uống
+vi|NONE|Nhà ở riêng lẻ; Chung cư; Đất trống; Công viên; Bãi đỗ xe; Đất nông nghiệp
+vi|OFFICE|Văn phòng; Ngân hàng
+vi|INDUSTRY|Nhà máy; Xưởng sản xuất
+vi|LOGISTICS|Kho hàng; Kho bãi
+vi|EDUCATION|Trường học; Trường mầm non; Đại học
+vi|HEALTH|Bệnh viện; Phòng khám
+vi|HOTEL|Khách sạn; Nhà nghỉ
+th|RETAIL|ร้านอาหาร; ตลาด; ร้านค้า; ปั๊มน้ำมัน; ห้างสรรพสินค้า; อาหารและเครื่องดื่ม
+th|NONE|บ้านเดี่ยว; อาคารชุด; ที่ดินว่างเปล่า; สวนสาธารณะ; ที่จอดรถ; นาข้าว
+th|OFFICE|สำนักงาน; ธนาคาร
+th|INDUSTRY|โรงงาน
+th|LOGISTICS|โกดัง
+th|EDUCATION|โรงเรียน; มหาวิทยาลัย
+th|HEALTH|โรงพยาบาล; คลินิก
+th|WORSHIP|วัด; มัสยิด
+th|HOTEL|โรงแรม
+pl|RETAIL|Żywność i napoje; Restauracja; Sklep spożywczy; Stacja paliw; Galeria handlowa; Apteka
+pl|NONE|Dom jednorodzinny; Blok mieszkalny; Działka niezabudowana; Ogródki działkowe; Akademik; Garaże; Grunty orne
+pl|OFFICE|Budynek biurowy; Bank
+pl|INDUSTRY|Fabryka; Warsztat samochodowy; Drukarnia
+pl|LOGISTICS|Hala magazynowa; Centrum logistyczne
+pl|PUBLIC|Urząd miasta; Komisariat policji; Straż pożarna; Sąd Rejonowy
+pl|EDUCATION|Szkoła podstawowa; Przedszkole; Uniwersytet
+pl|HEALTH/COMMUNITY|Dom opieki
+pl|HEALTH|Szpital; Przychodnia
+pl|WORSHIP|Kościół
+pl|LEISURE|Hala sportowa; Basen; Kino; Muzeum
+nl|RETAIL|Eten en drinken; Restaurant; Winkel; Tankstation; Supermarkt; Bouwmarkt
+nl|NONE|Eengezinswoning; Appartementen; Braakliggend terrein; Volkstuinen; Akkerland; Begraafplaats; Studentenhuisvesting
+nl|OFFICE|Kantoorgebouw; Bank
+nl|INDUSTRY|Fabriek; Garagebedrijf; Zware industrie
+nl|LOGISTICS|Opslag; Distributiecentrum; Magazijn
+nl|PUBLIC|Gemeentehuis; Politiebureau; Brandweerkazerne; Rechtbank
+nl|EDUCATION|Basisschool; Kinderdagverblijf; Hogeschool
+nl|HEALTH|Ziekenhuis; Huisartsenpraktijk; Verpleeghuis
+nl|LEISURE|Sporthal; Zwembad; Bioscoop; Museum
+sv|RETAIL|Livsmedelsbutik; Restaurang; Bensinstation; Köpcentrum; Mat och dryck
+sv|NONE|Flerbostadshus; Småhus; Parkeringshus; Åkermark; Kyrkogård; Lekplats
+sv|OFFICE|Kontor; Bank
+sv|INDUSTRY|Fabrik; Bilverkstad
+sv|EDUCATION|Förskola; Grundskola; Universitet
+sv|HEALTH/COMMUNITY|Äldreboende
+sv|HEALTH|Sjukhus; Vårdcentral
+sv|PUBLIC|Stadshus; Polisstation; Brandstation
+el|RETAIL|Τρόφιμα και ποτά; Εστιατόριο; Κατάστημα; Πρατήριο καυσίμων; Σούπερ μάρκετ
+el|NONE|Μονοκατοικία; Πολυκατοικία; Οικόπεδο κενό; Χώρος στάθμευσης; Πάρκο
+el|OFFICE|Γραφεία; Τράπεζα
+el|EDUCATION|Δημοτικό σχολείο; Νηπιαγωγείο; Πανεπιστήμιο
+el|HEALTH|Νοσοκομείο; Ιατρείο
+el|PUBLIC|Δημαρχείο; Αστυνομικό τμήμα
+el|WORSHIP|Εκκλησία; Ιερός ναός
+he|RETAIL|מזון ומשקאות; מסעדה; חנות; תחנת דלק; סופרמרקט; קניון
+he|NONE|בית פרטי; בניין דירות; מגרש ריק; גן ציבורי; בית עלמין; חניה
+he|OFFICE|בניין משרדים; בנק
+he|EDUCATION|בית ספר; גן ילדים; אוניברסיטה
+he|HEALTH|בית חולים; מרפאה
+he|WORSHIP|בית כנסת; מסגד
+he|INDUSTRY|מפעל; מוסך
+he|LOGISTICS|מחסן; מרכז לוגיסטי
+uk|RETAIL|Їжа та напої; Ресторан; Магазин; АЗС; Ринок
+uk|NONE|Багатоквартирний будинок; Приватний будинок; Пустир; Автостоянка; Рілля
+uk|EDUCATION|Школа; Дитячий садок
+uk|HEALTH|Лікарня; Поліклініка
+uk|INDUSTRY|Завод; Автосервіс
+cs|RETAIL|Potraviny a nápoje; Restaurace; Obchod; Čerpací stanice; Obchodní dům
+cs|NONE|Rodinný dům; Bytový dům; Stavební parcela; Zahrádky; Orná půda; Kolej studentů
+cs|EDUCATION|Základní škola; Mateřská škola
+cs|HEALTH|Nemocnice; Poliklinika
+cs|PUBLIC|Radnice; Policie; Hasiči
+ro|RETAIL|Alimente și băuturi; Restaurant; Magazin; Benzinărie
+ro|NONE|Casă unifamilială; Bloc de locuințe; Teren viran; Parcare; Livadă
+ro|EDUCATION|Școală; Grădiniță
+ro|HEALTH|Spital; Policlinică
+hu|RETAIL|Élelmiszer és ital; Étterem; Bolt; Benzinkút
+hu|NONE|Családi ház; Társasház; Üres telek; Parkoló; Szántó
+hu|EDUCATION|Iskola; Óvoda
+hu|HEALTH|Kórház; Rendelő
+sw|RETAIL|Mgahawa; Duka; Soko; Kituo cha mafuta; Chakula na vinywaji
+sw|NONE|Nyumba ya kuishi; Kiwanja kitupu; Shamba
+sw|EDUCATION|Shule ya msingi; Chuo kikuu
+sw|HEALTH|Hospitali; Zahanati
+sw|WORSHIP|Msikiti; Kanisa
+ms|RETAIL|Makanan dan minuman; Kedai; Restoran; Stesen minyak; Pasar raya
+ms|NONE|Rumah teres; Tanah kosong; Tempat letak kereta; Kebun
+ms|EDUCATION|Sekolah rendah; Universiti; Tadika
+ms|HEALTH|Klinik kesihatan
+ms|WORSHIP|Masjid; Surau
+tl|RETAIL|Tindahan; Kainan; Palengke; Pagkain at inumin
+tl|NONE|Bahay; Bakanteng lote; Sakahan
+tl|EDUCATION|Paaralan
+tl|HEALTH|Ospital
+am|RETAIL|ሱቅ; ምግብ ቤት; ገበያ
+am|NONE|መኖሪያ ቤት; ባዶ ቦታ
+am|EDUCATION|ትምህርት ቤት
+am|HEALTH|ሆስፒታል

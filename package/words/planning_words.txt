@@ -1,0 +1,1741 @@
+# Planning terms by language, written for this tool. One line per language and use: language|USE|word; word
+fr|HOME|habitat; habitat pavillonnaire; habitat collectif; zone résidentielle; logement; tissu urbain discontinu; lotissement
+fr|RETAIL|commercial; zone commerciale; commerces; commerce de détail; galerie marchande; restauration; centre commercial
+fr|OFFICE|bureaux; tertiaire; zone d'affaires; services aux entreprises; bureaux et services
+fr|INDUSTRY|industriel; zone industrielle; zone artisanale; artisanat; ateliers; activités industrielles
+fr|LOGISTICS|entrepôts; logistique; zone portuaire; stockage
+fr|PUBLIC|administration; administratif; services publics administratifs; bâtiments publics; défense
+fr|COMMUNITY|équipements collectifs; équipement public; équipements sociaux; institutionnel
+fr|EDUCATION|enseignement; éducation; établissement scolaire
+fr|HEALTH|santé; établissement de santé; sanitaire
+fr|WORSHIP|culte; lieu de culte; religieux
+fr|LEISURE|loisirs; équipements sportifs; culture et loisirs
+fr|HOTEL|hôtellerie; hébergement touristique; tourisme
+fr|OTHER|transport; réseaux et transports; services techniques; énergie
+fr|NONE|terrain vague; terrain vacant; agricole; zone naturelle; espaces verts; voirie; stationnement; friche; non bâti
+fr|MIXED|mixte; usage mixte; zone mixte; habitat et commerce
+es|HOME|residencial; vivienda; habitacional; uso residencial; vivienda unifamiliar; vivienda plurifamiliar
+es|RETAIL|comercial; comercio; uso comercial; terciario comercial; comercio y servicios; restauración; comercio al por menor
+es|OFFICE|oficinas; terciario oficinas; terciario; negocios
+es|INDUSTRY|industrial; uso industrial; industria; talleres; polígono industrial
+es|LOGISTICS|almacén; almacenamiento; logístico; bodegas; portuario
+es|PUBLIC|administrativo; administración pública; gubernamental; gobierno; seguridad y defensa
+es|COMMUNITY|dotacional; equipamiento; equipamiento comunitario; asistencial; servicios públicos; institucional
+es|EDUCATION|educativo; docente; equipamiento educativo; educación; escolar
+es|HEALTH|sanitario; salud; equipamiento de salud
+es|WORSHIP|religioso; culto
+es|LEISURE|recreativo; ocio; deportivo; cultural; espectáculos
+es|HOTEL|hotelero; turístico; hospedaje; hostelería
+es|OTHER|infraestructuras; transporte; servicios urbanos; equipamiento de transporte
+es|NONE|baldío; terreno baldío; solar vacante; lote baldío; suelo sin edificar; agrícola; rústico; zona verde; espacios libres; viario; vialidad; estacionamiento; forestal
+es|MIXED|mixto; uso mixto; habitacional mixto; residencial comercial
+pt|HOME|residencial; habitação; habitacional; uso residencial; moradias
+pt|RETAIL|comercial; comércio; comércio e serviços; comércio varejista; alimentação
+pt|OFFICE|escritórios; serviços; empresarial; serviços empresariais
+pt|INDUSTRY|industrial; indústria; uso industrial; oficina mecânica; oficinas mecânicas
+pt|LOGISTICS|armazém; armazéns; logística; depósito; portuário
+pt|PUBLIC|administração pública; governamental; repartições públicas; órgão público; militar
+pt|COMMUNITY|equipamento; equipamentos coletivos; institucional; equipamentos sociais; uso institucional
+pt|EDUCATION|educação; escolar; ensino; equipamento escolar
+pt|HEALTH|saúde; hospitalar
+pt|WORSHIP|religioso; templo religioso; culto
+pt|LEISURE|lazer; desportivo; esportivo; cultura; recreação
+pt|HOTEL|hotelaria; turístico; hospedagem; turismo
+pt|OTHER|infraestruturas; transportes; serviços urbanos
+pt|NONE|terreno baldio; lote vago; terreno vago; agrícola; áreas verdes; vias; estacionamento; expectante; mata
+pt|MIXED|misto; uso misto; residencial e comercial
+it|HOME|residenziale; abitativo; zona residenziale; abitazioni; edilizia residenziale
+it|RETAIL|commerciale; commercio; negozi; attività commerciali; ristorazione; commercio al dettaglio
+it|OFFICE|uffici; direzionale; terziario; terziario direzionale
+it|INDUSTRY|industriale; produttivo; artigianale; insediamenti produttivi; artigianato
+it|LOGISTICS|magazzini; logistica; depositi; deposito; portuale
+it|PUBLIC|amministrativo; uffici pubblici; pubblica amministrazione; militare
+it|COMMUNITY|servizi collettivi; attrezzature di interesse comune; servizi pubblici; attrezzature pubbliche
+it|EDUCATION|istruzione; scolastico; scuole; attrezzature scolastiche
+it|HEALTH|sanitario; ospedaliero; sanità
+it|WORSHIP|religioso; culto; attrezzature religiose
+it|LEISURE|tempo libero; sportivo; impianti sportivi; ricreativo; culturale
+it|HOTEL|alberghiero; turistico ricettivo; ricettivo; strutture ricettive
+it|OTHER|impianti tecnologici; trasporti; infrastrutture
+it|NONE|agricolo; area libera; terreno incolto; verde pubblico; strade; parcheggio; parcheggi; inedificato; bosco
+it|MIXED|misto; uso misto; residenziale e commerciale
+ro|HOME|rezidențial; locuințe; locuire; zonă rezidențială
+ro|RETAIL|comercial; comerț; magazine; alimentație publică
+ro|OFFICE|birouri; servicii; afaceri
+ro|INDUSTRY|industrial; industrie; producție; ateliere
+ro|LOGISTICS|depozite; depozitare; logistică
+ro|PUBLIC|administrativ; instituții publice; administrație
+ro|COMMUNITY|servicii sociale; dotări; instituțional
+ro|EDUCATION|învățământ; educație
+ro|HEALTH|sănătate; sanitar
+ro|WORSHIP|culte; religios
+ro|LEISURE|agrement; sport; cultură
+ro|HOTEL|turism; cazare
+ro|OTHER|transport; echipare tehnică; gospodărie comunală
+ro|NONE|teren viran; teren liber; agricol; spații verzi; drumuri; parcare; pădure
+ro|MIXED|mixt; funcțiuni mixte
+ca|HOME|residencial; habitatge
+ca|RETAIL|comercial; comerç; restauració
+ca|OFFICE|oficines; terciari
+ca|INDUSTRY|industrial; tallers
+ca|LOGISTICS|magatzem; logístic
+ca|COMMUNITY|equipaments; serveis comunitaris
+ca|EDUCATION|docent; educatiu
+ca|HEALTH|sanitari; salut
+ca|NONE|sòl vacant; agrícola; zones verdes; vials; aparcament
+ca|MIXED|mixt; ús mixt
+de|HOME|wohnen; wohngebiet; reines wohngebiet; allgemeines wohngebiet; wohnbaufläche; wohnbebauung; wohnnutzung; einfamilienhaus; mehrfamilienhaus
+de|RETAIL|einzelhandel; handel; gewerbegebiet handel; geschäfte; läden; gastronomie; verkaufsfläche; nahversorgung
+de|OFFICE|büro; büros; bürogebiet; verwaltung und büro; dienstleistung; büro und verwaltung
+de|INDUSTRY|industrie; industriegebiet; gewerbe; gewerbegebiet; gewerbliche baufläche; produzierendes gewerbe; handwerk; werkstatt
+de|LOGISTICS|lager; lagerhalle; lagerfläche; logistik; hafengebiet; spedition
+de|PUBLIC|verwaltung; öffentliche verwaltung; behörde; polizei; feuerwehr; rathaus; militärisch
+de|COMMUNITY|gemeinbedarf; fläche für gemeinbedarf; soziale einrichtungen; öffentliche einrichtungen
+de|EDUCATION|bildung; schule; hochschule; kindertagesstätte; bildungseinrichtung
+de|HEALTH|gesundheit; krankenhaus; gesundheitswesen; klinikum
+de|WORSHIP|kirche; kirchliche zwecke; religiöse einrichtung; gotteshaus
+de|LEISURE|freizeit; sport; sportanlage; kultur; freizeit und erholung; erholungsgebiet
+de|HOTEL|beherbergung; hotel; fremdenverkehr; beherbergungsgewerbe
+de|OTHER|versorgungsanlage; verkehr; ver- und entsorgung; bahnhof; versorgungsfläche
+de|NONE|brachfläche; unbebaut; unbebautes grundstück; landwirtschaft; grünfläche; grünanlage; straßenverkehrsfläche; parkplatz; wald; ackerland; baulücke; verkehrsfläche; friedhof
+de|MIXED|mischgebiet; mischnutzung; gemischte baufläche; wohnen und gewerbe; wohn- und geschäftshaus; urbanes gebiet; dorfgebiet
+nl|HOME|wonen; woongebied; woonfunctie; woningen
+nl|RETAIL|detailhandel; winkels; winkelfunctie; horeca; commercieel
+nl|OFFICE|kantoor; kantoren; kantoorfunctie; zakelijke dienstverlening
+nl|INDUSTRY|bedrijventerrein; industrie; industriefunctie; bedrijf; ambacht
+nl|LOGISTICS|opslag; magazijn; logistiek; haven; distributie
+nl|PUBLIC|overheid; bestuur; openbaar bestuur; gemeentehuis
+nl|COMMUNITY|maatschappelijk; maatschappelijke voorzieningen; sociaal-culturele voorzieningen
+nl|EDUCATION|onderwijs; onderwijsfunctie; school
+nl|HEALTH|gezondheidszorg; gezondheidszorgfunctie; ziekenhuis; zorg
+nl|WORSHIP|religie; kerk; gebedshuis
+nl|LEISURE|recreatie; sport; sportfunctie; cultuur en ontspanning; dagrecreatie
+nl|HOTEL|logies; logiesfunctie; verblijfsrecreatie
+nl|OTHER|nutsvoorziening; vervoer; spoorwegstation
+nl|NONE|braakliggend; braakliggend terrein; agrarisch; groen; verkeer; weg; parkeren; bos; water; onbebouwd
+nl|MIXED|gemengd; gemengd gebied; wonen en werken
+sv|HOME|bostäder; bostad; flerbostadshus; småhus; bostadsområde
+sv|RETAIL|handel; detaljhandel; butiker; restaurang; köpcentrum
+sv|OFFICE|kontor; kontorsverksamhet
+sv|INDUSTRY|industri; verksamheter; industriområde; verkstad; tillverkning
+sv|LOGISTICS|lager; logistik; hamn; lagerverksamhet
+sv|PUBLIC|förvaltning; myndighet; offentlig förvaltning
+sv|COMMUNITY|samhällsservice; samhällsfunktion; social service; offentlig service
+sv|EDUCATION|skola; utbildning; förskola
+sv|HEALTH|vård; sjukvård; sjukhus
+sv|WORSHIP|kyrka; religiös verksamhet
+sv|LEISURE|idrott; kultur; fritid; besöksanläggning
+sv|HOTEL|hotell; tillfällig vistelse
+sv|OTHER|teknisk anläggning; trafik; järnvägsstation
+sv|NONE|obebyggd; obebyggd mark; jordbruk; jordbruksmark; park; naturmark; gata; väg; parkering; skog; åkermark
+sv|MIXED|blandad bebyggelse; bostäder och handel; blandad användning
+no|HOME|bolig; boligbebyggelse; boligområde
+no|RETAIL|forretning; forretninger; handel; kjøpesenter; bevertning; varehandel
+no|OFFICE|kontor; tjenesteyting kontor
+no|INDUSTRY|industri; næringsbebyggelse; næring; verksted
+no|LOGISTICS|lager; havn; lagerbygning
+no|COMMUNITY|offentlig eller privat tjenesteyting; institusjon
+no|EDUCATION|undervisning; skole; barnehage
+no|HEALTH|helse; sykehus; helseinstitusjon
+no|LEISURE|idrettsanlegg; fritid; kultur
+no|NONE|ubebygd; landbruk; grønnstruktur; vei; parkering; friområde; jordbruk
+no|MIXED|kombinert bebyggelse; bolig og forretning
+da|HOME|bolig; boligområde; boligformål; etageboliger; parcelhus
+da|RETAIL|detailhandel; butik; butikker; handel; restaurant; butiksformål
+da|OFFICE|kontor; kontorerhverv; serviceerhverv
+da|INDUSTRY|industri; erhvervsområde; erhverv; værksted; produktionserhverv
+da|LOGISTICS|lager; logistik; havneområde
+da|PUBLIC|offentlig administration; rådhus
+da|COMMUNITY|offentlige formål; offentlig service; institution
+da|EDUCATION|undervisning; skole; daginstitution
+da|HEALTH|sundhed; hospital; sygehus
+da|LEISURE|idræt; fritid; kulturelle formål; rekreativt område
+da|NONE|ubebygget; landbrug; landzone; grønt område; vej; parkering; skov
+da|MIXED|blandet bolig og erhverv; blandet byområde
+fi|HOME|asuminen; asuinrakennus; asuinalue; asuinkerrostalo; pientaloalue; asunto
+fi|RETAIL|liikerakennus; kauppa; myymälä; ravintola; liiketila; vähittäiskauppa; kaupallinen
+fi|OFFICE|toimisto; toimistorakennus; toimitila
+fi|INDUSTRY|teollisuus; teollisuusalue; teollisuusrakennus; työpaja; tuotanto
+fi|LOGISTICS|varasto; varastorakennus; logistiikka; satama
+fi|PUBLIC|hallinto; hallintorakennus; virasto; julkinen hallinto
+fi|COMMUNITY|julkiset palvelut; julkinen rakennus; sosiaalitoimi; yhteisö
+fi|EDUCATION|opetus; opetusrakennus; koulu; päiväkoti
+fi|HEALTH|terveydenhuolto; sairaala; terveysasema
+fi|WORSHIP|kirkko; uskonnollinen
+fi|LEISURE|vapaa-aika; urheilu; kulttuuri; liikunta; virkistys
+fi|HOTEL|hotelli; majoitus; majoitusliike; matkailu
+fi|OTHER|liikenne; yhdyskuntatekninen huolto; rautatieasema
+fi|NONE|rakentamaton; maatalous; viheralue; katu; pysäköinti; metsä; joutomaa; pelto; tie
+fi|MIXED|sekoittunut; asuin- ja liikerakennus
+et|HOME|elamumaa; elamu; eluruum
+et|RETAIL|ärimaa; kaubandus; kauplus; toitlustus
+et|OFFICE|büroo; kontor
+et|INDUSTRY|tootmismaa; tööstus; tootmine
+et|LOGISTICS|ladu; laomaa; sadam
+et|COMMUNITY|ühiskondlike ehitiste maa; üldkasutatav
+et|EDUCATION|haridus; kool
+et|HEALTH|tervishoid; haigla
+et|NONE|hoonestamata; maatulundusmaa; haljasala; tee; parkla; mets
+et|MIXED|segahoonestus; segafunktsioon
+lv|HOME|dzīvojamā apbūve; savrupmāju apbūve; dzīvojamā zona
+lv|RETAIL|tirdzniecība; komerciāla apbūve; veikals; sabiedriskā ēdināšana
+lv|OFFICE|biroji; darījumu iestādes
+lv|INDUSTRY|rūpniecība; rūpnieciskā apbūve; ražošana
+lv|LOGISTICS|noliktavas; loģistika; osta
+lv|COMMUNITY|publiskā apbūve; sabiedriskā apbūve
+lv|EDUCATION|izglītība; skola
+lv|HEALTH|veselības aprūpe; slimnīca
+lv|NONE|neapbūvēta; lauksaimniecība; zaļā zona; ceļš; stāvvieta; mežs
+lv|MIXED|jaukta centra apbūve; jaukta apbūve
+lt|HOME|gyvenamoji; gyvenamoji teritorija; daugiabučiai
+lt|RETAIL|prekyba; komercinė; komercinės paskirties; parduotuvė; maitinimas
+lt|OFFICE|administracinė; biurai
+lt|INDUSTRY|pramonė; pramonės teritorija; gamyba; dirbtuvės
+lt|LOGISTICS|sandėliai; sandėliavimas; logistika; uostas
+lt|COMMUNITY|visuomeninės paskirties; visuomeninė teritorija
+lt|EDUCATION|švietimas; mokykla; mokslo
+lt|HEALTH|sveikatos apsauga; ligoninė; gydymo
+lt|NONE|neužstatyta; žemės ūkio; želdynai; kelias; automobilių stovėjimo aikštelė; miškas
+lt|MIXED|mišri; mišri teritorija
+pl|HOME|mieszkaniowa; zabudowa mieszkaniowa; mieszkalny; zabudowa mieszkaniowa jednorodzinna; zabudowa wielorodzinna
+pl|RETAIL|handlowy; handel; usługi handlu; usługi; sklepy; gastronomia; zabudowa usługowa; handlowo-usługowa
+pl|OFFICE|biurowy; biura; zabudowa biurowa
+pl|INDUSTRY|przemysłowy; przemysł; tereny przemysłowe; produkcja; produkcyjny; warsztaty; rzemiosło
+pl|LOGISTICS|magazyny; magazynowy; składy; logistyka; składy i magazyny; port
+pl|PUBLIC|administracja; administracja publiczna; urząd
+pl|COMMUNITY|usługi publiczne; użyteczność publiczna; opieka społeczna
+pl|EDUCATION|oświata; edukacja; szkolnictwo; usługi oświaty
+pl|HEALTH|zdrowie; ochrona zdrowia; usługi zdrowia; szpital
+pl|WORSHIP|sakralny; kult religijny; usługi sakralne
+pl|LEISURE|rekreacja; sport i rekreacja; kultura; usługi sportu
+pl|HOTEL|hotelowy; turystyka; usługi hotelarskie
+pl|OTHER|infrastruktura techniczna; komunikacja; transport; dworzec
+pl|NONE|niezabudowany; nieużytki; rolniczy; rolny; zieleń; zieleń urządzona; drogi; parking; lasy; tereny otwarte; droga publiczna
+pl|MIXED|mieszkaniowo-usługowa; zabudowa mieszana; mieszany
+cs|HOME|bydlení; obytný; plochy bydlení; rodinné domy; bytové domy; obytná zástavba
+cs|RETAIL|obchod; obchodní; komerční; služby; prodejny; občanské vybavení komerční; stravování
+cs|OFFICE|kanceláře; administrativa; administrativní
+cs|INDUSTRY|průmysl; výroba; průmyslový; plochy výroby; lehký průmysl; dílny
+cs|LOGISTICS|sklady; skladování; výroba a skladování; logistika
+cs|PUBLIC|veřejná správa; úřad; státní správa
+cs|COMMUNITY|občanské vybavení; veřejná infrastruktura; sociální služby; občanská vybavenost
+cs|EDUCATION|školství; vzdělávání; škola
+cs|HEALTH|zdravotnictví; zdravotní; nemocnice
+cs|WORSHIP|církevní; kostel; náboženský
+cs|LEISURE|sport; rekreace; kultura; tělovýchova a sport
+cs|HOTEL|ubytování; cestovní ruch
+cs|OTHER|dopravní infrastruktura; technická infrastruktura; doprava; nádraží
+cs|NONE|nezastavěný; zemědělský; orná půda; veřejná zeleň; zeleň; komunikace; parkoviště; les; plochy zemědělské; lesní; vodní plochy
+cs|MIXED|smíšený; plochy smíšené obytné; smíšené využití
+sk|HOME|bývanie; obytné územie; rodinné domy; bytové domy
+sk|RETAIL|obchod; obchod a služby; komerčné; predajne; stravovanie
+sk|OFFICE|kancelárie; administratíva
+sk|INDUSTRY|priemysel; výroba; výrobné územie; dielne
+sk|LOGISTICS|sklady; skladovanie; logistika
+sk|COMMUNITY|občianska vybavenosť; verejné služby
+sk|EDUCATION|školstvo; vzdelávanie; škola
+sk|HEALTH|zdravotníctvo; nemocnica
+sk|NONE|nezastavané; poľnohospodárska pôda; zeleň; cesty; parkovisko; les
+sk|MIXED|zmiešané územie; polyfunkčné; polyfunkčný
+hu|HOME|lakó; lakóterület; lakóövezet; családi ház; kertvárosias lakóterület; társasház
+hu|RETAIL|kereskedelmi; kereskedelem; üzlet; vendéglátás; kereskedelmi szolgáltató; szolgáltató
+hu|OFFICE|iroda; irodai; irodaház
+hu|INDUSTRY|ipari; ipari terület; ipar; gazdasági terület; gyár; műhely; termelés
+hu|LOGISTICS|raktár; raktározás; logisztika; kikötő
+hu|PUBLIC|közigazgatás; igazgatási; önkormányzat; hivatal
+hu|COMMUNITY|közintézmény; intézményi; közösségi; szociális
+hu|EDUCATION|oktatás; oktatási; iskola; óvoda
+hu|HEALTH|egészségügy; egészségügyi; kórház
+hu|WORSHIP|egyházi; vallási; hitéleti; templom
+hu|LEISURE|sport; kultúra; kulturális; szabadidő; rekreáció
+hu|HOTEL|szállás; idegenforgalom; szálloda; szálláshely
+hu|OTHER|közlekedés; közmű; pályaudvar; közlekedési terület
+hu|NONE|beépítetlen; üres telek; mezőgazdasági; zöldterület; út; parkoló; erdő; közpark; szántó; közút
+hu|MIXED|vegyes; vegyes terület; településközpont vegyes
+sl|HOME|stanovanjsko; stanovanjska območja; stanovanjske površine
+sl|RETAIL|trgovina; trgovsko; gostinstvo; poslovno trgovsko
+sl|OFFICE|pisarne; poslovno; upravne dejavnosti
+sl|INDUSTRY|industrija; proizvodnja; obrt; proizvodne dejavnosti
+sl|LOGISTICS|skladišče; skladiščenje; pristanišče
+sl|COMMUNITY|družbene dejavnosti; javne storitve
+sl|EDUCATION|izobraževanje; šola
+sl|HEALTH|zdravstvo; bolnišnica
+sl|NONE|nezazidano; kmetijsko; zelene površine; cesta; parkirišče; gozd
+sl|MIXED|mešano; mešana raba
+hr|HOME|stambeno; stambena namjena; stanovanje; stambena zona
+hr|RETAIL|trgovina; trgovačka namjena; ugostiteljstvo; komercijalno; trgovine
+hr|OFFICE|poslovno; uredi; poslovna namjena; poslovna zona
+hr|INDUSTRY|industrijska; proizvodna namjena; industrijska zona; obrtništvo; proizvodnja
+hr|LOGISTICS|skladište; skladišta; luka; logistika
+hr|PUBLIC|uprava; upravna namjena; javna uprava
+hr|COMMUNITY|javna i društvena namjena; društvena namjena; socijalna; javne službe
+hr|EDUCATION|školstvo; obrazovanje; škola; predškolska
+hr|HEALTH|zdravstvo; zdravstvena; bolnica
+hr|WORSHIP|vjerska; crkva; vjerski objekti
+hr|LEISURE|sport i rekreacija; sportska; kultura; rekreacija
+hr|HOTEL|turizam; ugostiteljsko turistička; hoteli; turistička zona
+hr|OTHER|infrastruktura; promet; komunalna infrastruktura; kolodvor
+hr|NONE|neizgrađeno; poljoprivredno; zelene površine; ceste; parkiralište; šuma; neizgrađeno zemljište
+hr|MIXED|mješovita namjena; mješovito; stambeno poslovna
+sr|HOME|становање; стамбена зона; стамбено; porodično stanovanje; višeporodično stanovanje
+sr|RETAIL|трговина; комерцијално; комерцијалне делатности; угоститељство; komercijalne delatnosti; prodavnice
+sr|OFFICE|пословање; канцеларије; пословни простор; poslovni prostor; kancelarije
+sr|INDUSTRY|индустрија; производња; индустријска зона; привредна зона; privredna zona; занатство
+sr|LOGISTICS|складишта; складиште; лука; логистика
+sr|PUBLIC|државна управа; управа; органи управе
+sr|COMMUNITY|јавне службе; јавна намена; социјална заштита; javne službe; javna namena
+sr|EDUCATION|образовање; школство; школа; obrazovanje
+sr|HEALTH|здравство; здравствена заштита; болница; zdravstvo
+sr|WORSHIP|верски објекти; црква; verski objekti
+sr|LEISURE|спорт и рекреација; култура; спорт
+sr|NONE|неизграђено; пољопривредно земљиште; зелене површине; саобраћајнице; паркинг; шума; poljoprivredno zemljište; neizgrađeno zemljište
+sr|MIXED|мешовита намена; мешовито; mešovita namena; mešovito
+bg|HOME|жилищна; жилищна зона; жилищно строителство; жилищни
+bg|RETAIL|търговска; търговия; магазини; обществено хранене; търговски обекти
+bg|OFFICE|офиси; административна; делова зона; бизнес
+bg|INDUSTRY|промишлена; производствена; индустриална; промишлена зона; производство
+bg|LOGISTICS|складова; складове; логистика; пристанище; складова база
+bg|COMMUNITY|обществено обслужване; обществени; социални услуги
+bg|EDUCATION|образование; училище; детска градина
+bg|HEALTH|здравеопазване; болница; здравно заведение
+bg|WORSHIP|религиозни; култови сгради; църква; храм
+bg|LEISURE|спорт; атракции; култура; отдих
+bg|HOTEL|хотел; туризъм; курортна
+bg|NONE|незастроен; празен терен; земеделска земя; зелени площи; улица; паркинг; гора; земеделска; път
+bg|MIXED|смесена; смесена зона; смесено предназначение
+ru|HOME|жилая; жилая застройка; жилая зона; многоквартирные дома; индивидуальное жилищное строительство; ижс; жилищное строительство
+ru|RETAIL|торговля; торговая; торговые объекты; магазины; общественное питание; торговый центр; коммерческая; рынки; торгово-развлекательный
+ru|OFFICE|офисы; деловое управление; деловая зона; офисная; бизнес-центр; банковская деятельность; предпринимательство
+ru|INDUSTRY|промышленная; промышленность; производственная зона; производственная деятельность; промзона; мастерские; завод; производство
+ru|LOGISTICS|склады; складская; склад; логистика; складские площадки; порт
+ru|PUBLIC|государственное управление; административная; административные здания; органы власти; обеспечение обороны
+ru|COMMUNITY|социальное обслуживание; общественная; социальная инфраструктура; общественное использование; общественно-деловая зона
+ru|EDUCATION|образование; просвещение; образование и просвещение; школа; детский сад; учебная
+ru|HEALTH|здравоохранение; медицинская; больница; медицинское обслуживание
+ru|WORSHIP|религиозное использование; культовые; церковь; мечеть
+ru|LEISURE|спорт; отдых; развлечения; культурное развитие; рекреация; культура
+ru|HOTEL|гостиничное обслуживание; гостиница; туризм; гостиницы
+ru|OTHER|транспорт; коммунальное обслуживание; инженерная инфраструктура; вокзал; энергетика
+ru|NONE|пустырь; незастроенная; свободная территория; сельскохозяйственная; сельскохозяйственного назначения; озеленение; зеленые насаждения; улично-дорожная сеть; дорога; парковка; лес; водные объекты; кладбище; земли запаса
+ru|MIXED|смешанная; смешанная застройка; многофункциональная; смешанное использование
+uk|HOME|житлова; житлова забудова; житлова зона; садибна забудова; багатоквартирна
+uk|RETAIL|торгівля; торговельна; комерційна; магазини; громадське харчування; роздрібна торгівля
+uk|OFFICE|офіси; ділова; бізнес; офісна
+uk|INDUSTRY|промислова; промисловість; виробнича; виробнича зона; майстерні
+uk|LOGISTICS|склади; складська; логістика; порт
+uk|PUBLIC|державне управління; адміністративна; органи влади
+uk|COMMUNITY|громадська; громадська забудова; соціальна; громадські заклади
+uk|EDUCATION|освіта; заклади освіти; школа; дитячий садок
+uk|HEALTH|охорона здоров'я; лікарня; медична
+uk|WORSHIP|культові; релігійні; церква
+uk|LEISURE|спорт; відпочинок; культура; рекреаційна
+uk|NONE|незабудована; вільна територія; сільськогосподарська; озеленення; дороги; автостоянка; ліс; рілля
+uk|MIXED|змішана; змішана забудова; багатофункціональна
+el|HOME|κατοικία; οικιστική; αμιγής κατοικία; γενική κατοικία; κατοικίες
+el|RETAIL|εμπόριο; εμπορικό; εμπορική χρήση; καταστήματα; εστίαση; λιανικό εμπόριο; εμπορικά καταστήματα
+el|OFFICE|γραφεία; επιχειρήσεις; γραφεία τράπεζες
+el|INDUSTRY|βιομηχανία; βιομηχανική ζώνη; βιοτεχνία; εργαστήρια; βιομηχανικό
+el|LOGISTICS|αποθήκες; αποθήκευση; λιμάνι; εφοδιαστική
+el|PUBLIC|διοίκηση; δημόσια διοίκηση; δημόσιες υπηρεσίες
+el|COMMUNITY|κοινωνική πρόνοια; κοινωφελείς εγκαταστάσεις; κοινής ωφέλειας
+el|EDUCATION|εκπαίδευση; σχολείο; εκπαιδευτικό
+el|HEALTH|υγεία; νοσοκομείο; περίθαλψη
+el|WORSHIP|θρησκευτικοί χώροι; ναός; εκκλησία; λατρεία
+el|LEISURE|αναψυχή; αθλητισμός; πολιτισμός; αθλητικές εγκαταστάσεις
+el|HOTEL|ξενοδοχείο; τουρισμός; τουριστικά καταλύματα
+el|OTHER|μεταφορές; εγκαταστάσεις κοινής ωφέλειας; σταθμός
+el|NONE|αδόμητο; κενό οικόπεδο; γεωργία; γεωργική γη; πράσινο; δρόμος; χώρος στάθμευσης; δάσος; ελεύθεροι χώροι; οδικό δίκτυο
+el|MIXED|μικτή χρήση; μικτές χρήσεις
+tr|HOME|konut; konut alanı; yerleşim; mesken; toplu konut; gelişme konut alanı
+tr|RETAIL|ticaret; ticaret alanı; ticari; mağaza; perakende; yeme içme; dükkan; çarşı; restoran
+tr|OFFICE|ofis; büro; iş merkezi; merkezi iş alanı; iş yeri; işyeri
+tr|INDUSTRY|sanayi; sanayi alanı; küçük sanayi; organize sanayi bölgesi; imalat; atölye; üretim
+tr|LOGISTICS|depolama; depo; lojistik; depolama alanı; liman; antrepo
+tr|PUBLIC|resmi kurum; kamu; kamu hizmet alanı; idari; belediye; askeri alan; idari tesis
+tr|COMMUNITY|sosyal tesis; sosyal donatı; kültürel ve sosyal tesis; sosyal hizmet
+tr|EDUCATION|eğitim; eğitim alanı; okul; eğitim tesisi; üniversite alanı
+tr|HEALTH|sağlık; sağlık alanı; hastane; sağlık tesisi
+tr|WORSHIP|ibadet; ibadet yeri; ibadet alanı; cami; dini tesis
+tr|LEISURE|spor; spor alanı; kültür; rekreasyon; eğlence
+tr|HOTEL|turizm; otel; konaklama; turizm tesis alanı; turizm alanı
+tr|OTHER|ulaşım; teknik altyapı; altyapı; terminal; trafo; gar
+tr|NONE|boş; boş arsa; boş alan; tarım; tarım alanı; yeşil alan; park alanı; yol; otopark; orman; mezarlık; mera; ağaçlandırılacak alan
+tr|MIXED|karma kullanım; karma; ticaret konut; ticaret + konut; konut ve ticaret
+az|HOME|yaşayış; yaşayış zonası; yaşayış binası; fərdi evlər
+az|RETAIL|ticarət; ticarət zonası; mağaza; kommersiya; ictimai iaşə
+az|OFFICE|ofis; biznes mərkəzi; inzibati bina
+az|INDUSTRY|sənaye; sənaye zonası; istehsalat; emalatxana
+az|LOGISTICS|anbar; logistika; liman
+az|COMMUNITY|ictimai; sosial xidmət; ictimai binalar
+az|EDUCATION|təhsil; məktəb; uşaq bağçası
+az|HEALTH|səhiyyə; xəstəxana; tibb
+az|NONE|boş torpaq; kənd təsərrüfatı; yaşıllıq; yol; dayanacaq; meşə
+az|MIXED|qarışıq istifadə; qarışıq
+uz|HOME|turar joy; turar-joy; uy-joy; турар жой
+uz|RETAIL|savdo; savdo hududi; do'kon; savdo markazi; umumiy ovqatlanish; савдо
+uz|OFFICE|ofis; ma'muriy bino; biznes
+uz|INDUSTRY|sanoat; sanoat hududi; ishlab chiqarish; саноат; ustaxona
+uz|LOGISTICS|ombor; logistika; омбор
+uz|COMMUNITY|jamoat; ijtimoiy xizmat; ijtimoiy
+uz|EDUCATION|ta'lim; maktab; таълим; bog'cha
+uz|HEALTH|sog'liqni saqlash; shifoxona; kasalxona; tibbiyot
+uz|NONE|bo'sh yer; qishloq xo'jaligi; yashil hudud; yo'l; avtoturargoh; o'rmon
+uz|MIXED|aralash; aralash foydalanish
+kk|HOME|тұрғын; тұрғын үй; тұрғын аймақ; тұрғын үй құрылысы
+kk|RETAIL|сауда; сауда орны; дүкен; коммерциялық; қоғамдық тамақтану
+kk|OFFICE|кеңсе; іскерлік; бизнес орталығы
+kk|INDUSTRY|өнеркәсіп; өнеркәсіптік аймақ; өндіріс; өндірістік
+kk|LOGISTICS|қойма; логистика; порт
+kk|COMMUNITY|қоғамдық; әлеуметтік; әлеуметтік қызмет
+kk|EDUCATION|білім беру; мектеп; балабақша
+kk|HEALTH|денсаулық сақтау; аурухана; медициналық
+kk|NONE|бос жер; ауыл шаруашылығы; жасыл аймақ; жол; автотұрақ; орман
+kk|MIXED|аралас; аралас пайдалану
+fa|HOME|مسکونی; کاربری مسکونی; خانه; آپارتمان; مسکونی ویلایی
+fa|RETAIL|تجاری; کاربری تجاری; فروشگاه; بازار; مغازه; رستوران; خرده فروشی; پذیرایی
+fa|OFFICE|دفاتر; دفتر کار; خدمات بازرگانی; بانک; شرکت
+fa|INDUSTRY|صنعتی; کارگاهی; کارخانه; کارگاه; صنایع; تولیدی
+fa|LOGISTICS|انبار; انبارداری; بندر; لجستیک; انباری
+fa|PUBLIC|اداری; اداری و انتظامی; دولتی; شهرداری; نظامی; انتظامی
+fa|COMMUNITY|خدمات عمومی; خدمات اجتماعی; اجتماعی; خیریه
+fa|EDUCATION|آموزشی; آموزش عالی; مدرسه; دانشگاه; مهدکودک; آموزش و پرورش; آموزش
+fa|HEALTH|بهداشتی; درمانی; بهداشتی درمانی; بیمارستان; درمانگاه
+fa|WORSHIP|مذهبی; مسجد; حسینیه
+fa|LEISURE|ورزشی; فرهنگی; تفریحی; فرهنگی هنری; ورزش
+fa|HOTEL|گردشگری; هتل; اقامتی; گردشگری و پذیرایی; مهمانپذیر
+fa|OTHER|تاسیسات شهری; تجهیزات شهری; حمل و نقل; تأسیسات; ترمینال; فرودگاه
+fa|NONE|بایر; زمین بایر; کشاورزی; فضای سبز; معابر; پارکینگ; جنگل; باغات; خیابان; زراعی; قبرستان; پارک و فضای سبز
+fa|MIXED|مختلط; مختلط تجاری مسکونی; مسکونی تجاری
+ur|HOME|رہائشی; رہائشی علاقہ; مکان; رہائشی مکانات; اپارٹمنٹس
+ur|RETAIL|تجارتی; تجارتی علاقہ; دکان; دکانیں; بازار; ریستوران; مارکیٹ; کمرشل; کھانا پینا
+ur|OFFICE|دفاتر; دفتر; کاروباری; کاروباری مرکز; بینک
+ur|INDUSTRY|صنعتی; صنعتی علاقہ; کارخانہ; فیکٹری; صنعت
+ur|LOGISTICS|گودام; بندرگاہ; ذخیرہ
+ur|PUBLIC|سرکاری; حکومتی; سرکاری دفاتر; تھانہ; انتظامی; فوجی
+ur|COMMUNITY|عوامی خدمات; سماجی; فلاحی; کمیونٹی سنٹر; عوامی عمارات
+ur|EDUCATION|تعلیمی; تعلیم; اسکول; یونیورسٹی; تعلیمی ادارہ
+ur|HEALTH|صحت; ہسپتال; طبی; صحت کی سہولیات; شفاخانہ
+ur|WORSHIP|مذہبی; مسجد; عبادت گاہ
+ur|LEISURE|کھیل; تفریحی; ثقافتی; تفریح
+ur|HOTEL|ہوٹل; سیاحت; مہمان خانہ
+ur|OTHER|نقل و حمل; ٹرانسپورٹ; ہوائی اڈا; بجلی گھر; ریلوے اسٹیشن
+ur|NONE|خالی زمین; خالی پلاٹ; زرعی; زرعی زمین; پارک; سڑک; پارکنگ; جنگل; قبرستان; کھلی جگہ; سبزہ زار
+ur|MIXED|مخلوط; مخلوط استعمال; رہائشی و تجارتی
+ps|HOME|استوګنیز; د استوګنې سیمه; کورونه
+ps|RETAIL|سوداګریز; تجارتي; هټۍ; بازار
+ps|INDUSTRY|صنعتي; فابریکه
+ps|EDUCATION|ښوونیز; ښوونځی; پوهنتون
+ps|HEALTH|روغتیایي; روغتون
+ps|NONE|کرنیزه ځمکه; تشه ځمکه; سړک; پارک
+ku|HOME|نیشتەجێبوون; نیشتەجێ; خانوو; niştecihbûn
+ku|RETAIL|بازرگانی; دوکان; بازاڕ; bazirganî
+ku|OFFICE|نووسینگە; ofîs
+ku|INDUSTRY|پیشەسازی; کارگە; pîşesazî
+ku|EDUCATION|پەروەردە; قوتابخانە; perwerde; خوێندن
+ku|HEALTH|تەندروستی; نەخۆشخانە; tenduristî
+ku|PUBLIC|حکومی; کارگێڕی; میری
+ku|NONE|کشتوکاڵ; زەوی بەتاڵ; سەوزایی; ڕێگا; çandinî
+ku|MIXED|تێکەڵ
+he|HOME|מגורים; אזור מגורים; דיור; בנייני מגורים; מגורים א
+he|RETAIL|מסחר; מסחרי; חנויות; אזור מסחרי; מסעדות; מרכז מסחרי; הסעדה
+he|OFFICE|משרדים; תעסוקה; עסקים; משרד
+he|INDUSTRY|תעשייה; אזור תעשייה; תעשיה ומלאכה; מלאכה; מפעל
+he|LOGISTICS|אחסנה; מחסנים; לוגיסטיקה; נמל
+he|PUBLIC|מבני ממשל; ממשלתי; מינהל ציבורי; עירייה; צבאי
+he|COMMUNITY|מבנים ומוסדות ציבור; מוסדות ציבור; מבני ציבור; קהילה; רווחה
+he|EDUCATION|חינוך; בית ספר; מוסד חינוכי; גן ילדים; אוניברסיטה
+he|HEALTH|בריאות; בית חולים; מרפאה; רפואה
+he|WORSHIP|דת; בית כנסת; מבני דת
+he|LEISURE|ספורט; תרבות; פנאי; נופש; ספורט ונופש
+he|HOTEL|מלונאות; תיירות; בית מלון; מלון
+he|OTHER|תחבורה; מתקנים הנדסיים; תשתיות; תחנה מרכזית
+he|NONE|שטח פתוח; שטחים פתוחים; חקלאי; קרקע חקלאית; שצ"פ; שטח ציבורי פתוח; דרך; חניה; יער; מגרש ריק; פארק; בית קברות
+he|MIXED|עירוב שימושים; שימוש מעורב; מגורים ומסחר
+hi|HOME|आवासीय; आवासीय क्षेत्र; आवास; मकान; रिहायशी
+hi|RETAIL|वाणिज्यिक; वाणिज्यिक क्षेत्र; व्यावसायिक; दुकान; दुकानें; बाजार; रेस्तरां; खुदरा; खान पान
+hi|OFFICE|कार्यालय; दफ्तर; व्यापार केंद्र; बैंक
+hi|INDUSTRY|औद्योगिक; औद्योगिक क्षेत्र; उद्योग; कारखाना; कार्यशाला
+hi|LOGISTICS|गोदाम; भंडारण; बंदरगाह; भण्डारण
+hi|PUBLIC|सरकारी; शासकीय; प्रशासनिक; सरकारी कार्यालय; पुलिस थाना
+hi|COMMUNITY|सार्वजनिक एवं अर्द्ध सार्वजनिक; सामुदायिक; सामुदायिक सुविधाएं; सार्वजनिक सुविधा; सामाजिक
+hi|EDUCATION|शैक्षणिक; शिक्षा; विद्यालय; स्कूल; विश्वविद्यालय; शैक्षिक
+hi|HEALTH|स्वास्थ्य; अस्पताल; चिकित्सा; स्वास्थ्य सेवा
+hi|WORSHIP|धार्मिक; मंदिर; पूजा स्थल; मस्जिद
+hi|LEISURE|मनोरंजन; खेल; सांस्कृतिक; आमोद प्रमोद
+hi|HOTEL|होटल; पर्यटन; अतिथि गृह
+hi|OTHER|परिवहन; यातायात एवं परिवहन; उपयोगिता; बिजली घर; रेलवे स्टेशन; हवाई अड्डा
+hi|NONE|रिक्त भूमि; खाली भूमि; कृषि; कृषि भूमि; हरित क्षेत्र; सड़क; पार्किंग; वन; उद्यान; पार्क; खुला स्थान; जल निकाय; श्मशान
+hi|MIXED|मिश्रित; मिश्रित उपयोग; मिश्रित भूमि उपयोग
+bn|HOME|আবাসিক; আবাসিক এলাকা; বসতবাড়ি; আবাসন
+bn|RETAIL|বাণিজ্যিক; বাণিজ্যিক এলাকা; দোকান; বাজার; রেস্তোরাঁ; খুচরা
+bn|OFFICE|অফিস; কার্যালয়; ব্যবসা; ব্যাংক
+bn|INDUSTRY|শিল্প; শিল্প এলাকা; কারখানা; শিল্পাঞ্চল
+bn|LOGISTICS|গুদাম; বন্দর; গুদামঘর
+bn|PUBLIC|সরকারি; প্রশাসনিক; সরকারি অফিস
+bn|COMMUNITY|সামাজিক; কমিউনিটি; নাগরিক সুবিধা; সেবা প্রতিষ্ঠান
+bn|EDUCATION|শিক্ষা; শিক্ষা প্রতিষ্ঠান; বিদ্যালয়; বিশ্ববিদ্যালয়
+bn|HEALTH|স্বাস্থ্য; হাসপাতাল; চিকিৎসা
+bn|WORSHIP|ধর্মীয়; মসজিদ; মন্দির; উপাসনালয়
+bn|NONE|খালি জমি; কৃষি; কৃষি জমি; সড়ক; রাস্তা; উদ্যান; জলাশয়; পার্কিং; বন; খোলা জায়গা
+bn|MIXED|মিশ্র; মিশ্র ব্যবহার
+ta|HOME|குடியிருப்பு; குடியிருப்பு பகுதி; வீடு; வீட்டுவசதி
+ta|RETAIL|வணிக; வணிக பகுதி; வணிகம்; கடை; கடைகள்; சந்தை; உணவகம்
+ta|OFFICE|அலுவலகம்; அலுவலகங்கள்; வங்கி
+ta|INDUSTRY|தொழில்துறை; தொழிற்சாலை; தொழில்; தொழிற்பேட்டை
+ta|LOGISTICS|கிடங்கு; சேமிப்பு கிடங்கு; துறைமுகம்
+ta|PUBLIC|அரசு; அரசு அலுவலகம்; நிர்வாகம்
+ta|EDUCATION|கல்வி; பள்ளி; பல்கலைக்கழகம்; கல்வி நிறுவனம்
+ta|HEALTH|சுகாதாரம்; மருத்துவமனை; மருத்துவம்
+ta|WORSHIP|மத; கோயில்; வழிபாட்டுத் தலம்
+ta|NONE|காலி நிலம்; விவசாயம்; விவசாய நிலம்; சாலை; பூங்கா; வாகன நிறுத்தம்; காடு; திறந்த வெளி
+ta|MIXED|கலப்பு பயன்பாடு; கலப்பு
+te|HOME|నివాస; నివాస ప్రాంతం; గృహ
+te|RETAIL|వాణిజ్య; వాణిజ్య ప్రాంతం; దుకాణం; మార్కెట్
+te|OFFICE|కార్యాలయం
+te|INDUSTRY|పారిశ్రామిక; పరిశ్రమ; కర్మాగారం
+te|EDUCATION|విద్య; పాఠశాల; విద్యా సంస్థ
+te|HEALTH|ఆరోగ్యం; ఆసుపత్రి; వైద్య
+te|NONE|ఖాళీ స్థలం; వ్యవసాయ; రోడ్డు; పార్క్; అడవి
+te|MIXED|మిశ్రమ వినియోగం; మిశ్రమ
+mr|HOME|निवासी; निवासी क्षेत्र; गृहनिर्माण; रहिवासी
+mr|RETAIL|वाणिज्य; व्यापारी; वाणिज्यिक; दुकाने
+mr|INDUSTRY|औद्योगिक; उद्योग; कारखाने
+mr|EDUCATION|शैक्षणिक; शाळा; शिक्षण
+mr|HEALTH|आरोग्य; रुग्णालय
+mr|NONE|मोकळी जागा; शेती; शेतजमीन; रस्ता; उद्यान; वाहनतळ
+mr|MIXED|संमिश्र; मिश्र वापर
+gu|HOME|રહેણાંક; રહેણાંક વિસ્તાર; આવાસ
+gu|RETAIL|વાણિજ્યિક; વાણિજ્ય; દુકાન; બજાર
+gu|INDUSTRY|ઔદ્યોગિક; ઉદ્યોગ; કારખાનું
+gu|EDUCATION|શૈક્ષણિક; શાળા; શિક્ષણ
+gu|HEALTH|આરોગ્ય; હોસ્પિટલ
+gu|NONE|ખાલી જમીન; ખેતી; રસ્તો; બગીચો; પાર્કિંગ
+gu|MIXED|મિશ્ર ઉપયોગ
+pa|HOME|ਰਿਹਾਇਸ਼ੀ; ਰਿਹਾਇਸ਼ੀ ਖੇਤਰ
+pa|RETAIL|ਵਪਾਰਕ; ਦੁਕਾਨ; ਬਾਜ਼ਾਰ
+pa|INDUSTRY|ਉਦਯੋਗਿਕ; ਉਦਯੋਗ
+pa|EDUCATION|ਵਿਦਿਅਕ; ਸਕੂਲ; ਸਿੱਖਿਆ
+pa|HEALTH|ਸਿਹਤ; ਹਸਪਤਾਲ
+pa|NONE|ਖਾਲੀ ਜ਼ਮੀਨ; ਖੇਤੀਬਾੜੀ; ਸੜਕ; ਪਾਰਕ
+ml|HOME|പാർപ്പിട; പാർപ്പിട മേഖല; വാസഗൃഹം
+ml|RETAIL|വാണിജ്യ; വാണിജ്യ മേഖല; കട; ചന്ത
+ml|INDUSTRY|വ്യാവസായിക; വ്യവസായം; ഫാക്ടറി
+ml|EDUCATION|വിദ്യാഭ്യാസം; സ്കൂൾ
+ml|HEALTH|ആരോഗ്യം; ആശുപത്രി
+ml|NONE|ഒഴിഞ്ഞ ഭൂമി; കൃഷി; റോഡ്; പാർക്ക്
+kn|HOME|ವಸತಿ; ವಸತಿ ಪ್ರದೇಶ; ಮನೆ
+kn|RETAIL|ವಾಣಿಜ್ಯ; ವಾಣಿಜ್ಯ ಪ್ರದೇಶ; ಅಂಗಡಿ; ಮಾರುಕಟ್ಟೆ
+kn|INDUSTRY|ಕೈಗಾರಿಕಾ; ಕೈಗಾರಿಕೆ; ಕಾರ್ಖಾನೆ
+kn|EDUCATION|ಶಿಕ್ಷಣ; ಶಾಲೆ; ಶೈಕ್ಷಣಿಕ
+kn|HEALTH|ಆರೋಗ್ಯ; ಆಸ್ಪತ್ರೆ
+kn|NONE|ಖಾಲಿ ಜಾಗ; ಕೃಷಿ; ರಸ್ತೆ; ಉದ್ಯಾನವನ
+si|HOME|නේවාසික; නිවාස
+si|RETAIL|වාණිජ; වෙළඳ; වෙළඳසැල
+si|INDUSTRY|කාර්මික; කර්මාන්ත; කර්මාන්තශාලාව
+si|EDUCATION|අධ්‍යාපන; පාසල
+si|HEALTH|සෞඛ්‍ය; රෝහල
+si|NONE|හිස් ඉඩම්; කෘෂිකාර්මික; මාර්ගය; උද්‍යානය
+ne|HOME|आवासीय; आवासीय क्षेत्र; बसोबास
+ne|RETAIL|व्यापारिक; व्यावसायिक क्षेत्र; पसल; बजार
+ne|INDUSTRY|औद्योगिक; उद्योग
+ne|EDUCATION|शैक्षिक; विद्यालय
+ne|NONE|खाली जग्गा; कृषि; सडक; वन; खुला क्षेत्र
+th|HOME|ที่อยู่อาศัย; ที่ดินประเภทที่อยู่อาศัย; บ้านพักอาศัย; พักอาศัย; ที่อยู่อาศัยหนาแน่นน้อย; ที่อยู่อาศัยหนาแน่นมาก
+th|RETAIL|พาณิชยกรรม; ที่ดินประเภทพาณิชยกรรม; ร้านค้า; ค้าปลีก; ตลาด; ร้านอาหาร; ศูนย์การค้า; การค้า
+th|OFFICE|สำนักงาน; อาคารสำนักงาน; ธุรกิจ; ธนาคาร
+th|INDUSTRY|อุตสาหกรรม; ที่ดินประเภทอุตสาหกรรม; โรงงาน; อุตสาหกรรมและคลังสินค้า
+th|LOGISTICS|คลังสินค้า; โกดัง; โลจิสติกส์; ท่าเรือ
+th|PUBLIC|สถาบันราชการ; ราชการ; หน่วยงานราชการ; สถานที่ราชการ
+th|COMMUNITY|สาธารณูปการ; สถาบัน; บริการชุมชน; ชุมชน
+th|EDUCATION|สถาบันการศึกษา; การศึกษา; โรงเรียน; มหาวิทยาลัย
+th|HEALTH|สาธารณสุข; โรงพยาบาล; สุขภาพ; สถานพยาบาล
+th|WORSHIP|ศาสนา; วัด; สถาบันศาสนา; ศาสนสถาน
+th|LEISURE|นันทนาการ; กีฬา; วัฒนธรรม; สนามกีฬา
+th|HOTEL|โรงแรม; การท่องเที่ยว; ที่พัก
+th|OTHER|สาธารณูปโภค; คมนาคม; การขนส่ง; สถานีรถไฟ; สนามบิน
+th|NONE|ที่ว่าง; ที่ดินว่างเปล่า; เกษตรกรรม; ชนบทและเกษตรกรรม; ที่โล่ง; ถนน; ที่จอดรถ; ป่าไม้; สวนสาธารณะ; แหล่งน้ำ; พื้นที่สีเขียว; สุสาน
+th|MIXED|ผสมผสาน; การใช้ประโยชน์แบบผสม; อาคารผสม
+lo|HOME|ທີ່ຢູ່ອາໄສ; ເຂດທີ່ຢູ່ອາໄສ
+lo|RETAIL|ການຄ້າ; ຮ້ານຄ້າ; ຕະຫຼາດ
+lo|INDUSTRY|ອຸດສາຫະກຳ; ໂຮງງານ
+lo|EDUCATION|ການສຶກສາ; ໂຮງຮຽນ
+lo|HEALTH|ສາທາລະນະສຸກ; ໂຮງໝໍ
+lo|NONE|ທີ່ດິນຫວ່າງເປົ່າ; ກະສິກຳ; ຖະໜົນ; ສວນສາທາລະນະ
+km|HOME|លំនៅឋាន; តំបន់លំនៅឋាន; ផ្ទះ
+km|RETAIL|ពាណិជ្ជកម្ម; ហាង; ផ្សារ
+km|INDUSTRY|ឧស្សាហកម្ម; រោងចក្រ
+km|EDUCATION|អប់រំ; សាលារៀន
+km|HEALTH|សុខាភិបាល; មន្ទីរពេទ្យ
+km|NONE|ដីទំនេរ; កសិកម្ម; ផ្លូវ; សួនច្បារ
+my|HOME|လူနေ; လူနေရပ်ကွက်; အိမ်ရာ
+my|RETAIL|စီးပွားရေး; ဈေးဆိုင်; ဈေး; ကူးသန်းရောင်းဝယ်ရေး
+my|INDUSTRY|စက်မှု; စက်မှုဇုန်; စက်ရုံ
+my|EDUCATION|ပညာရေး; ကျောင်း
+my|HEALTH|ကျန်းမာရေး; ဆေးရုံ
+my|NONE|မြေလွတ်; စိုက်ပျိုးရေး; လမ်း; ပန်းခြံ
+vi|HOME|đất ở; khu dân cư; nhà ở; đất ở đô thị; chung cư; đất ở nông thôn
+vi|RETAIL|thương mại; đất thương mại dịch vụ; cửa hàng; chợ; nhà hàng; bán lẻ; thương mại dịch vụ; trung tâm thương mại
+vi|OFFICE|văn phòng; trụ sở doanh nghiệp; kinh doanh; ngân hàng
+vi|INDUSTRY|công nghiệp; khu công nghiệp; đất khu công nghiệp; nhà máy; xưởng; sản xuất; cơ sở sản xuất phi nông nghiệp
+vi|LOGISTICS|kho bãi; kho; cảng; nhà kho; hậu cần
+vi|PUBLIC|trụ sở cơ quan; cơ quan nhà nước; đất trụ sở cơ quan; hành chính; quốc phòng; an ninh
+vi|COMMUNITY|công trình công cộng; đất công cộng; dịch vụ xã hội; sinh hoạt cộng đồng
+vi|EDUCATION|giáo dục; đất giáo dục; trường học; đại học; giáo dục đào tạo
+vi|HEALTH|y tế; bệnh viện; đất y tế; phòng khám
+vi|WORSHIP|tôn giáo; tín ngưỡng; đất cơ sở tôn giáo; chùa; nhà thờ
+vi|LEISURE|thể thao; văn hóa; vui chơi giải trí; thể dục thể thao
+vi|HOTEL|khách sạn; du lịch; lưu trú
+vi|OTHER|giao thông vận tải; hạ tầng kỹ thuật; nhà ga; công trình năng lượng; sân bay
+vi|NONE|đất trống; đất chưa sử dụng; đất nông nghiệp; đất cây xanh; đường; bãi đỗ xe; đất rừng; công viên; mặt nước; đất lúa; nghĩa trang; đất giao thông
+vi|MIXED|hỗn hợp; đất hỗn hợp; sử dụng hỗn hợp
+id|HOME|permukiman; perumahan; kawasan permukiman; hunian; rumah; zona perumahan; kepadatan tinggi
+id|RETAIL|perdagangan; perdagangan dan jasa; komersial; toko; pasar; pertokoan; restoran; rumah makan; ritel
+id|OFFICE|perkantoran; kantor; bisnis; bank; perkantoran swasta
+id|INDUSTRY|industri; kawasan industri; pabrik; bengkel; zona industri
+id|LOGISTICS|pergudangan; gudang; logistik; pelabuhan
+id|PUBLIC|pemerintahan; perkantoran pemerintah; kantor pemerintah; pertahanan dan keamanan
+id|COMMUNITY|fasilitas umum; sarana pelayanan umum; fasilitas sosial; sosial budaya; pelayanan umum
+id|EDUCATION|pendidikan; sekolah; fasilitas pendidikan; universitas
+id|HEALTH|kesehatan; rumah sakit; fasilitas kesehatan; puskesmas
+id|WORSHIP|peribadatan; tempat ibadah; masjid; keagamaan
+id|LEISURE|olahraga; rekreasi; hiburan; budaya
+id|HOTEL|pariwisata; hotel; penginapan; akomodasi
+id|OTHER|transportasi; utilitas; prasarana; stasiun; bandara; terminal
+id|NONE|tanah kosong; lahan kosong; pertanian; sawah; ruang terbuka hijau; jalan; parkir; hutan; kebun; taman; pemakaman; badan air; tegalan; semak belukar
+id|MIXED|campuran; kawasan campuran; zona campuran
+ms|HOME|kediaman; perumahan; kawasan kediaman; rumah teres
+ms|RETAIL|perniagaan; komersial; perdagangan; kedai; pasar raya; kawasan perniagaan
+ms|OFFICE|pejabat; perniagaan pejabat
+ms|INDUSTRY|perindustrian; industri; kilang; kawasan perindustrian
+ms|LOGISTICS|gudang; logistik; pelabuhan
+ms|COMMUNITY|institusi; kemudahan masyarakat; kemudahan awam; institusi dan kemudahan masyarakat
+ms|EDUCATION|pendidikan; sekolah
+ms|HEALTH|kesihatan; hospital
+ms|WORSHIP|keagamaan; masjid
+ms|OTHER|pengangkutan; infrastruktur dan utiliti; utiliti
+ms|NONE|tanah kosong; pertanian; tanah lapang; jalan; tempat letak kereta; hutan; badan air; tanah lapang dan rekreasi
+ms|MIXED|pembangunan bercampur; bercampur
+tl|HOME|tirahan; paninirahan; pabahay
+tl|RETAIL|komersyal; pangkalakalan; tindahan; palengke; kainan
+tl|INDUSTRY|industriyal; pabrika; pagawaan
+tl|EDUCATION|paaralan; pang-edukasyon; edukasyon
+tl|HEALTH|kalusugan; ospital
+tl|NONE|bakanteng lote; agrikultural; kalsada; liwasan; paradahan; sakahan
+zh|HOME|居住; 居住用地; 住宅用地; 住宅区; 城镇住宅用地; 住宅; 二类居住用地; 农村宅基地; 居民区
+zh|RETAIL|商业; 商业用地; 零售商业用地; 商业服务业设施用地; 商场; 餐饮用地; 餐饮; 市场; 商服用地; 零售; 批发市场用地; 食品饮料
+zh|OFFICE|商务; 商务用地; 商务金融用地; 办公; 写字楼; 金融; 商务办公用地
+zh|INDUSTRY|工业; 工业用地; 工矿用地; 工厂; 一类工业用地; 产业用地; 厂房; 制造业; 工业园区
+zh|LOGISTICS|仓储; 仓储用地; 物流; 物流仓储用地; 仓库; 港口码头用地; 港口
+zh|PUBLIC|行政; 行政办公用地; 机关团体用地; 政府; 公共管理; 政府机关; 军事用地; 公安
+zh|COMMUNITY|公共服务; 公共管理与公共服务用地; 公共设施用地; 社会福利用地; 社区服务; 社会福利
+zh|EDUCATION|教育; 教育用地; 教育科研用地; 学校; 中小学用地; 高等院校用地; 科教用地; 幼儿园
+zh|HEALTH|医疗; 医疗卫生用地; 医院; 卫生; 医卫慈善用地
+zh|WORSHIP|宗教; 宗教用地; 宗教设施用地; 寺庙; 教堂
+zh|LEISURE|文化; 体育; 文化设施用地; 体育用地; 娱乐用地; 文体娱乐用地; 娱乐康体用地; 休闲
+zh|HOTEL|旅馆; 旅馆用地; 酒店
+zh|HOTEL|宾馆; 旅游; 旅游度假; 民宿
+zh|OTHER|公用设施用地; 交通枢纽用地; 交通场站用地; 市政公用设施; 供电用地; 火车站; 机场用地; 环卫用地
+zh|NONE|空地; 闲置土地; 未利用地; 农用地; 耕地; 绿地; 公园绿地; 道路用地; 停车场; 林地; 水域; 城市道路用地; 草地; 防护绿地; 殡葬用地; 广场用地; 园地
+zh|MIXED|混合; 混合用地; 商住混合用地; 商住; 商住用地; 综合用地
+zh|HOME|住宅區; 居住區; 農村住宅
+zh|RETAIL|商業區; 商業; 零售市場; 餐飲業; 商店
+zh|OFFICE|辦公; 商務; 辦公室
+zh|INDUSTRY|工業區; 工業; 工廠; 乙種工業區; 製造業
+zh|LOGISTICS|倉儲區; 倉庫; 倉儲; 港埠用地
+zh|PUBLIC|機關用地; 行政區; 政府機關
+zh|COMMUNITY|公共設施; 社會福利設施; 社區; 政府、機構或社區
+zh|EDUCATION|學校用地; 文教區; 教育; 學校
+zh|HEALTH|醫療; 醫院用地; 醫療用地; 衛生
+zh|WORSHIP|宗教專用區; 宗教; 寺廟
+zh|HOTEL|旅館; 觀光; 旅館區; 飯店
+zh|NONE|農業區; 綠地; 公園用地; 道路用地; 停車場用地; 保護區; 空置土地; 休憩用地; 河川區; 林地; 農業
+zh|MIXED|混合使用; 住商混合; 商住
+ja|HOME|住宅; 住宅地; 第一種低層住居専用地域; 住居地域; 共同住宅; 専用住宅; 集合住宅; 戸建住宅
+ja|RETAIL|商業; 商業地域; 近隣商業地域; 店舗; 商業用地; 小売; 飲食店; 商業施設; 専用商業施設
+ja|OFFICE|業務; 事務所; オフィス; 業務施設; 事務所建築物; 業務地
+ja|INDUSTRY|工業; 工業地域; 準工業地域; 工業専用地域; 工場; 工業用地; 専用工場; 作業所
+ja|LOGISTICS|倉庫; 倉庫運輸関係施設; 物流; 流通; 港湾; 物流施設
+ja|PUBLIC|官公庁; 官公庁施設; 行政; 市役所; 警察署; 消防署
+ja|COMMUNITY|公共施設; 公益施設; 公共公益施設; 福祉施設; 厚生施設
+ja|EDUCATION|教育; 学校; 文教; 教育文化施設; 文教施設; 幼稚園; 保育園
+ja|HEALTH|医療; 病院; 医療施設; 診療所; 厚生医療施設
+ja|WORSHIP|宗教; 宗教施設; 寺社; 神社; 寺院
+ja|LEISURE|スポーツ; 娯楽; 遊興施設; スポーツ興行施設; 文化施設; レジャー
+ja|HOTEL|宿泊; 宿泊施設; ホテル; 旅館; 宿泊遊興施設
+ja|OTHER|供給処理施設; 交通施設; 駅; 鉄道施設; 運輸通信施設; 空港
+ja|NONE|空地; 未利用地; 農地; 田; 畑; 緑地; 公園; 道路; 駐車場; 山林; 水面; 更地; 墓地; 森林; 屋外利用地
+ja|MIXED|住商併用; 店舗併用住宅; 複合用途; 住商併用建物; 混在; 併用住宅
+ko|HOME|주거; 주거지역; 주거용지; 단독주택; 공동주택; 제1종일반주거지역; 아파트; 주택용지
+ko|RETAIL|상업; 상업지역; 상업용지; 일반상업지역; 근린생활시설; 판매시설; 상가; 음식점; 시장; 근린상업지역; 소매
+ko|OFFICE|업무; 업무시설; 업무용지; 사무실; 오피스; 금융
+ko|INDUSTRY|공업; 공업지역; 공업용지; 공장; 산업단지; 준공업지역; 산업용지; 공장용지
+ko|LOGISTICS|창고; 창고시설; 물류; 물류단지; 항만; 창고용지
+ko|PUBLIC|공공청사; 행정; 관공서; 공공용지; 청사; 경찰서
+ko|COMMUNITY|공공시설; 사회복지시설; 복지시설; 커뮤니티
+ko|EDUCATION|교육; 학교; 교육연구시설; 학교용지; 유치원; 대학교
+ko|HEALTH|의료; 의료시설; 병원; 보건
+ko|WORSHIP|종교; 종교시설; 교회; 사찰; 종교용지
+ko|LEISURE|문화; 운동시설; 문화 및 집회시설; 체육시설; 체육용지; 위락시설
+ko|HOTEL|숙박; 숙박시설; 호텔; 관광
+ko|OTHER|교통시설; 운수시설; 기반시설; 역; 공항; 발전시설; 터미널
+ko|NONE|나대지; 공지; 농지; 녹지; 녹지지역; 도로; 주차장; 임야; 공원; 자연녹지지역; 하천; 전; 답; 묘지; 농업지역
+ko|MIXED|복합; 주상복합; 복합용도; 복합용지; 주거상업복합
+mn|HOME|орон сууц; амины орон сууц; суурьшлын бүс; гэр хороолол
+mn|RETAIL|худалдаа; худалдаа үйлчилгээ; дэлгүүр; зах; хоолны газар
+mn|OFFICE|оффис; оффисын барилга; бизнес төв
+mn|INDUSTRY|үйлдвэр; үйлдвэрийн бүс; үйлдвэрлэл
+mn|LOGISTICS|агуулах; логистик
+mn|EDUCATION|боловсрол; сургууль; цэцэрлэг
+mn|HEALTH|эрүүл мэнд; эмнэлэг
+mn|NONE|хоосон газар; хөдөө аж ахуй; ногоон байгууламж; зам; зогсоол; ой
+mn|MIXED|холимог
+sw|HOME|makazi; eneo la makazi; nyumba
+sw|RETAIL|biashara; eneo la biashara; maduka; duka; soko; mgahawa
+sw|OFFICE|ofisi; benki
+sw|INDUSTRY|viwanda; eneo la viwanda; kiwanda; karakana
+sw|LOGISTICS|ghala; maghala; bandari
+sw|PUBLIC|serikali; majengo ya serikali; utawala
+sw|COMMUNITY|huduma za jamii; taasisi; jamii
+sw|EDUCATION|elimu; shule; chuo kikuu
+sw|HEALTH|afya; hospitali; zahanati
+sw|WORSHIP|dini; msikiti; kanisa; ibada
+sw|NONE|eneo wazi; kilimo; shamba; barabara; maegesho; msitu; bustani; ardhi tupu; makaburi
+sw|MIXED|matumizi mchanganyiko; makazi na biashara
+am|HOME|መኖሪያ; የመኖሪያ አካባቢ; መኖሪያ ቤት
+am|RETAIL|ንግድ; የንግድ አካባቢ; ሱቅ; ገበያ; ምግብ ቤት
+am|OFFICE|ቢሮ; ባንክ
+am|INDUSTRY|ኢንዱስትሪ; ፋብሪካ; የኢንዱስትሪ ዞን
+am|LOGISTICS|መጋዘን
+am|PUBLIC|መንግስት; አስተዳደር; የመንግስት ቢሮ
+am|EDUCATION|ትምህርት; ትምህርት ቤት; ዩኒቨርሲቲ
+am|HEALTH|ጤና; ሆስፒታል; ጤና ጣቢያ
+am|WORSHIP|ሃይማኖት; ቤተ ክርስቲያን; መስጊድ
+am|NONE|ባዶ ቦታ; ግብርና; መንገድ; ፓርክ; ደን; ክፍት ቦታ
+am|MIXED|ቅይጥ; ቅይጥ አገልግሎት
+so|HOME|guryo; deegaan; hoyga
+so|RETAIL|ganacsi; dukaan; suuq; makhaayad
+so|INDUSTRY|warshad; warshado
+so|EDUCATION|waxbarasho; dugsi; jaamacad
+so|HEALTH|caafimaad; isbitaal
+so|NONE|beeraha; dhul bannaan; waddo; jidka; beer
+ha|HOME|gidaje; wurin zama; gida
+ha|RETAIL|kasuwanci; shago; kasuwa
+ha|INDUSTRY|masana'anta; masana'antu
+ha|EDUCATION|ilimi; makaranta; jami'a
+ha|HEALTH|lafiya; asibiti
+ha|NONE|gona; noma; hanya; fili
+af|HOME|residensieel; woongebied; behuising
+af|RETAIL|kommersieel; handel; winkels; kleinhandel; restaurante
+af|OFFICE|kantore; sakegebied
+af|INDUSTRY|nywerheid; industrieel; nywerheidsgebied; fabriek
+af|LOGISTICS|pakhuis; pakhuise; hawe
+af|EDUCATION|onderwys; skool
+af|HEALTH|gesondheid; hospitaal
+af|NONE|onbeboude grond; vakante grond; landbou; oop ruimte; pad; parkering; plaas
+af|MIXED|gemengde gebruik
+sq|HOME|banim; zonë banimi; rezidencial
+sq|RETAIL|tregti; tregtare; dyqane; dyqan; restorant; komerciale
+sq|OFFICE|zyra; biznes
+sq|INDUSTRY|industri; industriale; zonë industriale; prodhim
+sq|LOGISTICS|magazina; depo; port
+sq|EDUCATION|arsim; shkollë; universitet
+sq|HEALTH|shëndetësi; spital
+sq|PUBLIC|administratë publike; institucione publike
+sq|NONE|tokë e lirë; bujqësi; bujqësore; hapësirë e gjelbër; rrugë; parking; pyll
+sq|MIXED|i përzier; përdorim i përzier
+ka|HOME|საცხოვრებელი; საცხოვრებელი ზონა
+ka|RETAIL|კომერციული; ვაჭრობა; მაღაზია; კვების ობიექტი
+ka|OFFICE|ოფისი; საოფისე
+ka|INDUSTRY|სამრეწველო; ინდუსტრიული; საწარმო
+ka|LOGISTICS|საწყობი; სასაწყობე
+ka|EDUCATION|განათლება; სკოლა
+ka|HEALTH|ჯანდაცვა; საავადმყოფო
+ka|NONE|სასოფლო სამეურნეო; სარეკრეაციო; გზა; ავტოსადგომი; ტყე; თავისუფალი ტერიტორია
+ka|MIXED|შერეული; შერეული გამოყენება
+hy|HOME|բնակելի; բնակելի գոտի; բնակելի կառուցապատում
+hy|RETAIL|առևտրային; առևտուր; խանութ; հանրային սնունդ
+hy|OFFICE|գրասենյակ; գրասենյակային
+hy|INDUSTRY|արդյունաբերական; արտադրական; գործարան
+hy|LOGISTICS|պահեստ; պահեստային
+hy|EDUCATION|կրթություն; դպրոց; կրթական
+hy|HEALTH|առողջապահություն; հիվանդանոց
+hy|NONE|գյուղատնտեսական; կանաչ գոտի; ճանապարհ; ավտոկայանատեղի; անտառ; ազատ տարածք
+hy|MIXED|խառը; խառը օգտագործում
+is|HOME|íbúðarbyggð; íbúðarhúsnæði; íbúðarsvæði
+is|RETAIL|verslun; verslun og þjónusta; veitingastaður
+is|OFFICE|skrifstofur
+is|INDUSTRY|iðnaður; athafnasvæði; iðnaðarsvæði
+is|LOGISTICS|vörugeymsla; hafnarsvæði
+is|EDUCATION|skóli; menntun
+is|HEALTH|heilbrigðisþjónusta; sjúkrahús
+is|COMMUNITY|samfélagsþjónusta
+is|NONE|óbyggt; landbúnaður; opið svæði; vegur; bílastæði; skógur
+is|MIXED|blönduð byggð
+fr|NONE|forêt; forêts; bois; terrain à bâtir; terrain nu; voies
+fr|OFFICE|activités tertiaires; siège social; tertiaires
+fr|PUBLIC|services de l'état; services administratifs
+de|HOME|Kleinsiedlungsgebiet; Siedlungsgebiet
+de|MIXED|Urbanes Gebiet; Dorfgebiet
+de|RETAIL|Handel und Dienstleistungen; Handel und Dienstleistung
+es|NONE|agropecuario; pecuario; espacio público; plaza; vialidad
+es|MIXED|habitacional con comercio en planta baja; habitacional con comercio; vivienda con comercio; habitacional mixto
+tr|NONE|park; park alanı; yeşil alan; meydan; yol
+pl|OFFICE|budynek biurowy; biurowiec
+nl|INDUSTRY|bedrijventerrein; bedrijvigheid; bedrijf
+fa|OFFICE|اداری; ساختمان اداری
+vi|RETAIL|thương mại; thương mại dịch vụ; đất thương mại dịch vụ; nhà hàng
+vi|NONE|đất nông nghiệp; nông nghiệp; công viên; cây xanh; đất giao thông
+zh|OFFICE|商务用地; 商务办公; 办公楼; 办公; 写字楼; 商務; 辦公樓; 辦公
+ja|MIXED|店舗兼住宅; 店舗併用住宅; 店舗付き住宅; 併用住宅
+ko|OFFICE|사무실; 업무시설; 업무용지; 오피스
+ko|INDUSTRY|일반공업지역; 준공업지역; 전용공업지역; 공업지역
+cs|INDUSTRY|výroba; výroba a skladování; výrobní plochy
+no|NONE|kjøreveg; veg; gate; parkering; friområde
+en|NONE|right of way; road; public right of way
+en|OFFICE|corporate headquarters; headquarters; administration; class a office
+en|RETAIL|f&b; food and beverage; food court; beauty salon
+de|INDUSTRY|Gewerbegebiet; Gewerbe; Gewerbefläche; Gewerbepark; Gewerbe und Industrie
+ko|RETAIL|근린생활시설; 제1종근린생활시설; 제2종근린생활시설
+ru|NONE|парк; сквер; парки и скверы
+da|RETAIL|indkøbscenter; butikscenter
+es|OFFICE|oficina; oficinas; oficinas administrativas; edificio de oficinas
+es|HOME|residencial densidad media; residencial densidad baja; residencial densidad alta; habitacional densidad media
+pt|HOME|residencial de baixa densidade; residencial de média densidade; residencial de alta densidade
+it|HOME|residenziale a bassa densità; residenziale a media densità
+fr|HOME|résidentiel faible densité; résidentiel moyenne densité; habitat dense
+en|HOME|low density residential; medium density residential; high density residential; low density; medium density; high density
+ar|HOME|سكني منخفض الكثافة; سكني متوسط الكثافة; سكني عالي الكثافة; كثافة منخفضة; كثافة متوسطة
+# Words that say nothing about the use
+en|UNKNOWN|zone; zone a; area; district; sector; land use; block; plot; parcel; lot; type; class; category; code; number; name; other; others; various; not specified; unspecified; special zone; first area; special area; buffer; overlay; protection area; investment; private; development area
+ar|UNKNOWN|منطقة; قطعة; بلك; حي; مخطط; نوع; فئة; رمز; رقم; اسم; أخرى; اخرى; غير محدد; غير معروف; منطقة خاصة; منطقة حماية; المنطقة الأولى; المنطقة الثانية; استثماري; قطاع; مالك; خاص
+fr|UNKNOWN|zone; secteur; parcelle; îlot; quartier; type; catégorie; autre; autres; divers; non défini; zone de protection
+de|UNKNOWN|Zone; Gebiet; Fläche; Flurstück; Bezirk; Typ; Kategorie; Sonstige; Sonstiges; Andere; unbekannt; Sondergebiet; Schutzgebiet
+es|UNKNOWN|zona; sector; manzana; parcela; distrito; tipo; categoría; otros; otro; varios; sin definir; zona especial; zona de protección
+pt|UNKNOWN|zona; setor; quadra; lote; bairro; tipo; categoria; outros; outro; diversos; não definido; zona especial
+it|UNKNOWN|zona; settore; lotto; particella; quartiere; tipo; categoria; altro; altri; varie; non definito
+tr|UNKNOWN|bölge; ada; parsel; mahalle; tip; tür; diğer; belirsiz; özel bölge
+ru|UNKNOWN|зона; район; квартал; участок; тип; категория; прочее; прочие; другое; иное; не определено
+nl|UNKNOWN|zone; gebied; perceel; wijk; type; overig; overige; onbekend
+pl|UNKNOWN|strefa; obszar; działka; dzielnica; typ; inne; pozostałe; nieokreślone
+id|UNKNOWN|zona; kawasan; blok; persil; kelurahan; jenis; lainnya; lain-lain
+fa|UNKNOWN|منطقه; ناحیه; بلوک; قطعه; محله; نوع; سایر; نامشخص
+ur|UNKNOWN|علاقہ; بلاک; پلاٹ; قسم; دیگر
+hi|UNKNOWN|क्षेत्र; खंड; भूखंड; प्रकार; अन्य
+zh|UNKNOWN|区域; 地块; 街区; 类型; 其他; 其它; 未知; 特别用途
+ja|UNKNOWN|地域; 区画; 街区; 種別; その他; 不明; 特別地区
+ko|UNKNOWN|지역; 구역; 필지; 유형; 기타; 미지정
+vi|UNKNOWN|khu vực; lô đất; loại; khác; chưa xác định
+th|UNKNOWN|พื้นที่; เขต; แปลง; ประเภท; อื่น ๆ
+# City centres: shops on the ground floor and offices above
+en|CENTRE|downtown; city centre; city center; town centre; town center; urban core; downtown core; central area; urban centre; urban center; metropolitan centre; regional centre; city core; midtown
+fr|CENTRE|centre-ville; centre urbain; zone centrale; hypercentre; cœur de ville; centralité; pôle de centralité; zone de centralité; secteur central; quartier central
+es|CENTRE|centro urbano; zona centro; centro de ciudad; centro de la ciudad; subcentro urbano; área central; zona central; centro; centralidad; centralidad urbana; distrito central; centro metropolitano
+pt|CENTRE|centro da cidade; área central; zona central; espaços centrais; espaço central; zona de centralidade; centralidade; centro urbano; centro; subcentro; bairro central
+it|CENTRE|centro città; zona centrale; centro urbano; area centrale; centro; centralità urbana; centro cittadino
+ro|CENTRE|zona centrală; centrul orașului; centru; centru urban; nucleu central
+ca|CENTRE|centre urbà; centre de la ciutat; zona centre; àrea central; centre
+eu|CENTRE|hirigunea; hiri erdigunea; erdigunea
+de|CENTRE|Stadtzentrum; Innenstadt; Stadtmitte; Kerngebiet; Kerngebiete; Zentrumszone; Zentrum; Stadtkern; Zentrumsgebiet; Innenstadtbereich; Stadtteilzentrum
+nl|CENTRE|centrum; stadscentrum; binnenstad; centrumgebied; stadshart; stadskern
+sv|CENTRE|stadskärna; centrum; centrumverksamhet; centrumändamål; innerstad; stadscentrum; centrumområde
+no|CENTRE|sentrum; sentrumsformål; bysentrum; bykjerne; sentrumsområde; sentrumskjerne
+da|CENTRE|bymidte; centerområde; bycenter; bykerne; centerformål; bymidteområde
+fi|CENTRE|keskusta; keskustatoiminnot; keskustatoimintojen alue; ydinkeskusta; kaupungin keskusta; keskusta-alue; kantakaupunki
+is|CENTRE|miðborg; miðbær; miðsvæði
+et|CENTRE|kesklinn; linnakeskus; keskuse maa-ala; südalinn
+lv|CENTRE|pilsētas centrs; pilsētas centra apbūve; centra teritorija; jauktas centra apbūves teritorija
+lt|CENTRE|miesto centras; centrinė dalis; centro teritorija; miesto centro teritorija
+pl|CENTRE|śródmieście; centrum miasta; centrum; zabudowa śródmiejska; strefa śródmiejska; ścisłe centrum
+cs|CENTRE|centrum města; střed města; plochy smíšené centrální; městské centrum; centrum; centrální území
+sk|CENTRE|centrum mesta; stred mesta; centrálna mestská zóna; mestské centrum; centrum
+hu|CENTRE|városközpont; belváros; központi vegyes; településközpont; településközponti vegyes terület; alközpont
+sl|CENTRE|mestno središče; središče mesta; območja centralnih dejavnosti; centralne dejavnosti; mestno jedro
+hr|CENTRE|centar grada; gradsko središte; središte grada; centralna zona; gradski centar; centar
+sr|CENTRE|центар града; градски центар; централне активности; центар; централна зона; градско језгро; centralne aktivnosti
+mk|CENTRE|центар на градот; централно градско подрачје; центар
+bg|CENTRE|градски център; център на града; централна градска част; център; идеален център; централна зона
+ru|CENTRE|центр города; городской центр; центральная зона; центр; общегородской центр; центральная часть города; зона центра
+uk|CENTRE|центр міста; міський центр; центральна зона; центр; загальноміський центр; центральна частина міста; середмістя
+be|CENTRE|цэнтр горада; гарадскі цэнтр
+el|CENTRE|κέντρο πόλης; κέντρο της πόλης; κεντρικές λειτουργίες; κεντρικές λειτουργίες πόλης; αστικό κέντρο; κεντρική περιοχή; πολεοδομικό κέντρο; κέντρο
+tr|CENTRE|kent merkezi; şehir merkezi; kasaba merkezi; alt merkez; ilçe merkezi; merkez
+az|CENTRE|şəhər mərkəzi; mərkəz; mərkəzi zona
+uz|CENTRE|shahar markazi; markaz
+kk|CENTRE|қала орталығы; орталық
+ar|CENTRE|وسط المدينة; مركز المدينة; المنطقة المركزية; وسط البلد; مركز حضري; محور رئيسي; محور تجاري رئيسي
+fa|CENTRE|مرکز شهر; هسته مرکزی شهر; مرکز منطقه; مرکز ناحیه; بافت مرکزی; محدوده مرکزی
+ur|CENTRE|شہر کا مرکز; مرکزی علاقہ; مرکز شہر; ڈاؤن ٹاؤن
+ps|CENTRE|د ښار مرکز
+ku|CENTRE|ناوەندی شار; navenda bajêr
+he|CENTRE|מרכז העיר; מרכז עירוני; אזור מרכזי; מרכז עיר; לב העיר
+hi|CENTRE|शहर का केंद्र; नगर केंद्र; सिटी सेंटर; केंद्रीय क्षेत्र; डाउनटाउन; जिला केंद्र
+bn|CENTRE|শহরের কেন্দ্র; নগর কেন্দ্র; শহর কেন্দ্র; কেন্দ্রীয় এলাকা; ডাউনটাউন
+ta|CENTRE|நகர மையம்; மத்திய பகுதி
+te|CENTRE|నగర కేంద్రం; పట్టణ కేంద్రం
+mr|CENTRE|शहर केंद्र; शहराचे केंद्र; मध्यवर्ती भाग
+gu|CENTRE|શહેર કેન્દ્ર; નગર કેન્દ્ર
+pa|CENTRE|ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ
+ml|CENTRE|നഗര കേന്ദ്രം; നഗരമധ്യം
+kn|CENTRE|ನಗರ ಕೇಂದ್ರ
+ne|CENTRE|शहर केन्द्र; नगर केन्द्र
+th|CENTRE|ใจกลางเมือง; ศูนย์กลางเมือง; ย่านใจกลางเมือง; เขตใจกลางเมือง
+km|CENTRE|កណ្តាលទីក្រុង; កណ្តាលក្រុង
+my|CENTRE|မြို့လယ်; မြို့လယ်ခေါင်
+vi|CENTRE|trung tâm thành phố; trung tâm đô thị; khu trung tâm; khu vực trung tâm
+id|CENTRE|pusat kota; kawasan pusat kota; subpusat kota; sub pusat kota; pusat pelayanan kota
+ms|CENTRE|pusat bandar; pusat bandaraya; pusat bandar raya; pusat pekan
+tl|CENTRE|sentro ng lungsod; sentro ng bayan; poblacion
+zh|CENTRE|市中心; 城市中心; 城市中心区; 中心城区; 镇中心; 中心区; 副中心; 城市副中心; 市區中心; 鎮中心; 城鎮中心; 中心地區; 都會中心
+ja|CENTRE|都心; 都心部; 中心市街地; 副都心; 都市中心; 中心部; 中心地区
+ko|CENTRE|도심; 도심지; 도심지역; 도심부; 부도심; 시내 중심가; 중심지
+mn|CENTRE|хотын төв
+sw|CENTRE|katikati ya jiji; katikati ya mji; kitovu cha jiji
+am|CENTRE|መሃል ከተማ; የከተማ ማዕከል
+af|CENTRE|middestad; stadskern; stadsentrum
+sq|CENTRE|qendra e qytetit; qendër qyteti; zona qendrore
+ka|CENTRE|ქალაქის ცენტრი; ცენტრი
+hy|CENTRE|քաղաքի կենտրոն; կենտրոն
+so|CENTRE|bartamaha magaalada; xarunta magaalada
+cy|CENTRE|canol y ddinas; canol tref; canol y dref
+ga|CENTRE|lár na cathrach; lár an bhaile
+# Old towns and busy streets: shops on the ground floor and homes above
+en|MIXED|old town; old city; historic centre; historic center; historic core; historic city centre; transit oriented development; urban village; main street; high street
+fr|MIXED|centre historique; centre ancien; vieille ville; cœur historique; quartier ancien; centre-bourg; noyau villageois; habitat et commerces
+es|MIXED|casco antiguo; centro histórico; casco histórico; casco viejo; ciudad vieja; zona histórica; corredor urbano
+pt|MIXED|centro histórico; cidade velha; centro antigo; núcleo histórico; zona histórica; corredor urbano; zona mista
+it|MIXED|centro storico; città storica; nucleo storico; nuclei storici; città antica; tessuto storico; zona mista
+ro|MIXED|centrul istoric; centru istoric; oraș vechi; zona istorică
+ca|MIXED|nucli antic; centre històric; casc antic
+de|MIXED|Altstadt; historische Altstadt; historischer Ortskern; historisches Zentrum; Kernzone; Dorfgebiet; Dorfgebiete; Dorfkern
+nl|MIXED|historisch centrum; oude stad; historische binnenstad; dorpskern
+sv|MIXED|gamla stan; historisk stadskärna
+no|MIXED|gamlebyen; historisk sentrum
+da|MIXED|gammel by; historisk bymidte
+fi|MIXED|vanhakaupunki; historiallinen keskusta
+et|MIXED|vanalinn; ajalooline kesklinn
+lv|MIXED|vecpilsēta; vēsturiskais centrs
+lt|MIXED|senamiestis; istorinis centras
+pl|MIXED|stare miasto; centrum historyczne; starówka; historyczne śródmieście
+cs|MIXED|historické centrum; historické jádro; staré město
+sk|MIXED|staré mesto; historické centrum; historické jadro
+hu|MIXED|óváros; történelmi városközpont; történelmi belváros
+sl|MIXED|staro mesto; staro mestno jedro; historično jedro
+hr|MIXED|stari grad; povijesna jezgra; staro gradsko središte
+sr|MIXED|стари град; старо градско језгро; историјско језгро; istorijsko jezgro
+bg|MIXED|стар град; исторически център; старият град
+ru|MIXED|старый город; исторический центр; историческая часть города; историческая застройка
+uk|MIXED|старе місто; історичний центр; історична забудова
+el|MIXED|ιστορικό κέντρο; παλιά πόλη; παραδοσιακός οικισμός
+tr|MIXED|tarihi kent merkezi; eski şehir; tarihi merkez; tarihi çarşı
+az|MIXED|köhnə şəhər; tarixi mərkəz
+fa|MIXED|بافت تاریخی; بافت قدیم; شهر قدیم; بافت کهن
+ur|MIXED|پرانا شہر; اندرون شہر
+he|MIXED|העיר העתיקה; עיר עתיקה; מרכז היסטורי; עירוני מעורב; שימושים מעורבים
+ar|MIXED|المدينة القديمة; البلدة القديمة; الوسط التاريخي
+hi|MIXED|पुराना शहर; पुरानी बस्ती
+bn|MIXED|পুরান শহর; পুরনো শহর
+zh|MIXED|老城区; 旧城区; 老城; 古城; 舊城區; 历史城区; 歷史城區
+ja|MIXED|旧市街; 旧市街地; 歴史的市街地
+ko|MIXED|구시가지; 구도심; 원도심
+vi|MIXED|phố cổ; khu phố cổ
+id|MIXED|kota tua; kota lama; kawasan kota tua; campuran perumahan dan perdagangan; campuran
+ms|MIXED|bandar lama; pembangunan bercampur
+th|MIXED|เมืองเก่า; ย่านเมืองเก่า
+ka|MIXED|ძველი ქალაქი; ისტორიული ცენტრი
+hy|MIXED|հին քաղաք; պատմական կենտրոն
+sq|MIXED|qendra historike; qyteti i vjetër
+sw|MIXED|mji mkongwe
+# Centres of a neighbourhood or village: local shops
+fr|RETAIL|centre de quartier; polarité commerciale; linéaire commercial
+de|RETAIL|Nahversorgungszentrum; Nahversorgung; Quartierszentrum; Ortszentrum; Ortsmitte; Ortsteilzentrum; Dorfzentrum; Einkaufszentrum
+es|RETAIL|centro de barrio; comercio de barrio; centro vecinal
+pt|RETAIL|centro de bairro; comércio de bairro
+it|RETAIL|centro di quartiere; negozi di vicinato
+tr|RETAIL|mahalle merkezi; semt merkezi; yerel ticaret merkezi; akaryakıt istasyonu; akaryakıt ve servis istasyonu; benzin istasyonu
+fa|RETAIL|مرکز محله; مرکز برزن
+nl|RETAIL|buurtwinkelcentrum; wijkwinkelcentrum; winkelcentrum
+pl|RETAIL|centrum lokalne; lokalne centrum usługowe; tereny zabudowy usługowej; tereny usług; centrum handlowe
+el|RETAIL|τοπικό κέντρο; κέντρο γειτονιάς; τοπικό κέντρο συνοικίας
+zh|RETAIL|邻里中心; 社区商业; 社區商業
+ko|RETAIL|근린생활시설; 제1종근린생활시설; 제2종근린생활시설
+ja|RETAIL|近隣センター
+sv|RETAIL|drivmedel; drivmedelsförsäljning
+fi|RETAIL|liikerakennusten korttelialue; ostoskeskus
+# More official classes
+it|NONE|viabilità; strade; rete stradale; infrastrutture stradali
+pt|NONE|sistema viário; vias; rede viária
+pt|HOTEL|espaços turísticos; empreendimentos turísticos
+tr|LEISURE|spor alanı; spor tesisi; spor tesisleri alanı
+de|INDUSTRY|Bergbaubetrieb; Bergbau; Tagebau
+vi|EDUCATION|cơ sở giáo dục và đào tạo; đất cơ sở giáo dục và đào tạo; đất xây dựng cơ sở giáo dục
+th|LOGISTICS|ที่ดินประเภทคลังสินค้า; คลังสินค้า
+fa|HOTEL|جهانگردی و پذیرایی; جهانگردی
+da|HOME|sommerhusområde; sommerhuse
+fi|OFFICE|toimistorakennusten korttelialue; työpaikka-alue
+fi|INDUSTRY|teollisuusrakennusten korttelialue
+hr|INDUSTRY|gospodarska namjena; gospodarska zona
+en|HEALTH|medical center; medical centre; health center
+en|RETAIL|shopping center; shopping centre
+en|LEISURE|sports center; cultural center; recreation center; arts center
+en|COMMUNITY|community center; community centre
+en|OFFICE|business center; financial center; research center; science park; technology park; employment center
+en|EDUCATION|education center; training center
+en|PUBLIC|civic center; detention center
+# Detailed uses: homes of all kinds, homes with shops, workshops, stores, public buildings, care, halls, plants, farmland
+en|HOME|student accommodation; student housing; hall of residence; social housing; public housing; affordable housing; worker housing; mobile home park
+en|MIXED|shophouse; live work; apartments over shops; urban mix with residential
+en|INDUSTRY|printing works; packing house; grain elevator; slaughterhouse; auto repair shop; concrete plant; carpentry; blacksmith
+en|LOGISTICS|truck terminal; container yard; cold storage; freight terminal; open storage; distribution center
+en|LEISURE|wedding hall; banquet hall; event hall; commercial recreation; swimming pool
+en|HOTEL|commercial accommodation; serviced apartments
+en|PUBLIC|prison and correctional facilities; correctional facility; jail
+en|RETAIL|hawker centre; night market; strip development; service station; vehicle service station
+en|OTHER|mass rapid transit; light rail transit; recycling plant; water tank; boiler house
+fr|HOME|logements sociaux; logement social; résidence étudiante; foyer étudiant; habitat social; résidence universitaire
+fr|MIXED|logements et commerces; habitations et commerces; logement et commerce; commerce en rez-de-chaussée; immeuble mixte
+fr|INDUSTRY|imprimerie; abattoir; garage automobile; centrale à béton; menuiserie; zone d'activités; zone d'activités économiques; activités économiques; parc d'activités
+fr|LOGISTICS|entrepôt frigorifique; terminal à conteneurs; gare de fret; plate-forme de distribution
+fr|PUBLIC|hôtel de ville; mairie; préfecture; tribunal; palais de justice; commissariat; gendarmerie; centre pénitentiaire
+fr|HEALTH|maison de retraite; ehpad; polyclinique; dispensaire; cabinet dentaire
+fr|LEISURE|salle des fêtes; salle de mariage; salle polyvalente; piscine municipale; centre aquatique
+fr|RETAIL|station-service; station service; concessionnaire automobile; boulangerie
+fr|OFFICE|siège social; siège d'entreprise; professions libérales
+fr|NONE|terres arables; cimetière; terrain à bâtir; vergers
+fr|OTHER|déchetterie; déchèterie; centre de tri; traitement des déchets; chaufferie; château d'eau
+es|HOME|vivienda de interés social; vivienda social; vivienda pública; residencia de estudiantes; residencia universitaria
+es|MIXED|vivienda con comercio; vivienda y comercio; comercio y vivienda; vivienda con comercio en planta baja; casa habitación con comercio
+es|INDUSTRY|imprenta; artes gráficas; matadero; taller mecánico; planta de concreto; carpintería; herrería
+es|LOGISTICS|almacén frigorífico; cámara frigorífica; patio de contenedores; terminal de carga
+es|PUBLIC|juzgado; juzgados; palacio de justicia; comisaría; ayuntamiento; prisión; cárcel
+es|HEALTH|residencia de ancianos; residencia de mayores; asilo de ancianos; policlínica; consultorio médico
+es|LEISURE|salón de eventos; salón de fiestas; salón de bodas; piscina municipal
+es|RETAIL|gasolinera; estación de servicio; concesionario; tienda de abarrotes
+es|OFFICE|sede corporativa; sede social; despachos profesionales
+es|NONE|cultivos; tierras de cultivo; cementerio; solar edificable; frutales
+es|OTHER|planta de reciclaje; tratamiento de residuos; depuradora; depósito de agua
+pt|HOME|habitação social; habitação de interesse social; residência estudantil; moradia estudantil
+pt|MIXED|residencial e comercial; residencial com comércio; residencial com comércio no térreo; habitação e comércio; comércio e residência
+pt|INDUSTRY|gráfica; tipografia; matadouro; frigorífico industrial; oficina mecânica; serralheria; marcenaria
+pt|LOGISTICS|galpão; galpões; armazém frigorífico; terminal de contentores; terminal de contêineres; terminal de cargas
+pt|PUBLIC|prefeitura; prefeitura municipal; câmara municipal; paços do concelho; fórum; tribunal; delegacia; esquadra de polícia; presídio
+pt|HEALTH|lar de idosos; casa de repouso; policlínica; unidade básica de saúde
+pt|LEISURE|salão de festas; salão de eventos; piscina municipal
+pt|RETAIL|posto de gasolina; posto de combustíveis; concessionária de veículos
+pt|OFFICE|sede da empresa; escritórios profissionais
+pt|NONE|culturas; terras aráveis; cemitério; terreno baldio; pomar
+pt|OTHER|estação de tratamento de esgoto; estação de tratamento de água; reciclagem; caixa d'água
+it|HOME|edilizia popolare; edilizia sociale; residenza universitaria; studentato
+it|MIXED|abitazioni e negozi; residenziale e commerciale; residenza con negozi al piano terra
+it|INDUSTRY|officina; officine; autofficina; carrozzeria; tipografia; macello; falegnameria
+it|LOGISTICS|magazzino frigorifero; terminal container; scalo merci
+it|PUBLIC|carabinieri; caserma; caserma dei carabinieri; questura; tribunale; municipio; carcere
+it|HEALTH|casa di riposo; poliambulatorio; residenza sanitaria assistenziale; studio medico
+it|LEISURE|sala ricevimenti; sala matrimoni; piscina comunale
+it|RETAIL|distributore di carburante; stazione di servizio; concessionaria auto
+it|OFFICE|studi professionali; studio professionale; sede aziendale
+it|NONE|seminativo; seminativi; colture; uliveto; oliveto; vigneto; cimitero; lotto edificabile
+it|OTHER|isola ecologica; impianto di depurazione; trattamento rifiuti; centrale termica
+ro|HOME|cămin studențesc; locuințe sociale
+ro|MIXED|locuințe cu spații comerciale; locuințe și comerț; locuințe cu spații comerciale la parter
+ro|INDUSTRY|tipografie; abator; service auto; atelier de tâmplărie
+ro|LOGISTICS|depozit frigorific; terminal de containere
+ro|PUBLIC|primărie; tribunal; judecătorie; poliție; penitenciar
+ro|HEALTH|policlinică; cămin de bătrâni; dispensar; cabinet medical
+ro|EDUCATION|grădiniță; creșă; liceu
+ro|LEISURE|sală de evenimente; sală de nunți; piscină
+ro|RETAIL|benzinărie; reprezentanță auto
+ro|NONE|teren arabil; cimitir; teren viran
+ro|OTHER|stație de epurare; centrală termică
+ca|HOME|habitatge social; residència d'estudiants
+ca|MIXED|habitatge i comerç
+ca|PUBLIC|ajuntament; jutjat; comissaria
+ca|RETAIL|benzinera
+de|HOME|Studentenwohnheim; Sozialwohnungen; Wohnheim; Sozialer Wohnungsbau
+de|MIXED|Wohnen und Einzelhandel; Wohnen mit Läden; Wohn- und Geschäftshaus; Wohnungen und Läden
+de|INDUSTRY|Druckerei; Schlachthof; Autowerkstatt; Kfz-Werkstatt; Betonwerk; Schreinerei; Schlosserei
+de|LOGISTICS|Kühlhaus; Containerterminal; Güterbahnhof; Lagerplatz
+de|PUBLIC|Gericht; Amtsgericht; Landgericht; Rathaus; Finanzamt; Polizeiwache; Justizvollzugsanstalt
+de|HEALTH|Altenheim; Pflegeheim; Seniorenheim; Poliklinik; Ärztehaus
+de|LEISURE|Freibad; Hallenbad; Schwimmbad; Veranstaltungshalle; Festsaal
+de|RETAIL|Tankstelle; Autohaus; Bäckerei
+de|OFFICE|Firmensitz; Hauptverwaltung; Firmenzentrale
+de|NONE|Ackerfläche; Ackerland; Baugrundstück; Obstplantage; Friedhof
+de|OTHER|Recyclinghof; Wertstoffhof; Heizwerk; Wasserturm; Umspannwerk; Kläranlage
+nl|HOME|studentenhuisvesting; studentenwoningen; sociale huurwoningen
+nl|MIXED|wonen en winkels; wonen boven winkels; winkel-woonhuis
+nl|INDUSTRY|drukkerij; slachthuis; garagebedrijf; autogarage; betoncentrale; timmerfabriek
+nl|LOGISTICS|koelhuis; containerterminal; vrachtterminal
+nl|PUBLIC|rechtbank; gemeentehuis; stadhuis; politiebureau; gevangenis
+nl|HEALTH|verzorgingshuis; verpleeghuis; polikliniek
+nl|LEISURE|feestzaal; evenementenhal; zwembad
+nl|RETAIL|tankstation; benzinestation; autodealer
+nl|OFFICE|hoofdkantoor
+nl|NONE|bouwland; akkerbouw; bouwkavel; boomgaard
+nl|OTHER|milieustraat; rioolwaterzuivering; watertoren
+sv|HOME|studentbostäder; studentlägenheter; sociala bostäder
+sv|MIXED|bostäder och butiker; bostäder med butiker i bottenvåningen; bostäder och handel
+sv|INDUSTRY|tryckeri; slakteri; bilverkstad; snickeri
+sv|LOGISTICS|kylhus; containerterminal; godsterminal
+sv|PUBLIC|stadshus; kommunhus; polisstation; brandstation; tingsrätt; fängelse
+sv|HEALTH|äldreboende; vårdhem; vårdcentral
+sv|LEISURE|festlokal; simhall; badhus
+sv|NONE|kyrkogård; begravningsplats; åkermark; obebyggd tomt
+sv|OFFICE|huvudkontor
+sv|OTHER|återvinningscentral; reningsverk; värmeverk
+no|HOME|studentboliger; studenthybler; sosiale boliger
+no|MIXED|boliger og forretninger; bolig og næring
+no|INDUSTRY|trykkeri; slakteri; bilverksted
+no|LOGISTICS|kjølelager; containerterminal
+no|PUBLIC|rådhus; politistasjon; brannstasjon; tinghus; fengsel
+no|HEALTH|sykehjem; aldershjem; legesenter
+no|LEISURE|selskapslokale; svømmehall
+no|NONE|kirkegård; gravplass; dyrket mark; ubebygd tomt
+da|HOME|kollegium; ungdomsboliger; almene boliger
+da|MIXED|boliger og butikker; bolig og erhverv
+da|INDUSTRY|trykkeri; slagteri; autoværksted
+da|LOGISTICS|kølehus; containerterminal
+da|PUBLIC|rådhus; politistation; brandstation; retsbygning; fængsel
+da|HEALTH|plejehjem; ældrebolig; lægehus
+da|LEISURE|festsal; svømmehal
+da|NONE|kirkegård; agerjord; ubebygget grund
+fi|HOME|opiskelija-asunnot; opiskelija-asuntola; vuokra-asunnot
+fi|MIXED|asuntoja ja liiketiloja; asuin- ja liikerakennusten korttelialue; asuminen ja kauppa
+fi|INDUSTRY|kirjapaino; teurastamo; autokorjaamo
+fi|LOGISTICS|kylmävarasto; konttiterminaali; rahtiterminaali
+fi|PUBLIC|kaupungintalo; poliisiasema; paloasema; käräjäoikeus; vankila
+fi|HEALTH|vanhainkoti; palvelutalo; lääkäriasema
+fi|LEISURE|juhlasali; uimahalli
+fi|RETAIL|huoltoasema; autoliike
+fi|NONE|hautausmaa; peltomaa; rakentamaton tontti
+pl|HOME|akademik; dom studencki; mieszkania socjalne; bursa
+pl|MIXED|mieszkania i sklepy; mieszkania z usługami w parterze; zabudowa mieszkaniowo-usługowa
+pl|INDUSTRY|drukarnia; ubojnia; rzeźnia; warsztat samochodowy; betoniarnia; stolarnia
+pl|LOGISTICS|chłodnia; terminal kontenerowy; plac składowy
+pl|PUBLIC|sąd rejonowy; prokuratura; ratusz; komisariat; zakład karny
+pl|HEALTH|przychodnia; przychodnia zdrowia; poradnia; dom opieki; dom pomocy społecznej
+pl|LEISURE|sala weselna; dom weselny; pływalnia; basen
+pl|RETAIL|stacja paliw; stacja benzynowa; salon samochodowy
+pl|OFFICE|siedziba firmy
+pl|NONE|cmentarz; grunty orne; działka budowlana
+pl|OTHER|oczyszczalnia ścieków; ciepłownia; kotłownia; punkt zbiórki odpadów
+cs|HOME|studentská kolej; kolej studentů; ubytovna; sociální byty
+cs|MIXED|byty a obchody; bydlení a obchod; bytový dům s obchody
+cs|INDUSTRY|tiskárna; jatka; autoservis; betonárna; truhlárna
+cs|LOGISTICS|chladírna; kontejnerový terminál; překladiště
+cs|PUBLIC|soud; okresní soud; radnice; policejní stanice; věznice
+cs|HEALTH|poliklinika; domov důchodců; domov pro seniory; ordinace
+cs|LEISURE|svatební síň; společenský sál; plavecký bazén
+cs|RETAIL|čerpací stanice; autosalon
+cs|NONE|stavební parcela; stavební pozemek; stavební pozemky; orná půda; hřbitov; ovocný sad
+cs|OTHER|čistírna odpadních vod; kotelna; sběrný dvůr
+sk|HOME|študentský domov; internát; sociálne byty
+sk|MIXED|byty a obchody; bývanie a obchod
+sk|INDUSTRY|tlačiareň; bitúnok; autoservis
+sk|LOGISTICS|chladiareň; prekladisko
+sk|PUBLIC|súd; radnica; policajná stanica; väznica
+sk|HEALTH|poliklinika; domov dôchodcov; ambulancia
+sk|NONE|stavebný pozemok; orná pôda; cintorín
+hu|HOME|diákszálló; kollégium; szociális lakások
+hu|MIXED|lakások és üzletek; lakó- és üzletház
+hu|INDUSTRY|nyomda; vágóhíd; autószerviz; autójavító
+hu|LOGISTICS|hűtőház; konténerterminál
+hu|PUBLIC|bíróság; városháza; polgármesteri hivatal; rendőrség; börtön
+hu|HEALTH|orvosi rendelő; idősek otthona; szakrendelő
+hu|LEISURE|rendezvényterem; esküvői terem; uszoda
+hu|NONE|szántó; temető; építési telek; gyümölcsös
+sl|HOME|študentski dom; socialna stanovanja
+sl|INDUSTRY|tiskarna; klavnica; avtoservis
+sl|PUBLIC|sodišče; mestna hiša; policijska postaja
+sl|HEALTH|dom za starejše; zdravstveni dom
+hr|HOME|studentski dom; socijalni stanovi
+hr|MIXED|stanovi i trgovine; stambeno i poslovno
+hr|INDUSTRY|tiskara; klaonica; autoservis
+hr|PUBLIC|sud; gradska vijećnica; policijska postaja; zatvor
+hr|HEALTH|dom za starije; dom zdravlja; poliklinika
+hr|LEISURE|svadbeni salon; bazen
+sr|HOME|студентски дом; социјални станови
+sr|MIXED|станови и продавнице; стамбено пословни објекат
+sr|INDUSTRY|штампарија; кланица; аутосервис
+sr|PUBLIC|суд; градска кућа; полицијска станица; затвор
+sr|HEALTH|дом здравља; дом за старе; поликлиника
+sr|LEISURE|свадбени салон; базен
+bg|HOME|студентско общежитие; общежитие; социални жилища
+bg|MIXED|жилища и магазини; жилищна сграда с магазини
+bg|INDUSTRY|печатница; кланица; автосервиз
+bg|LOGISTICS|хладилен склад; контейнерен терминал
+bg|PUBLIC|съд; община; кметство; полицейски участък; затвор
+bg|HEALTH|поликлиника; дом за възрастни хора; лекарски кабинет
+bg|LEISURE|ритуална зала; плувен басейн
+bg|NONE|гробище; обработваема земя; незастроен терен
+ru|HOME|студенческое общежитие; общежитие; социальное жильё
+ru|MIXED|жилые дома с магазинами; жильё и торговля; жилой дом с нежилыми помещениями на первом этаже; жилая застройка со встроенными магазинами
+ru|INDUSTRY|мясокомбинат; хлебозавод; молокозавод; типография; бойня; автосервис; станция технического обслуживания; столярный цех
+ru|LOGISTICS|овощная база; оптовая база; складская база; холодильный склад; контейнерный терминал; грузовой терминал
+ru|PUBLIC|суд; здание суда; прокуратура; мэрия; отделение полиции; налоговая инспекция; тюрьма
+ru|EDUCATION|институт; училище; техникум; объекты образования; зона объектов образования; объекты дошкольного образования
+ru|HEALTH|дом престарелых; поликлиника; амбулатория; стоматологическая клиника
+ru|LEISURE|дворец бракосочетания; банкетный зал; плавательный бассейн
+ru|RETAIL|азс; автозаправочная станция; автосалон
+ru|OFFICE|головной офис; штаб-квартира компании
+ru|NONE|пашня; кладбище; пустырь; земельный участок под строительство; фруктовый сад
+ru|OTHER|котельная; водозабор; насосная станция; очистные сооружения; мусороперерабатывающий завод; водонапорная башня
+uk|HOME|приватний будинок; приватні будинки; гуртожиток; студентський гуртожиток; соціальне житло
+uk|MIXED|житлові будинки з магазинами; житло і торгівля
+uk|INDUSTRY|друкарня; м'ясокомбінат; автосервіс; хлібозавод
+uk|LOGISTICS|холодильний склад; контейнерний термінал
+uk|PUBLIC|суд; міська рада; відділення поліції; в'язниця
+uk|HEALTH|поліклініка; будинок для літніх людей; амбулаторія
+uk|LEISURE|банкетний зал; плавальний басейн
+uk|NONE|рілля; кладовище; пустир
+uk|OTHER|котельня; очисні споруди
+el|HOME|φοιτητική εστία; εργατικές κατοικίες; κοινωνική κατοικία
+el|MIXED|κατοικίες και καταστήματα; κατοικία με καταστήματα στο ισόγειο
+el|INDUSTRY|τυπογραφείο; σφαγείο; συνεργείο αυτοκινήτων; ξυλουργείο
+el|LOGISTICS|ψυκτική αποθήκη; σταθμός εμπορευματοκιβωτίων
+el|PUBLIC|δικαστήριο; δημαρχείο; αστυνομικό τμήμα; φυλακή
+el|HEALTH|οίκος ευγηρίας; πολυϊατρείο; ιατρείο
+el|LEISURE|αίθουσα εκδηλώσεων; κολυμβητήριο
+el|RETAIL|πρατήριο καυσίμων; έκθεση αυτοκινήτων
+el|NONE|νεκροταφείο; αρόσιμη γη; οικόπεδο
+tr|HOME|öğrenci yurdu; sosyal konut; toplu konut; lojman
+tr|MIXED|konut ve dükkan; altı dükkan üstü konut; konut altı ticaret
+tr|INDUSTRY|mezbaha; kesimhane; matbaa; oto tamirhanesi; oto sanayi; marangozhane; beton santrali
+tr|LOGISTICS|soğuk hava deposu; konteyner terminali; kargo terminali
+tr|PUBLIC|kaymakamlık; valilik; hükümet konağı; muhtarlık; emniyet müdürlüğü; polis merkezi; karakol; adliye; cezaevi
+tr|HEALTH|huzurevi; poliklinik; sağlık ocağı; muayenehane
+tr|LEISURE|düğün salonu; düğün salonları; balo salonu; yüzme havuzu
+tr|RETAIL|oto galeri; otomobil galerisi; benzinlik
+tr|OFFICE|şirket merkezi; genel müdürlük; serbest meslek ofisleri
+tr|WORSHIP|mescit; mescid
+tr|NONE|park alanı; park; parklar; park ve bahçe; tarla; mezarlık; boş arsa; bağ; zeytinlik
+tr|OTHER|arıtma tesisi; atık su arıtma tesisi; su arıtma tesisi; geri dönüşüm tesisi; su deposu
+az|HOME|tələbə yataqxanası; yataqxana
+az|PUBLIC|məhkəmə; polis bölməsi; icra hakimiyyəti
+az|HEALTH|poliklinika; qocalar evi
+az|LEISURE|şadlıq evi; üzgüçülük hovuzu
+fa|HOME|خوابگاه دانشجویی; خوابگاه; مسکن مهر; مسکن اجتماعی
+fa|MIXED|مسکونی با تجاری همکف; مسکونی و تجاری; تجاری و مسکونی
+fa|INDUSTRY|چاپخانه; کشتارگاه; تعمیرگاه; نجاری; آهنگری; بتن سازی
+fa|LOGISTICS|سردخانه; پایانه بار; پایانه کانتینری
+fa|PUBLIC|کلانتری; پاسگاه; دادگاه; فرمانداری; استانداری; زندان; اداره گذرنامه
+fa|HEALTH|خانه سالمندان; پلی کلینیک; مطب; مرکز بهداشت
+fa|LEISURE|تالار عروسی; تالار پذیرایی; تالار; استخر
+fa|RETAIL|پمپ بنزین; نمایشگاه اتومبیل; نمایشگاه خودرو
+fa|OFFICE|دفتر مرکزی شرکت; دفتر کار
+fa|NONE|زمین زراعی; قبرستان; زمین خالی
+fa|OTHER|تصفیه خانه; تصفیه خانه فاضلاب; موتورخانه; بازیافت
+ur|HOME|فلیٹ; فلیٹس; اپارٹمنٹ; ہاسٹل
+ur|MIXED|رہائشی اور تجارتی; رہائشی و تجارتی
+ur|INDUSTRY|چھاپہ خانہ; مذبح خانہ; ورکشاپ
+ur|PUBLIC|عدالت; تھانہ; جیل; ٹاؤن ہال
+ur|HEALTH|کلینک; ڈسپنسری; شفاخانہ
+ur|LEISURE|شادی ہال; سوئمنگ پول
+ur|RETAIL|پٹرول پمپ; سی این جی اسٹیشن
+ar|HOME|سكن طلاب; سكن عمال; شقق سكنية; إسكان شعبي
+ar|MIXED|شقق ومحلات; محلات وشقق; محلات في الدور الأرضي وسكن في الأعلى
+ar|INDUSTRY|مطبعة; مسلخ; منجرة; نجارة; حدادة; ورشة ألمنيوم; محطة خرسانة; مصنع بلك
+ar|LOGISTICS|ساحة حاويات; محطة شحن; مخزن مبرد; مخازن تبريد
+ar|PUBLIC|إمارة; جوازات; محكمة; سجن; أحوال مدنية; مركز شرطة
+ar|HEALTH|مركز أسنان; مركز رعاية أولية; دار مسنين; مركز صحي; مركز علاج طبيعي; مركز طبي
+ar|LEISURE|قاعة أفراح; مسبح; صالة مناسبات; مركز ترفيهي; مركز رياضي; مركز ثقافي
+ar|RETAIL|مشغل نسائي; مركز تجميل; مركز تسوق; محطة بنزين; مركز صيانة سيارات
+ar|EDUCATION|تحفيظ قرآن; مركز تدريب; مركز تعليمي
+ar|OFFICE|مقر شركة; مقر رئيسي لشركة; مركز أعمال; مركز أبحاث
+ar|COMMUNITY|مركز اجتماعي; مركز مجتمعي; مركز خدمة المجتمع
+ar|WORSHIP|مركز إسلامي
+ar|OTHER|مركز بيانات; خزان مياه; مركز اتصالات
+ar|NONE|ارتداد; ارتدادات; أرض زراعية; مقابر
+he|HOME|מעונות סטודנטים; דיור ציבורי; דיור מוגן
+he|MIXED|מגורים עם מסחר; דירות מעל חנויות
+he|INDUSTRY|מוסך; מוסכים; נגרייה; בית מלאכה; בית דפוס; בית מטבחיים
+he|LOGISTICS|בית קירור; מסוף מכולות
+he|PUBLIC|בית משפט; עירייה; תחנת משטרה; כלא
+he|HEALTH|בית אבות; קופת חולים; מרפאת שיניים
+he|LEISURE|אולם אירועים; בריכת שחייה
+he|NONE|בית עלמין; שדה חקלאי; מגרש ריק
+hi|HOME|छात्रावास; सामाजिक आवास
+hi|MIXED|आवास और दुकानें; आवासीय सह वाणिज्यिक
+hi|INDUSTRY|छापाखाना; बूचड़खाना; मरम्मत कार्यशाला
+hi|LOGISTICS|शीत भंडार; कोल्ड स्टोरेज
+hi|PUBLIC|न्यायालय; नगर निगम; पुलिस थाना; जेल
+hi|HEALTH|क्लिनिक; औषधालय; दवाखाना; स्वास्थ्य केंद्र; वृद्धाश्रम
+hi|LEISURE|विवाह भवन; बैंक्वेट हॉल; तरणताल; सामुदायिक खेल केंद्र
+hi|NONE|कृषि भूमि; कब्रिस्तान; श्मशान; खाली प्लॉट
+bn|HOME|ছাত্রাবাস; ছাত্রী নিবাস
+bn|MIXED|আবাসিক ও বাণিজ্যিক
+bn|INDUSTRY|ছাপাখানা; কসাইখানা; গ্যারেজ
+bn|LOGISTICS|হিমাগার; কন্টেইনার ইয়ার্ড
+bn|PUBLIC|আদালত; থানা; কারাগার; নগর ভবন
+bn|HEALTH|ক্লিনিক; বৃদ্ধাশ্রম; স্বাস্থ্য কেন্দ্র
+bn|LEISURE|কমিউনিটি সেন্টার; সুইমিং পুল
+bn|NONE|কবরস্থান; কৃষি জমি
+id|HOME|asrama mahasiswa; asrama; rumah kos; kos-kosan; rumah susun sederhana
+id|MIXED|rumah toko; ruko; hunian dan toko
+id|INDUSTRY|percetakan; rumah potong hewan; bengkel mobil
+id|LOGISTICS|gudang pendingin; terminal peti kemas
+id|PUBLIC|kantor kelurahan; kantor desa; kantor kecamatan; kantor bupati; pengadilan; kantor polisi; penjara; lembaga pemasyarakatan
+id|HEALTH|panti jompo; poliklinik; klinik gigi
+id|WORSHIP|pura; vihara; kelenteng; wihara
+id|LEISURE|bioskop; gedung serbaguna; gedung pertemuan; kolam renang
+id|RETAIL|pusat perbelanjaan; mal; pusat pertokoan; pom bensin; dealer mobil
+id|OFFICE|kantor pusat perusahaan
+id|NONE|pemakaman; ladang; tanah kosong; perkebunan
+id|OTHER|instalasi pengolahan air limbah; instalasi pengolahan air
+ms|HOME|asrama pelajar; rumah pangsa
+ms|MIXED|rumah kedai
+ms|INDUSTRY|percetakan; rumah sembelih; bengkel kereta
+ms|PUBLIC|mahkamah; balai polis; penjara; majlis perbandaran
+ms|HEALTH|rumah orang tua; poliklinik
+ms|WORSHIP|surau; masjid
+ms|LEISURE|dewan serbaguna; dewan perkahwinan; kolam renang
+vi|HOME|ký túc xá; nhà ở xã hội; nhà trọ sinh viên
+vi|MIXED|nhà ở kết hợp thương mại; nhà ở kết hợp kinh doanh; nhà phố thương mại
+vi|INDUSTRY|nhà in; lò giết mổ; xưởng sửa chữa ô tô
+vi|LOGISTICS|kho lạnh; bãi container
+vi|PUBLIC|tòa án; ủy ban nhân dân; đồn công an; nhà tù
+vi|HEALTH|viện dưỡng lão; phòng khám đa khoa; trạm y tế
+vi|LEISURE|trung tâm tiệc cưới; nhà văn hóa; bể bơi
+vi|NONE|nghĩa trang; đất giao thông; đất hạ tầng giao thông; đất trồng cây lâu năm; vườn cây ăn quả
+vi|OTHER|nhà máy xử lý nước thải; nhà máy nước
+th|HOME|หอพักนักศึกษา; หอพัก; อาคารชุด; คอนโดมิเนียม; ห้องชุด
+th|MIXED|อาคารพาณิชย์พักอาศัย; ตึกแถว
+th|INDUSTRY|โรงพิมพ์; โรงฆ่าสัตว์; อู่ซ่อมรถ
+th|LOGISTICS|ห้องเย็น; ลานตู้คอนเทนเนอร์
+th|PUBLIC|ศาล; ศาลากลาง; สถานีตำรวจ; เรือนจำ
+th|HEALTH|บ้านพักคนชรา; สถานพยาบาล
+th|LEISURE|ห้องจัดเลี้ยง; สระว่ายน้ำ
+th|NONE|สุสาน; ที่ดินเกษตรกรรม; สวนผลไม้
+zh|HOME|学生宿舍; 宿舍; 保障性住房; 经济适用房; 廉租房; 員工宿舍
+zh|MIXED|底商住宅; 商住楼; 住宅及商店; 商业及住宅用地
+zh|INDUSTRY|印刷厂; 屠宰场; 汽修厂; 混凝土搅拌站; 木工厂
+zh|LOGISTICS|冷库; 冷藏库; 冷庫; 集装箱堆场; 货运站; 貨櫃場
+zh|PUBLIC|法院; 市政厅; 公安局; 派出所; 监狱; 税务局
+zh|HEALTH|养老院; 门诊部; 社区卫生服务中心; 敬老院
+zh|LEISURE|宴会厅; 婚宴场所; 游泳馆; 游泳池
+zh|OFFICE|公司总部; 总部大楼
+zh|NONE|旱地; 水田; 园地; 草地; 墓地; 果园; 坑塘水面; 空闲地
+zh|OTHER|垃圾处理厂; 锅炉房; 自来水厂; 垃圾转运站
+ja|HOME|学生寮; 寮; 社員寮; 公営住宅; 宅地; 団地
+ja|MIXED|店舗併用住宅; 店舗兼住宅; 下駄履き住宅; 住宅併用店舗
+ja|INDUSTRY|印刷所; 印刷工場; と畜場; 食肉処理場; 整備工場; 鉄工所; 木工所; 作業所
+ja|LOGISTICS|冷蔵倉庫; 冷凍倉庫; コンテナヤード; 貨物ターミナル
+ja|PUBLIC|裁判所; 市役所; 区役所; 町役場; 交番; 刑務所; 税務署
+ja|HEALTH|老人ホーム; 介護施設; 特別養護老人ホーム; 歯科医院; 医院
+ja|LEISURE|パチンコ店; パチンコ; 遊技場; 娯楽施設; 結婚式場; 宴会場; 水泳場; プール; 劇場
+ja|OFFICE|本社; 本社ビル; 会社事務所
+ja|WORSHIP|境内地; 斎場
+ja|EDUCATION|学校用地
+ja|NONE|田; 畑; 塩田; 池沼; 牧場; 原野; 墓地; 雑種地; 保安林; 公衆用道路; 鉄道用地; ため池; 用悪水路; 果樹園
+ja|OTHER|水道用地; 浄水場; 下水処理場; ごみ処理場; 変電所
+ko|HOME|기숙사; 학생기숙사; 임대주택; 공공임대주택; 연립주택
+ko|MIXED|주상복합; 상가주택; 점포겸용주택; 상가 및 주택
+ko|INDUSTRY|인쇄소; 도축장; 자동차정비공장; 공장용지; 목공소; 레미콘공장
+ko|LOGISTICS|냉동창고; 냉장창고; 컨테이너야드; 화물터미널; 창고용지
+ko|PUBLIC|법원; 검찰청; 세무서; 동사무소; 주민센터; 구청; 파출소; 교도소
+ko|HEALTH|요양병원; 요양원; 치과의원; 한의원; 보건소; 노유자시설
+ko|LEISURE|예식장; 웨딩홀; 수영장; 체육용지; 유원지; 관람장
+ko|RETAIL|대형마트; 할인점; 마트; 주유소용지; 자동차매매장
+ko|HOTEL|여관; 모텔; 민박; 여인숙
+ko|OFFICE|본사; 사옥
+ko|EDUCATION|학교용지; 학원
+ko|WORSHIP|종교용지; 성당; 절
+ko|NONE|전; 답; 논; 밭; 과수원; 목장용지; 임야; 염전; 철도용지; 제방; 하천; 구거; 유지; 양어장; 묘지; 잡종지; 도로; 공터
+ko|OTHER|수도용지; 하수처리장; 쓰레기처리장
+sw|HOME|bweni; hosteli ya wanafunzi; nyumba ya kupanga
+sw|MIXED|makazi na maduka
+sw|INDUSTRY|kiwanda cha uchapishaji; machinjio; gereji
+sw|PUBLIC|mahakama; kituo cha polisi; gereza; ofisi ya serikali
+sw|HEALTH|zahanati; kliniki; kituo cha afya
+sw|LEISURE|ukumbi wa harusi; ukumbi wa sherehe; bwawa la kuogelea
+sw|NONE|kiwanja kitupu; ardhi tupu; makaburi; shamba
+tl|HOME|dormitoryo; paupahan
+tl|PUBLIC|munisipyo; hukuman; istasyon ng pulis; kulungan
+tl|HEALTH|klinika; sentrong pangkalusugan
+tl|NONE|sementeryo; bukid; palayan
+am|HOME|የተማሪዎች መኖሪያ
+am|PUBLIC|ፍርድ ቤት; ፖሊስ ጣቢያ; ማዘጋጃ ቤት
+am|HEALTH|ክሊኒክ; ጤና ጣቢያ
+am|NONE|መቃብር; የእርሻ መሬት
+# Classes of national and city standards, food and drink, heavy and light industry, mines
+en|HOME|residential cooperative; housing cooperative; residential condominium; residential conversion; holiday homes; rural settlement
+en|INDUSTRY|industry; industries; industry and business; heavy industry; light industry; mining; mineral extraction; minerals; quarry
+en|RETAIL|food and beverage; food and drink; sales and services; catering
+en|LOGISTICS|sea port; dockyard; godown; wholesale and warehousing
+en|UNKNOWN|comprehensive development area; special activities; mixed area not specified
+fr|INDUSTRY|industrie; industries; industrie lourde; industrie légère; industrie agroalimentaire; carrière; carrières; mine; mines; activités; emprises d'activités; activités productives
+fr|RETAIL|alimentation et boissons; stations-service; stations service; commerce et services; commerces et services; cafés et restaurants
+fr|NONE|parkings de surface; parking; parkings; emprises ferroviaires; emprise ferroviaire; emprises routières; réseau routier; réseau ferré; surfaces en eau; terres labourées
+fr|LEISURE|sports; sports construits; sports en salle; terrains de sport; équipements sportifs
+fr|HEALTH|équipements de santé; équipement de santé; hôpitaux; cliniques
+fr|PUBLIC|administrations; administrations et organismes; organismes publics; administrations publiques; équipements administratifs
+fr|OTHER|production d'électricité; production d'eau; distribution d'eau; assainissement; installations aéroportuaires; aérodrome; plateforme aéroportuaire; gares
+es|INDUSTRY|industria pesada; industria ligera; industria liviana; industrias; minería; explotación minera; actividades extractivas; cantera; canteras; agroindustria; industria alimentaria
+es|RETAIL|alimentos y bebidas; comercio y servicios; bares y restaurantes; comercio al por mayor y menor
+es|HOTEL|alojamiento temporal; alojamiento; alojamientos turísticos
+es|OTHER|servicios técnicos; infraestructuras técnicas; telecomunicaciones; servicios urbanos; ferrocarril y estaciones
+es|HOME|residencial; residencia; residencial vertical; residencial horizontal; conjunto residencial; fraccionamiento residencial; vivienda en altura; vivienda colectiva
+es|NONE|sitio eriazo; suelo urbanizable; parqueaderos; vialidades
+es|UNKNOWN|sin predominio; uso no identificado; otros no considerados
+pt|INDUSTRY|indústria pesada; indústria leve; indústrias; mineração; extração mineral; pedreira; agroindústria
+pt|RETAIL|alimentos e bebidas; comércio e serviços; comércio de alimentação; corredor de comércio e serviços; corredor comercial; bares e restaurantes
+pt|LEISURE|clube; clube recreativo; clube desportivo
+pt|HOME|residencial; residencial horizontal; residencial vertical; condomínio residencial; padrão residencial
+pt|NONE|chácaras; chácara; sítio; sítios de recreio; reflorestamento; garagens; rede rodoviária
+pt|UNKNOWN|sem predominância; uso não identificado; não informado
+it|INDUSTRY|industria pesante; industria leggera; aree estrattive; attività estrattive; cava; cave; miniera; attività produttive
+it|RETAIL|alimentari e bevande; cibi e bevande; pubblici esercizi; pubblico esercizio; bar e ristoranti; ristorazione; somministrazione di alimenti e bevande; commercio e servizi
+it|COMMUNITY|servizi di interesse generale; attrezzature di interesse generale; attrezzature collettive
+it|HEALTH|attrezzature sanitarie; strutture sanitarie; servizi sanitari; attrezzature ospedaliere; ambulatorio; ambulatori
+it|HOME|residenza; residenziale; edilizia residenziale; tessuto residenziale; tessuto residenziale discontinuo
+it|NONE|aree ferroviarie; rete ferroviaria; corsi d'acqua
+ro|INDUSTRY|industrie grea; industrie ușoară; activități productive; unități de producție; carieră; exploatare minieră
+ro|RETAIL|alimente și băuturi; alimentație publică; comerț și servicii
+ro|NONE|căi de comunicație rutieră; căi de comunicație; drumuri; păduri
+ro|HOME|zonă rezidențială; zonă de locuit; rezidențial
+ca|INDUSTRY|indústria pesant; indústria lleugera; pedrera
+ca|RETAIL|aliments i begudes; comerç i serveis
+de|INDUSTRY|Schwerindustrie; Leichtindustrie; Steinbruch; Kiesgrube; Bergwerk; Abbaugebiet; Industrie und Gewerbe
+de|RETAIL|Lebensmittel und Getränke; Speisen und Getränke; Gastronomie; Gaststätte; Gaststätten; Imbiss; Handel und Dienstleistung; Handel und Dienstleistungen
+de|COMMUNITY|Bürgerhaus; Gemeindehaus; Gemeinschaftshaus; Fläche besonderer funktionaler Prägung; besondere funktionale Prägung
+de|NONE|Garage; Garagen; Tiefgarage; Bahnverkehr; Bahngelände; Unland; vegetationslose Fläche; Straßenverkehrsfläche
+nl|INDUSTRY|zware industrie; lichte industrie; delfstofwinplaats; steengroeve; industriefunctie; industrieterrein
+nl|RETAIL|eten en drinken; eet- en drinkgelegenheden; winkelfunctie; handel en dienstverlening; detailhandel en horeca
+nl|HOME|woonfunctie; woonterrein
+nl|OFFICE|kantoorfunctie
+nl|HOTEL|logiesfunctie
+nl|COMMUNITY|bijeenkomstfunctie; openbare voorzieningen; sociaal-culturele voorzieningen
+nl|HEALTH|gezondheidszorgfunctie
+nl|EDUCATION|onderwijsfunctie
+nl|LEISURE|sportfunctie; sportterrein; sportterreinen; sportveld
+nl|PUBLIC|celfunctie
+nl|UNKNOWN|overige gebruiksfunctie
+nl|NONE|spoorterrein; spoorwegterrein; wegverkeersterrein; glastuinbouw
+sv|INDUSTRY|tung industri; lätt industri; stenbrott; täkt; gruva
+sv|RETAIL|mat och dryck; livsmedel; handel och service
+sv|NONE|odling och djurhållning; odling; djurhållning; jordbruk; allmän plats; begravning
+sv|HOME|fritidshus; fritidsbebyggelse; sommarstugor
+sv|PUBLIC|kriminalvård
+no|INDUSTRY|tungindustri; lett industri; steinbrudd; masseuttak; steinbrudd og masseuttak; råstoffutvinning; bergverk
+no|RETAIL|mat og drikke; serveringssted; handel og service
+da|INDUSTRY|tung industri; let industri; råstofgrav; stenbrud
+da|RETAIL|mad og drikke; restauration; handel og service
+da|NONE|landområde; landzone; jordbrugsområde
+fi|INDUSTRY|raskas teollisuus; kevyt teollisuus; louhos; kaivos; maa-ainesten otto
+fi|RETAIL|ruoka ja juoma; elintarvikkeet; ravintolat; kauppa ja palvelut
+fi|COMMUNITY|yleisten rakennusten korttelialue; yleiset rakennukset; julkiset rakennukset
+fi|EDUCATION|opetustoimintaa palvelevien rakennusten korttelialue; opetustoiminta; opetusrakennukset
+fi|HEALTH|sosiaalitointa ja terveydenhuoltoa palvelevien rakennusten korttelialue
+et|INDUSTRY|rasketööstus; kergetööstus; karjäär
+et|RETAIL|toit ja jook; toitlustus; kaubandus ja teenindus
+lv|INDUSTRY|smagā rūpniecība; vieglā rūpniecība; karjers
+lv|RETAIL|pārtika un dzērieni; ēdināšana; tirdzniecība un pakalpojumi
+lt|INDUSTRY|sunkioji pramonė; lengvoji pramonė; karjeras
+lt|RETAIL|maistas ir gėrimai; maitinimas; prekyba ir paslaugos
+pl|INDUSTRY|przemysł ciężki; przemysł lekki; kopalnia; kamieniołom; eksploatacja powierzchniowa; tereny górnicze
+pl|RETAIL|żywność i napoje; gastronomia; usługi gastronomii; handel i usługi; usługi komercyjne
+pl|NONE|wody powierzchniowe; wody; wody powierzchniowe śródlądowe; jezioro; rzeka; sady
+pl|MIXED|zabudowa mieszkaniowa z usługami; tereny zabudowy mieszkaniowej z usługami; mieszkaniowa z dopuszczeniem usług
+pl|PUBLIC|usługi administracji; usługi administracji publicznej; tereny zamknięte; sąd okręgowy
+cs|INDUSTRY|těžký průmysl; lehký průmysl; těžba nerostů; plochy těžby nerostů; lom; důl
+cs|RETAIL|potraviny a nápoje; stravování; obchod a služby
+cs|NONE|rodinná rekreace; rekreace individuální; chaty; zahrádkářské osady; silniční doprava
+sk|INDUSTRY|ťažký priemysel; ľahký priemysel; lom; ťažba nerastov
+sk|RETAIL|potraviny a nápoje; stravovanie; obchod a služby
+hu|INDUSTRY|nehézipar; könnyűipar; bánya; kőbánya; gazdasági terület
+hu|RETAIL|élelmiszer és ital; vendéglátás; kereskedelem és szolgáltatás
+hu|HOME|üdülőházas terület; hétvégi házas terület; falusias lakóterület
+hu|NONE|közúti közlekedési terület; vízgazdálkodási terület
+sl|INDUSTRY|težka industrija; lahka industrija; kamnolom
+sl|RETAIL|hrana in pijača; gostinstvo; trgovina in storitve
+hr|INDUSTRY|teška industrija; laka industrija; kamenolom
+hr|RETAIL|hrana i piće; ugostiteljstvo; trgovina i usluge
+sr|INDUSTRY|тешка индустрија; лака индустрија; каменолом; рудник
+sr|RETAIL|храна и пиће; угоститељство; трговина и услуге
+bg|INDUSTRY|тежка промишленост; лека промишленост; кариера; мина
+bg|RETAIL|храни и напитки; заведения за хранене; търговия и услуги
+ru|INDUSTRY|тяжелая промышленность; легкая промышленность; недропользование; добыча полезных ископаемых; карьер; шахта; рудник
+ru|RETAIL|продукты питания и напитки; общественное питание; общепит; бытовое обслуживание; бытовые услуги; объекты дорожного сервиса; придорожный сервис; торговля и услуги
+ru|NONE|хранение автотранспорта; служебные гаражи; размещение гаражей; ведение огородничества; огородничество; ведение садоводства; садоводство; растениеводство; животноводство; ритуальная деятельность; земли запаса; запас
+ru|EDUCATION|обеспечение научной деятельности; научная деятельность; научные организации
+ru|HEALTH|ветеринарное обслуживание; ветеринарная клиника
+ru|OTHER|связь; объекты связи; железнодорожный транспорт; трубопроводный транспорт
+ru|LEISURE|выставочно-ярмарочная деятельность; выставочный центр; выставки
+uk|INDUSTRY|важка промисловість; легка промисловість; кар'єр; шахта; видобування корисних копалин
+uk|RETAIL|їжа та напої; громадське харчування; торгівля та послуги
+uk|OTHER|землі зв'язку; зв'язок; землі енергетики
+el|INDUSTRY|βαριά βιομηχανία; ελαφριά βιομηχανία; λατομείο; ορυχείο
+el|RETAIL|τρόφιμα και ποτά; φαγητό και ποτό; εστίαση; εμπόριο και υπηρεσίες
+tr|HOME|konut alanı; yerleşik konut alanı; meskun konut alanı
+tr|RETAIL|yiyecek ve içecek; gıda ve içecek; yeme içme; ticaret alanı; pazar alanı; pazar yeri; semt pazarı; toptan ticaret alanı; akaryakıt istasyonu alanı; ticaret ve hizmet
+tr|INDUSTRY|ağır sanayi; hafif sanayi; sanayi alanı; küçük sanayi sitesi; maden sahası; maden; madencilik; taş ocağı
+tr|LOGISTICS|depolama alanı; lojistik alanı; liman alanı
+tr|EDUCATION|kreş alanı; kreş; gündüz bakımevi; anaokulu alanı; ilkokul alanı; ortaokul alanı; lise alanı; eğitim alanı; eğitim tesis alanı
+tr|HEALTH|sağlık alanı; hastane alanı; sağlık tesis alanı; aile sağlığı merkezi alanı
+tr|WORSHIP|ibadet alanı; cami alanı
+tr|PUBLIC|resmi kurum alanı; kamu hizmet alanı; belediye hizmet alanı
+tr|LEISURE|kültürel tesis alanı; spor alanı; fuar alanı
+tr|HOTEL|turizm alanı; otel alanı; turizm tesis alanı
+tr|COMMUNITY|sosyal tesis alanı; sosyal hizmet alanı
+tr|OTHER|enerji üretim alanı; enerji üretim tesisi; teknik altyapı alanı; trafo alanı; trafo; doğalgaz istasyonu
+az|INDUSTRY|ağır sənaye; yüngül sənaye; karxana
+az|RETAIL|qida və içki; ictimai iaşə; ticarət və xidmət
+kk|RETAIL|тамақ және сусындар; қоғамдық тамақтану
+kk|INDUSTRY|ауыр өнеркәсіп; жеңіл өнеркәсіп
+uz|RETAIL|oziq-ovqat va ichimliklar; umumiy ovqatlanish
+uz|INDUSTRY|og'ir sanoat; yengil sanoat
+ka|RETAIL|საკვები და სასმელი; საზოგადოებრივი კვება
+hy|RETAIL|սնունդ և ըմպելիք; հանրային սնունդ
+sq|RETAIL|ushqim dhe pije
+fa|INDUSTRY|صنایع سنگین; صنایع سبک; معدن; معادن
+fa|RETAIL|مواد غذایی و نوشیدنی; غذا و نوشیدنی; اغذیه; رستوران و کافه
+fa|OTHER|پایانه مسافربری; ترمینال مسافربری; پایانه اتوبوس
+ur|INDUSTRY|بھاری صنعت; ہلکی صنعت; کان کنی
+ur|RETAIL|کھانے پینے کی اشیاء; خوراک اور مشروبات; کھانا اور مشروبات
+ps|RETAIL|خواړه او څښاک
+ku|RETAIL|خواردن و خواردنەوە
+ar|RETAIL|أغذية ومشروبات; مأكولات ومشروبات; أطعمة ومشروبات
+ar|INDUSTRY|صناعات ثقيلة; صناعات خفيفة; محجر; محاجر; كسارة; كسارات; منجم; مناجم; تعدين
+ar|NONE|إسطبلات; حظائر; زرائب
+ar|COMMUNITY|خدمات محلية; استعمال عام; استعمالات عامة
+he|INDUSTRY|תעשייה כבדה; תעשייה קלה; מחצבה; מכרה
+he|RETAIL|מזון ומשקאות; הסעדה; מסחר ושירותים
+he|COMMUNITY|שב"צ; שטח לבנייני ציבור; מבני ציבור; שטח למבני ציבור
+he|NONE|שצ"פ; שטח ציבורי פתוח; דרך קיימת
+hi|INDUSTRY|भारी उद्योग; हल्का उद्योग; लघु उद्योग; खनन; खदान
+hi|RETAIL|खाद्य और पेय; भोजनालय; व्यापार और सेवाएं
+bn|INDUSTRY|ভারী শিল্প; হালকা শিল্প; খনি
+bn|RETAIL|খাদ্য ও পানীয়; খাবারের দোকান
+ta|RETAIL|உணவு மற்றும் பானங்கள்; உணவகம்
+te|RETAIL|ఆహారం మరియు పానీయాలు
+mr|RETAIL|अन्न आणि पेये; उपहारगृह
+gu|RETAIL|ખોરાક અને પીણાં
+id|INDUSTRY|industri berat; industri ringan; pertambangan; tambang; pertambangan mineral
+id|RETAIL|makanan dan minuman; perdagangan dan jasa; restoran dan kafe
+id|NONE|hutan produksi; hutan; hutan lindung; hutan konservasi; tanaman pangan; pertanian tanaman pangan; tegalan; sempadan sungai
+id|OTHER|terminal; terminal bus; stasiun; stasiun kereta
+ms|INDUSTRY|industri berat; industri ringan; perlombongan; kuari
+ms|RETAIL|makanan dan minuman; perdagangan dan perkhidmatan
+tl|RETAIL|pagkain at inumin
+vi|HOME|đất ở; đất ở nông thôn; đất ở đô thị; đất ở tại nông thôn
+vi|NONE|công viên; công viên cây xanh; vườn hoa; đất cây xanh; đất rừng phòng hộ; đất rừng đặc dụng; rừng; đất trồng cây hàng năm; đất nuôi trồng thủy sản; đất sông suối
+vi|RETAIL|thực phẩm và đồ uống; ăn uống; đất chợ; chợ; đất thương mại; đất thương mại dịch vụ
+vi|INDUSTRY|công nghiệp nặng; công nghiệp nhẹ; đất công nghiệp; đất cụm công nghiệp; cụm công nghiệp; khu chế xuất; đất sản xuất kinh doanh; cơ sở sản xuất kinh doanh; đất khai thác khoáng sản; đất hoạt động khoáng sản; mỏ
+vi|LEISURE|đất cơ sở văn hóa; đất xây dựng cơ sở văn hóa; đất cơ sở thể dục thể thao; đất thể thao
+vi|HEALTH|đất y tế; đất xây dựng cơ sở y tế
+vi|EDUCATION|đất giáo dục
+vi|PUBLIC|đất an ninh; đất quốc phòng; đất trụ sở cơ quan
+vi|WORSHIP|đất tôn giáo; đất cơ sở tín ngưỡng
+vi|OTHER|đất công trình năng lượng; đất bãi thải; đất xử lý chất thải
+th|INDUSTRY|อุตสาหกรรมหนัก; อุตสาหกรรมเบา; เหมืองแร่; เหมืองหิน
+th|RETAIL|อาหารและเครื่องดื่ม; ร้านอาหารและเครื่องดื่ม; พาณิชยกรรม
+th|NONE|นาข้าว; ที่นา; ทุ่งนา; ที่โล่งเพื่อนันทนาการ; ที่โล่งเพื่อการรักษาคุณภาพสิ่งแวดล้อม
+zh|INDUSTRY|重工业; 轻工业; 采矿用地; 矿业用地; 工矿用地; 工矿仓储用地; 采石场; 矿山
+zh|RETAIL|食品饮料; 食品飲料; 餐饮; 餐飲; 商业服务; 商服用地
+zh|PUBLIC|使领馆用地; 使馆; 领事馆; 监教场所用地; 监狱用地
+ja|INDUSTRY|重工業; 軽工業; 採石場; 鉱山; 重工業施設; 軽工業施設
+ja|RETAIL|食品・飲料; 飲食; 飲食業; 専用店舗施設; 専用店舗; サービス業
+ja|PUBLIC|防衛施設; 自衛隊施設
+ko|HOME|단독주택; 공동주택; 대지
+ko|LEISURE|문화및집회시설; 운동시설; 위락시설; 관광휴게시설; 관광 휴게시설; 수련시설
+ko|WORSHIP|종교시설
+ko|RETAIL|판매시설; 식음료; 음식료품
+ko|OTHER|운수시설; 방송통신시설; 발전시설; 자원순환관련시설; 자원순환 관련 시설; 분뇨 및 쓰레기처리시설
+ko|HEALTH|의료시설
+ko|EDUCATION|교육연구시설
+ko|OFFICE|업무시설
+ko|HOTEL|숙박시설; 야영장시설
+ko|INDUSTRY|중공업; 경공업; 광산; 채석장; 자동차관련시설; 자동차 관련 시설
+ko|LOGISTICS|창고시설; 위험물저장및처리시설; 위험물 저장 및 처리 시설
+ko|NONE|동식물관련시설; 동물 및 식물 관련 시설; 축사; 온실; 묘지관련시설; 묘지 관련 시설
+ko|PUBLIC|교정및군사시설; 교정 및 군사 시설; 군사시설
+ko|COMMUNITY|장례시설; 장례식장
+sw|INDUSTRY|viwanda vizito; viwanda vidogo; machimbo; mgodi
+sw|RETAIL|chakula na vinywaji; hoteli ya chakula
+am|RETAIL|ምግብ እና መጠጥ
+am|INDUSTRY|ከባድ ኢንዱስትሪ; ቀላል ኢንዱስትሪ
+# Land cover classes, crops and forests, and names from real public layers
+en|NONE|mixed forest; coniferous forest; broad-leaved forest; complex cultivation patterns; annual crops associated with permanent crops; sparsely vegetated areas; transitional woodland-shrub; inland marshes; intertidal flats; soy; soybean; maize; wheat; rice; sugar cane; coffee; oil palm; rubber plantation; eucalyptus; maquis; mangrove
+en|UNKNOWN|null; n/a; no data; not available; not applicable; unsure; to be determined
+en|RETAIL|bar; pub; cafe; community business; neighborhood business; general business
+en|LEISURE|spa; zoo
+fr|NONE|forêt mixte; forêts de conifères; forêts de feuillus; forêts mélangées; vergers; vergers et petits fruits; oliveraies; vignobles; prairies; pâturages; cultures annuelles associées à des cultures permanentes; systèmes culturaux et parcellaires complexes; maquis; maquis ligno-herbacé; landes et broussailles; végétation clairsemée; roches nues; marais intérieurs; tourbières; plages, dunes et sable; zones incendiées; savane; rizières; canne à sucre; cultures permanentes; périmètres irrigués; mangrove
+fr|INDUSTRY|emplois; secteur d'emplois; activités diversifiées; activités économiques
+fr|LEISURE|aire d'activités récréatives
+es|NONE|bosque mixto; bosques mixtos; bosques de coníferas; bosques de frondosas; olivares; viñedos; frutales; praderas; prados; pastizales; cultivos anuales; cultivos anuales asociados con cultivos permanentes; mosaico de cultivos; mosaico de cultivos y pastos; cultivos permanentes; caña de azúcar; café; granos básicos; soja; maíz; plátano; plataneras; palma africana; roquedo; playas, dunas y arenales; pantanos; manglar; matorral; ganadero; áreas libres; área libre; sistemas agroforestales; suelo rústico de especial protección; protección ordinaria; faja de protección; franja de protección hídrica; amenaza alta; amenaza por inundación; centros poblados rurales
+es|MIXED|servicios y residencial; residencial y servicios; uso múltiple; usos múltiples
+es|OFFICE|actividades económicas de I+D; investigación y desarrollo; parque científico; parque tecnológico
+es|UNKNOWN|afectación predial; sin especificar; sin determinar; no especificado; varios
+es|RETAIL|comercial y de servicios; actividad comercial
+pt|NONE|olivais; olival; pomares; vinhas; soja; milho; cana-de-açúcar; café; pastagem; pastagens melhoradas; pastagens; silvicultura; culturas temporárias; culturas temporárias de sequeiro e regadio; culturas permanentes; outras lavouras temporárias; lavouras temporárias; mosaicos culturais e parcelares complexos; mosaico de usos; agricultura com espaços naturais; sistemas agroflorestais; floresta mista; florestas de folhosas; florestas de resinosas; matos; formação florestal; formação campestre; cobertura arbórea; corpos hídricos; rios e lagos; mangue; áreas não edificadas; ocupação desordenada; barragem; restinga
+pt|INDUSTRY|indústria extrativa
+it|NONE|boschi misti; boschi misti di conifere e latifoglie; boschi di conifere; boschi di latifoglie; oliveti; uliveti; vigneti; frutteti; frutteti e frutti minori; seminativi; risaie; prati stabili; colture temporanee associate a colture permanenti; sistemi colturali e particellari complessi; aree agroforestali; aree a pascolo naturale; cespuglieti e arbusteti; aree con vegetazione rada; rocce nude; paludi interne; torbiere; sugherete; castagneti; pioppeti; acque continentali; bacini d'acqua; fabbricati rurali; aree in evoluzione; accumuli detritici; improduttivo; baracca; tettoia
+it|OTHER|discariche; discarica; grandi impianti di servizi; insediamento di grandi impianti di servizi; infrastrutture
+it|INDUSTRY|insediamenti industriali; insediamenti industriali, artigianali e commerciali; zone produttive
+de|NONE|Mischwald; Nadelwald; Laubwald; Obstplantagen; Weinbau; Weinberge; Wiesen; Weiden; Hopfen; Heide; Sumpf; Fels; Bindung für Bepflanzung; Bindung und Erhaltung; Flächen für Anpflanzungen; Nebenanlagen; Maßnahmen zum Naturschutz; Schutzgebiet; Streuobstwiese
+de|UNKNOWN|generisches Objekt; sonstiges Sondergebiet; sonstige Sondergebiete
+nl|NONE|gemengd bos; naaldbos; loofbos; boomgaard; boomgaarden; wijngaard; weiland; grasland; akkerbouw; heide; moeras; duinen; open nat natuurlijk terrein
+pl|NONE|lasy mieszane; lasy iglaste; lasy liściaste; sady i plantacje; winnice; łąki; pastwiska; użytki rolne; tereny rolne; tereny rolne z dopuszczeniem rekreacji; tereny krzewiaste; bagna; torfowiska; plaże, wydmy; tereny wód otwartych; złożone systemy upraw i działek; roślinność rozproszona; zabudowania
+pl|COMMUNITY|obszar usług publicznych; tereny usług publicznych; usługi publiczne z zielenią towarzyszącą
+pl|HOTEL|usługi turystyczne; tereny usług turystyki; teren usług turystycznych; miejsce obsługi podróżnych
+pl|MIXED|zabudowa mieszkaniowa jednorodzinna z usługami; obszar mieszkalno-usługowy; teren mieszkaniowo-usługowy
+pl|OTHER|tereny obsługi technicznej; urządzenia techniczne ciepłownicze; tereny kanalizacji
+cs|NONE|smíšený les; jehličnatý les; listnatý les; sady; vinice; chmelnice; louky; pastviny; orná půda; plochy krajinné smíšené; mokřady; zemědělská výroba; výroba zemědělská; chatová osada
+sk|NONE|zmiešaný les; ihličnatý les; listnatý les; ovocné sady; vinohrady; vinohrad; lúky; pasienky; orná pôda; poľnohospodárska výroba; výroba poľnohospodárska; krajinná zeleň
+sk|COMMUNITY|občianska vybavenosť celomestského významu; občianska vybavenosť celomestského a nadmestského významu
+hu|NONE|vegyes erdő; tűlevelű erdő; lombhullató erdő; gyümölcsös; szőlő; legelő; rét; szántó; mocsár; nádas; komplex művelési szerkezet
+ro|NONE|pădure mixtă; păduri de conifere; păduri de foioase; livezi; vii; pășuni; fânețe; teren arabil; terenuri arabile; mlaștini; arabil extravilan; agricol intravilan
+ro|EDUCATION|dotări învățământ; zona pentru dotări de învățământ
+ro|WORSHIP|dotări de cult; zona pentru dotări de cult
+ro|MIXED|zonă mixtă cu locuințe; subzona mixtă cu locuințe individuale și colective
+bg|NONE|смесена гора; иглолистна гора; широколистна гора; овощни градини; лозя; пасища; ливади; обработваема земя; ниви; храсти; блато
+ru|NONE|смешанный лес; хвойный лес; лиственный лес; сады; виноградники; пастбища; сенокосы; пашня; болото; кустарники
+uk|NONE|мішаний ліс; хвойний ліс; листяний ліс; виноградники; пасовища; сіножаті; рілля; болото; чагарники
+hr|NONE|mješovita šuma; crnogorična šuma; bjelogorična šuma; voćnjaci; vinogradi; maslinici; pašnjaci; livade; oranice; oranica; gospodarska šuma; šuma gospodarska; zaštitna šuma; šikara; močvara; krš; kultivirani krajobraz; prirodni krajobraz; rasadnik
+hr|PUBLIC|MORH; MUP; vojni objekti; posebna namjena vojska
+hr|OTHER|komunalni objekti i površine; letjelište; uzletište; solarna elektrana
+sl|NONE|mešani gozd; iglasti gozd; listnati gozd; sadovnjak; vinograd; oljčnik; pašnik; travnik; njiva; barje; površine razpršene poselitve; celinske vode; zelene površine
+sl|INDUSTRY|gospodarske cone; gospodarska cona; proizvodne dejavnosti
+sr|NONE|мешовита шума; четинарска шума; листопадна шума; воћњаци; виногради; пашњаци; ливаде; оранице; mešovita šuma
+sq|NONE|pyll i përzier; ullishte; vreshta; kullota; livadhe; tokë arë
+el|NONE|μικτό δάσος; δάσος κωνοφόρων; δάσος πλατύφυλλων; ελαιώνες; αμπελώνες; οπωροφόρα; βοσκότοποι; φυσικοί βοσκότοποι; αρόσιμη γη; σύνθετα συστήματα καλλιέργειας; σκληροφυλλική βλάστηση; απογυμνωμένοι βράχοι; έλη; υδατορέματα; πεζοδρόμιο; κλίμακες
+el|INDUSTRY|ορυχεία; βιομηχανικές εγκαταστάσεις; βιομηχανικές και εμπορικές ζώνες
+el|PUBLIC|ένοπλες δυνάμεις; στρατόπεδο
+tr|NONE|karışık orman; ibreli orman; geniş yapraklı orman; zeytinlik; bağ; meyve bahçesi; mera; çayır; tarla; ekilebilir alan; maki; makilik; fundalık; bataklık; kayalık; sert yapraklı bitki topluluğu; pasif yeşil; aktif yeşil alan; çocuk bahçesi
+tr|EDUCATION|mesleki ve teknik öğretim tesisi alanı; mesleki teknik öğretim; ortaöğretim tesisleri alanı; ortaöğretim; meslek lisesi; meslek yüksek okulu
+tr|PUBLIC|kamu hizmet alanı; resmi kurum
+tr|WORSHIP|türbe; dini tesisler alanı
+tr|HOME|yerleşik alan; kentsel yerleşik alanlar; kentsel gelişme alanı; yurt
+az|NONE|qarışıq meşə; üzümlük; zeytunluq; otlaq; əkin sahəsi
+lt|NONE|mišrus miškas; spygliuočių miškas; lapuočių miškas; sodai; vaismedžių sodai; ganyklos; pievos; ariama žemė; pelkės; želdynai; atskirųjų želdynų teritorijos; rekreacinės teritorijos; rekreaciniai miškai; miškų sklypai; ekosistemų apsaugos miškai
+lt|HOME|dvibučiai; dvibučių; vienbučiai; vienbučių; daugiabučiai; daugiabučių; vienbučių ir dvibučių gyvenamųjų pastatų teritorijos; daugiabučių gyvenamųjų pastatų ir bendrabučių teritorijos; bendrabučiai
+lt|OTHER|susisiekimo ir inžinerinių tinklų koridorių teritorijos; susisiekimo ir inžinerinių komunikacijų aptarnavimo objektų teritorijos; inžinerinė infrastruktūra
+lt|RETAIL|paslaugų zona; paslaugos; komercinės paskirties objektų teritorijos
+lt|COMMUNITY|visuomeninės paskirties teritorijos
+lv|NONE|jaukts mežs; skujkoku mežs; lapkoku mežs; augļu dārzi; ganības; pļavas; aramzeme; purvs; apstādījumu teritorija; dabas un apstādījumu teritorija; mežu teritorija; lauksaimniecības teritorija; ūdeņu teritorija
+lv|OTHER|tehniskās apbūves teritorija; transporta infrastruktūras teritorija; tehniskā apbūve
+lv|MIXED|jauktas apbūves teritorija; jaukta apbūve
+et|NONE|segamets; okasmets; lehtmets; viljapuuaed; karjamaa; rohumaa; põllumaa; haritav maa; soo; raba; haljasala; aiandus
+et|HOME|korruselamu maa-ala; väikeelamu maa-ala; pereelamu maa-ala; korterelamu maa-ala; elamu maa-ala
+et|RETAIL|äri maa-ala; ärimaa; äri- ja teenindusettevõtte maa
+et|PUBLIC|riigikaitsemaa; riigikaitse maa-ala
+et|LOGISTICS|väikesadama maa-ala; sadama maa-ala
+et|COMMUNITY|ühiskondliku hoone maa-ala; ühiskondlike ehitiste maa
+fi|NONE|sekametsä; havumetsä; lehtimetsä; hedelmätarha; laidun; niitty; pelto; suo; avokalliot; vesistö; viheralue
+sv|NONE|blandskog; barrskog; lövskog; fruktodling; betesmark; äng; åkermark; våtmark; ekonomibyggnad; ekonomibyggnader; komplementbyggnad; myr; hedmark
+sv|INDUSTRY|industrihotell; ospecificerad industri; tillverkningsindustri
+no|NONE|blandingsskog; barskog; lauvskog; frukthage; beite; eng; dyrka mark; åpen fastmark; jorddekt fastmark; myr; blågrønnstruktur; grønnstruktur; skog
+no|HOTEL|fritids- og turistformål; turistformål
+no|INDUSTRY|grustak; spredt næringsbebyggelse
+da|NONE|blandet skov; nåleskov; løvskov; frugtplantage; græsarealer; eng; agerjord; hede; mose; vandareal; hav; sø
+ca|NONE|bosc mixt; boscos de coníferes; oliveres; vinyes; fruiters; prats; conreus; matollar; masses d'aigua; verd privat; espais lliures; sistema d'espais lliures; residencial unifamiliar; sòl rústic protegit
+ca|COMMUNITY|equipament i zona verda; equipament escolar i sociocultural; equipament
+he|OTHER|מכון ביוב; מתקן ביוב; מט"ש; תחנת שאיבה
+he|NONE|כיכר עירונית; ככר עירונית; בתי צמיחה; בית רשת; מטע; מטעים; יער; חורש
+ar|NONE|حدائق في المدينة; حديقة عامة; ساحات بلدية; ساحات عامة; غابات مختلطة; بساتين زيتون; أشجار مثمرة; مزارع وأشجار حرجية; أراض غير مستغلة
+ar|COMMUNITY|مباني عامة; مبان عامة; مبنى عام
+fa|NONE|جنگل; باغ; تاکستان; زیتون; مرتع; زراعی; شالیزار; اراضی بایر
+id|NONE|hutan campuran; kebun campuran; kebun; perkebunan; sawah; ladang; padang rumput; semak belukar; tambak; mangrove; kelapa sawit; karet; tanah lapang; sempadan danau
+id|COMMUNITY|SPU skala kelurahan; SPU skala kota; sarana pelayanan umum; fasilitas umum dan fasilitas sosial
+ms|NONE|kelapa sawit; getah; sawah padi; dusun; hutan paya; berumput; semak; belukar; tanaman; tapak projek dalam pembinaan
+ms|OTHER|pembetungan; loji kumbahan; pengangkutan
+ms|RETAIL|perniagaan terancang; perniagaan tidak terancang; perniagaan dan perkhidmatan
+vi|LOGISTICS|đất kho bãi; kho bãi; đất kho tàng; bãi container
+vi|NONE|rừng hỗn giao; đất trồng lúa; đất trồng cây lâu năm; cao su; cà phê; đất cây xanh cách ly
+vi|HOME|đất nhà vườn; đất biệt thự; đất nhà liên kế; nhà liên kế
+vi|MIXED|đất nhà phố thương mại; đất ở hỗn hợp; nhà phố thương mại
+th|NONE|ป่าผสม; สวนยางพารา; สวนปาล์ม; สวนผลไม้; ไร่อ้อย; นาข้าว; ที่ดินประเภทชนบทและเกษตรกรรม
+zh|NONE|混交林; 针叶林; 阔叶林; 果园; 茶园; 橡胶园; 旱地; 水浇地; 其他草地
+ja|NONE|混交林; 針葉樹林; 広葉樹林; 果樹園; 桑畑; 茶畑; その他の自然地; その他の空地; 水面; 河川水面
+ko|NONE|혼효림; 침엽수림; 활엽수림; 과수원; 목장; 자연녹지지역; 생산녹지지역; 보전녹지지역; 녹지지역
+# Names misread in a second look at real public layers, with their forms in other languages
+en|LEISURE|spa centre; spa center; wellness centre; zoological garden
+en|HOME|res; senior living
+en|INDUSTRY|ind
+en|RETAIL|com; comm
+en|COMMUNITY|inst
+en|NONE|agr; ag; units; land for sale
+es|HOME|res
+es|INDUSTRY|ind; extracción minera; explotación minera; minería; yacimientos mineros
+es|PUBLIC|seguridad ciudadana; equipamiento seguridad ciudadana; equipamiento de seguridad
+es|COMMUNITY|servicios comunitarios; servicios urbanos y equipamientos; dotacional de renovación urbana
+es|OTHER|planta de tratamiento; servicios públicos domiciliarios
+es|LEISURE|zoológico; parque zoológico
+ca|OTHER|serveis tècnics; abocador; equipament abocador; serveis tècnics i ambientals
+ca|HOME|res; residencial unifamiliar; residencial plurifamiliar; res unif; res plurif
+ca|MIXED|eixample; casc antic; nucli antic
+cs|INDUSTRY|městská produkční; produkční; plochy výroby
+cs|NONE|zeleň sídelní; zeleň sídelní ostatní; zeleň ochranná a izolační; ostatní komunikace; zeleň; chata
+cs|LEISURE|zoologická zahrada
+sk|NONE|dopravný tranzit; ochranná a izolačná zeleň; ostatná ochranná a izolačná zeleň; rekreácia
+sk|OTHER|plochy zariadení mestskej hromadnej dopravy; mestská hromadná doprava
+sk|INDUSTRY|priemyselný park; priemyselná výroba
+de|WORSHIP|Anlagen und Einrichtungen für kirchliche Zwecke; kirchliche Zwecke; kirchlichen Zwecken dienende Gebäude und Einrichtungen
+de|PUBLIC|Gebäude für öffentliche Zwecke; Gebäude und Freifläche für öffentliche Zwecke
+de|HEALTH|gesundheitlichen Zwecken dienende Gebäude und Einrichtungen; Anlagen und Einrichtungen für gesundheitliche Zwecke
+de|LEISURE|kulturellen Zwecken dienende Gebäude und Einrichtungen; sportlichen Zwecken dienende Gebäude und Einrichtungen; Tierpark; zoologischer Garten
+de|COMMUNITY|sozialen Zwecken dienende Gebäude und Einrichtungen; Anlagen und Einrichtungen für soziale Zwecke
+de|HOTEL|sonstiges Sondergebiet Tourismus; Sondergebiet Tourismus; Ferienhausgebiet
+de|NONE|landschaftsästhetische Anforderungen; Textliche Festsetzung
+et|NONE|supelranna ala; supelrand; väärtusliku avamaastiku ala; avamaastiku ala; loodusliku maa ala; maalise asustuse maa-ala
+et|LEISURE|puhketeeninduse maa-ala; virgestusrajatise maa-ala; spordirajatise maa-ala
+et|OTHER|jäätmekäitluse maa-ala; tehnoehitise maa-ala; jäätmehoidla maa
+et|INDUSTRY|mäe- ja turbatööstuse maa-ala; mäetööstuse maa; turbatööstuse maa; ettevõtlus- ja tootmisala; tootmis- ja ettevõtlusala
+et|RETAIL|ettevõtlusala; äriala; teenindusala
+et|HOME|väikeelamute ala; pereelamute ala; korterelamute ala
+et|MIXED|segakasutusega ala; segahoonestusala; väikeelamute ja ettevõtlusala; keskuse segaala
+fi|NONE|harvapuustoiset alueet; taajamien viheralueet ja puistot; liikennealueet; metsäalueet
+fi|HOME|väljästi rakennetut asuinalueet; tiiviisti rakennetut asuinalueet
+fr|OTHER|grande infrastructure publique; grande emprise publique; grande emprise ou grande infrastructure publique
+fr|LEISURE|jardin zoologique; parc zoologique
+el|LEISURE|ζωολογικός κήπος; ζωολογικοί κήποι
+el|INDUSTRY|βιομηχ εγκαταστάσεις; βιομηχανική εγκατάσταση
+el|NONE|κτηνοτροφική μονάδα; κτηνοτροφικές μονάδες; αγροτική αποθήκη
+he|EDUCATION|פנימיה; כפר נוער; כפר הנוער
+hr|NONE|visoko drveće; drveće; željeznica; farma; granično područje; trg
+hr|OTHER|toplana; energana; reciklažno dvorište
+hr|LOGISTICS|lučko područje; morska luka; luka posebne namjene
+hr|PUBLIC|granični prijelaz; policija; carina
+id|NONE|rimba kota; kawasan resapan air; resapan air; jalur hijau; hutan kota
+id|OTHER|kawasan bandara; bandara; bandar udara; terminal; stasiun
+it|NONE|pruneti; rocce nude, falesie e affioramenti; rocce nude, falesie, rupi, affioramenti; calanchi; tessuto continuo; tessuto discontinuo; zone residenziali a tessuto continuo; zone residenziali a tessuto discontinuo; zone residenziali a tessuto compatto e denso; colture temporanee
+it|LEISURE|giardino zoologico
+lt|NONE|viešojo poilsio; mėgėjų sodų; mėgėjų sodų žemės sklypai; sodininkų bendrijų žemė; bendrojo naudojimo žemė
+lt|OTHER|inžinerinės infrastruktūros koridorių zona; atliekų tvarkymas
+ms|HOME|pangsapuri perkhidmatan; pangsapuri; rumah bandar; rumah teres; teres
+ms|OTHER|bekalan gas; bekalan gas dan petroleum; bekalan air; pengairan; stesen pam rangkaian; solar farm
+ms|NONE|pengairan dan perparitan; kawasan hijau; kawasan hijau lain; perparitan
+ms|INDUSTRY|pembuatan; pembuatan lain; industri ringan; kilang
+nl|NONE|paarden; koeien; varkens; kippen; geiten; schapen; vleeskuikens; vleeskalveren; suikerbieten; aardappelen; bloembollen; bloembollen en knollen; akkerbouwgroenten; paddenstoelen; peulvruchten; substraatverbruik; veehouderij; veestapel
+nl|LEISURE|dierentuin; dierenpark
+no|HOTEL|overnatting; overnattingssted
+no|NONE|tun; tunområde; gårdstun; lekeplass; anleggsområde
+no|LOGISTICS|havn; småbåthavn
+pl|WORSHIP|usługi sakralne; teren zabudowy usług sakralnych; tereny zabudowy sakralnej
+pl|HOTEL|zabudowa pensjonatowa; tereny zabudowy pensjonatowej; pensjonaty; usługi hotelarskie
+pl|RETAIL|usługi nieuciążliwe; tereny usług nieuciążliwych; usługi komercyjne
+pl|MIXED|zabudowa mieszkaniowa i usługi nieuciążliwe; tereny usług z towarzyszącą funkcją mieszkaniową; zabudowa mieszkaniowa jednorodzinna i usługi turystyki
+pl|NONE|odwierty; odwierty badawcze; zieleń nieurządzona; strefa ochronna
+pl|LEISURE|ogród zoologiczny
+pt|HOTEL|instalações turísticas; outros equipamentos e instalações turísticas; equipamentos turísticos
+pt|NONE|cerrado; caatinga; pampa; campo limpo; campo sujo; subutilizado
+pt|LEISURE|jardim zoológico; zoológico
+ro|PUBLIC|zonă cu destinație specială; destinație specială; terenuri cu destinație specială
+ro|HOME|subzona locuințelor individuale și colective; zona locuințelor
+sl|OTHER|območja okoljske infrastrukture; okoljska infrastruktura; heliport; heliporti
+sl|HOME|območja stanovanj; območje stanovanj
+sv|NONE|reningsdamm; sedimentationsdamm; damm; järnväg, bangård; bangård
+sv|HOME|spridd bebyggelse; villabebyggelse; gårdsbebyggelse
+sv|OTHER|vattenverk; reningsverk; distributionsbyggnad; värmeverk
+sv|INDUSTRY|verksamhet; verksamheter; verksamhetsområde
+sv|LEISURE|djurpark
+th|PUBLIC|เขตทหาร; ที่ดินประเภทเขตทหาร
+th|NONE|ที่ดินประเภทอนุรักษ์เพื่อส่งเสริมเอกลักษณ์ศิลปวัฒนธรรมไทย
+tr|NONE|sundurma; tescilli yapılar; ağaçlandırılacak alan; önlemli alan
+tr|LEISURE|hayvanat bahçesi
+tr|OTHER|banliyö istasyonları; hafif metro; raylı sistem istasyonu
+tr|HOTEL|sağlık turizmi
+tr|PUBLIC|komu hizmet alanı
+vi|HOME|đất ở; đất ở đô thị; đất ở nông thôn
+vi|NONE|đất dự trữ
+vi|PUBLIC|trụ sở cơ quan; đất xây dựng trụ sở cơ quan
+ar|LEISURE|حديقة حيوان; حديقة الحيوانات

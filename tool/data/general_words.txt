@@ -1,0 +1,82 @@
+# Words that say nothing about the use when they stand beside it: zone, area, land for, building.
+# before: in front of the use. after: behind it. link: small words left over then. front, back: written together with the use.
+before|zone; zones; area; areas; land; lands; land use; landuse; site; sites; district; general; other; proposed; existing; planned; future; land for; area for; areas for; zone for; site for; building for; buildings for; use as; used as; used for; plot for; premises for; building; buildings; facility; facilities; use; uses; category; type; sector
+after|area; areas; zone; zones; zoning; land; lands; land use; land uses; landuse; use; uses; usage; district; districts; site; sites; plot; plots; parcel; parcels; block; blocks; precinct; facility; facilities; building; buildings; structure; structures; premises; property; properties; development; developments; sector; purpose; purposes; activity; activities; category; class; type; space; spaces; complex; estate; region; ground; grounds; only; general; other; existing; proposed; planned
+link|for; of; the; as; to; in
+before|منطقة; المنطقة; مناطق; المناطق; أراضي; الأراضي; أرض; الأرض; قطعة; قطعة أرض; قطع أراضي; استعمال; استعمالات; الاستعمال; استخدام; استخدامات; الاستخدام; نشاط; أنشطة; مبنى; المبنى; مبان; مباني; المباني; عمارة; مرفق; مرافق; المرافق; منشأة; منشآت; المنشآت; موقع; مواقع; مجمع; المجمع; مجمعات; مخصص; مخصصة; مساحة; مساحات; نطاق; أحياء; حي; بلوك; مشروع; مشاريع; أخرى; استعمال أرض; مركز
+after|أخرى; عام; عامة; قائم; قائمة; مقترح; مقترحة; مخطط; مخططة; مستقبلي; مستقبلية; جديد; جديدة; حالي; حالية
+link|من; في; لـ; ذات; ذو; على
+front|ال; لل; ل
+before|کاربری; منطقه; مناطق; اراضی; زمین; زمین های; پهنه; پهنه های; ساختمان; ساختمان های; محدوده; محوطه; فضای; فضاهای; بخش; ناحیه; نواحی; مجموعه; تاسیسات; سایر; استفاده
+after|علاقہ; زون; زمین; عمارت; ایریا; استعمال; مقامات; شہری
+link|برای; کے لیے; کا; کی
+before|zona; zonas; zona de; suelo; suelos; suelo de; uso; usos; terreno; terrenos; edificio; edificios; edificación; edificaciones; espacio; espacios; sector; sectores; distrito; parcela; parcelas; lote; lotes; predio; predios; actividad; actividades; instalación; instalaciones; inmueble; inmuebles; ámbito; superficie; superficies; recinto; otro; otros; otras; destinado a; área; áreas
+link|de; del; de la; de las; de los; para; el; la; los; las; con; y
+before|solo; solos; espaço; espaços; prédio; prédios; setor; setores; atividade; atividades; instalação; instalações; terreno; terrenos; imóvel; imóveis; edifício; edifícios; edificação; edificações; outros; outras; superfície; complexo
+link|do; da; dos; das; o; a; os; as; em; com
+before|zone; zones; espace; espaces; terrain; terrains; secteur; secteurs; surface; surfaces; usage; usages; activité; activités; bâtiment; bâtiments; bâti; immeuble; immeubles; parcelle; parcelles; emprise; emprises; aire; aires; site; sites; îlot; ensemble; installation; installations; équipement; équipements; établissement; établissements; autres; autre; quartier; territoire; territoires; construction; constructions
+link|du; des; le; les; à; au; aux; pour; en; et
+front|d'; l'; dell'; all'; nell'; sull'; s'; qu'
+before|zona; zone; area; aree; uso; usi; suolo; terreno; terreni; spazio; spazi; edificio; edifici; ambito; ambiti; comparto; attività; insediamento; insediamenti; lotto; lotti; immobile; immobili; fabbricato; fabbricati; superficie; superfici; complesso; impianto; impianti; struttura; strutture; tessuto; altre; altri
+link|di; della; dei; degli; delle; dello; per; ad; il; lo; gli; i; destinata; destinate; destinato; adibito; adibita
+before|Fläche für; Flächen für; Gebiet für; Gebiete für; Bereich für; Grundstück für; Gebäude für; Anlage für; Anlagen für; Bauten für; Zone für; Sonstige; Sonstiger; Sonstiges; Übrige; Fläche; Flächen; Gebiet; Gebäude; Sondergebiet; Sondergebiete; SO; Nutzung; allgemeine; allgemeines
+after|Gelände; Gebiet; Gebiete; Fläche; Flächen; Nutzung; Nutzungen; Bereich; Bereiche; Bauflächen; Baufläche; Bebauung; Grundstück; Grundstücke; Gebäude; Anlage; Anlagen; Einrichtung; Einrichtungen; Standort; Areal; Bau; Bauten; Zone; Zonen; Quartier; Viertel; Komplex; Zwecke
+link|für; der; die; das; den; dem; mit; und
+back|gelände; gebiet; gebiete; gebiets; fläche; flächen; nutzung; nutzungen; nutzungsfläche; bereich; bereiche; baufläche; bauflächen; bebauung; grundstück; grundstücke; gebäude; anlage; anlagen; einrichtung; einrichtungen; standort; standorte; areal; bau; bauten; zone; zonen; viertel; komplex; zweck; zwecke
+before|gebied voor; gebieden voor; terrein voor; zone voor; grond voor; ruimte voor; overig; overige; bestemming; gebouw; gebouwen; gebied; terrein
+after|gebied; gebieden; terrein; terreinen; zone; zones; locatie; locaties; perceel; percelen; gebouw; gebouwen; doeleinden; functie; functies; voorziening; voorzieningen; bestemming; bebouwing; pand; panden; complex; grond; gronden; ruimte; ruimten
+link|voor; het; een; met; van; en
+back|gebied; gebieden; terrein; terreinen; zone; zones; locatie; locaties; perceel; gebouw; gebouwen; doeleinden; functie; functies; voorziening; voorzieningen; bebouwing; pand; panden; complex; gronden; ruimte
+after|alan; alanı; alanları; bölge; bölgesi; bölgeleri; kullanım; kullanımı; kullanımları; bina; binası; binaları; tesis; tesisi; tesisleri; tesis alanı; tesis alanları; yapı; yapısı; yapıları; arazi; arazisi; arazileri; arsa; arsası; saha; sahası; parsel; parseli; parselleri; yer; yeri; yerleri; sektörü; fonksiyonu; amaçlı; maksatlı; bölümü; ünitesi; kompleksi; zonası; ərazisi; əraziləri; sahəsi; sahələri; binası; torpaqları; obyektləri; hududi; hududlari; zonasi; binosi; binolari; yerlari; maydoni; maydonlari; inshootlari
+before|diğer; genel; mevcut; planlanan; başqa; digər; boshqa
+before|kawasan; zona; zon; lahan; tanah; peruntukan; penggunaan; guna tanah; penggunaan lahan; penggunaan tanah; area; areal; bangunan; bangunan gedung; gedung; lokasi; daerah; wilayah; tempat; fasilitas; sarana; prasarana; kegiatan; blok; kompleks; komplek; tapak; lot; plot; kemudahan; kegunaan; persil; bidang; sektor; lainnya; lain lain
+link|untuk; bagi; dan; yang
+after|lainnya; lain; umum
+before|đất; khu; khu vực; đất khu; đất khu vực; vùng; tòa nhà; công trình; cơ sở; đất xây dựng; đất xây dựng công trình; đất cho; đất làm; lô đất; điểm; khu đất; đất cơ sở; phân khu; tổ hợp; trụ sở
+after|khác; hiện trạng; quy hoạch
+before|зона; зоны; территория; территории; земли; земля; участок; участки; земельный участок; земельные участки; здание; здания; объект; объекты; помещение; помещения; застройка; район; районы; площадка; площадки; комплекс; комплексы; строение; строения; сооружение; сооружения; прочие; прочее; иные; другие; иное; размещение; для размещения; под размещение; размещение объектов; назначение
+after|зона; зоны; территория; территории; застройка; назначения; земли; участок; здание; здания; объекты; недвижимость; комплекс
+link|для; под; и; с; из; по; на
+before|зони; територія; території; землі; ділянка; ділянки; земельна ділянка; земельні ділянки; будівля; будівлі; обєкт; об'єкт; об'єкти; приміщення; забудова; майданчик; інші; інше; споруда; споруди; для розміщення; призначення
+after|зони; територія; території; землі; забудова; призначення; ділянка; будівля; будівлі; споруди; об'єкти
+link|під; з; та; й; в; у
+before|tereny; teren; strefa; strefy; obszar; obszary; budynek; budynki; zabudowa; działka; działki; obiekt; obiekty; grunty; grunt; kompleks; pozostałe; inne; inny; budowle; nieruchomość; nieruchomości; lokal; lokale; tereny zabudowy; teren zabudowy; tereny obiektów; ośrodek
+link|pod; dla; na; z; i; o; w
+before|plochy; plocha; zóna; zóny; území; objekt; objekty; budova; budovy; pozemek; pozemky; areál; areály; stavba; stavby; zařízení; oblast; oblasti; ostatní; komplex; prostor; prostory; jiné; jiná; územie; územia; pozemok; pozemky; zariadenie; zariadenia; oblasť; iné; ostatné; priestor; priestory
+after|plocha; plochy; zóna; objekt; objekty; budova; budovy; areál; území; územie; stavby
+link|pro; pre; na; se; s; so; a
+before|område för; områden för; mark för; byggnad för; byggnader för; yta för; lokaler för; tomt för; område til; områder til; areal til; arealer til; bygning til; bygninger til; område for; områder for; areal for; arealer for; bygg for; bygninger for; tomt til; övrig; övriga; övrigt; annan; annat; øvrig; øvrige; anden; andet; annen; annet; andre; område; områder; areal; arealer; bygning; bygninger; bygg; byggnad; byggnader; allmän; allmänt; almen; andre
+after|område; områden; områder; mark; tomt; tomter; byggnad; byggnader; bygning; bygninger; bygg; anläggning; anläggningar; anlæg; anlegg; areal; arealer; yta; ytor; fastighet; fastigheter; lokal; lokaler; grund; grunde; zone; zoner; zon; ändamål; formål; bebyggelse; kvarter; ejendom; ejendomme; eiendom
+link|för; for; til; till; og; och; med; av; af
+back|område; områden; områder; mark; tomt; tomter; byggnad; byggnader; bygning; bygninger; bygg; anläggning; anläggningar; anlæg; anlegg; areal; arealer; fastighet; fastigheter; lokal; lokaler; zone; zoner; ändamål; formål; bebyggelse; kvarter; ejendom; ejendomme
+after|alue; alueet; rakennus; rakennukset; tontti; tontit; käyttö; toiminta; toiminnot; tila; tilat; kiinteistö; kiinteistöt; korttelialue; kortteli; korttelit; maa; maa-ala; maat; ala; alad; hoone; hooned; krunt; krundid; piirkond; kasutus; ehitis; ehitised; tsoon; laitos; laitokset; keskus
+before|muu; muut; muud
+back|alue; alueet; rakennus; rakennukset; tontti; tontit; kiinteistö; kiinteistöt; korttelialue; kortteli; maa; hoone; hooned; ala
+after|terület; területek; övezet; övezetek; zóna; épület; épületek; telek; telkek; létesítmény; létesítmények; használat; építmény; építmények; ingatlan; komplexum; célú; célú terület; telep; telephely
+before|egyéb; más; általános
+back|terület; területek; övezet; épület; épületek; telep; telephely; zóna; létesítmény; létesítmények
+before|zonă; zonă de; zone de; teren; terenuri; terenuri pentru; teren pentru; suprafață; suprafețe; clădire; clădiri; spațiu; spații; construcție; construcții; construcții pentru; alte; alta; ansamblu; ansambluri; unitate; unități; imobil; imobile; subzonă; subzona; zona pentru; zonă pentru
+link|pentru; cu; și; ale; al
+before|ζώνη; ζώνες; περιοχή; περιοχές; χρήση; χρήσεις; έκταση; εκτάσεις; κτίριο; κτίρια; κτήριο; κτήρια; χώρος; χώροι; οικόπεδο; οικόπεδα; γη; εγκατάσταση; εγκαταστάσεις; συγκρότημα; λοιπά; λοιπές; άλλες; άλλη
+link|του; της; των; για; με; η; ο; το; τα; οι; και
+before|зони; терен; терени; територия; територии; сграда; сгради; площ; площи; обект; обекти; имот; имоти; земя; други; друг; комплекс; застрояване
+after|зона; терен; територия; сграда; сгради; площ; обект; обекти; имот; предназначение
+link|за; на; със; от
+before|površina; površine; područje; područja; objekt; objekti; objekat; zgrada; zgrade; zemljište; zemljišta; zemljišče; zemljišča; prostor; prostori; građevina; građevine; kompleks; ostalo; ostali; ostale; drugo; območje; območja; stavba; stavbe; druga; površina za; površine za; зона за; површина; површине; подручје; подручја; објекат; објекти; зграда; зграде; земљиште; простор; комплекс; остало; остале; површини; површина за; објект; земјиште; други
+after|zona; površine; područje; zemljište; objekti; zgrade; зона; површине; земљиште; објекти; зграде
+link|za; sa; od; iz; са; од; из
+after|teritorija; teritorijos; paskirtis; paskirties; zona; zonos; pastatas; pastatai; žemė; sklypas; sklypai; objektai; objektas; plotas; plotai; kompleksas; teritorijas; zonas; apbūve; ēka; ēkas; zeme; zemes; objekts; objekti; platība; platības; būve; būves
+before|kita; kitos; kiti; cita; citas; citi; teritorija; objektai
+before|espai; espais; edifici; edificis; terreny; terrenys; sòl; sòls; ús; usos; àrea; àrees; instal·lació; instal·lacions; altres; edificio; soar; zona
+after|eremua; eremuak; gunea; guneak; lurra; lurrak; erabilera; erabilerak; eraikina; eraikinak; ekipamendua; instalazioak
+after|क्षेत्र; भूमि; उपयोग; भवन; इलाका; परिसर; जोन; ज़ोन; भूखंड; जमीन; प्रयोजन; संरचना; सुविधा; सुविधाएं; सुविधाएँ; स्थल; विभाग; जागा; इमारत; वापर
+link|के लिए; का; की; के; हेतु
+after|এলাকা; ভূমি; অঞ্চল; জমি; ভবন; স্থাপনা; ব্যবহার; জোন; প্লট; கட்டிடம்; பகுதி; நிலம்; மண்டலம்; పరిధి; ప్రాంతం; భూమి; జోన్; భవనం; વિસ્તાર; જમીન; ઝોન; ಪ್ರದೇಶ; ವಲಯ; ಭೂಮಿ; പ്രദേശം; ഭൂമി; മേഖല; കെട്ടിടം; ਖੇਤਰ; ਜ਼ਮੀਨ; ਇਲਾਕਾ; කලාපය; භූමිය; ප්‍රදේශය
+before|אזור; אזורי; שטח; שטחי; שטחים; שימוש; שימושי; מבנה; מבני; בניין; מתחם; קרקע; מגרש; מרכז; יעוד; ייעוד
+front|ל; ה; ב
+after|אחר; אחרים; כללי
+before|eneo la; maeneo ya; ardhi ya; jengo la; majengo ya; eneo; ardhi; sehemu ya; matumizi ya; aagga; dhulka; dhul; yankin; ginin; filin; wurin; ibi; ebe; ala; ilẹ; indawo; umhlaba; faritra; tany; sòn; zòn; tè; teren; ardal; tir; safle; adeilad; limistéar; talamh; foirgneamh; svæði; land
+after|аймағы; аймақтары; жерлері; жер; аумағы; ғимараты; ғимараттары; нысандары; аймагы; жерлери; имараттары; бүс; газар; барилга; талбай; байгууламж; минтақа; ზონა; ტერიტორია; შენობა; მიწა; գոտի; տարածք; շենք; հողեր; አካባቢ; ቦታ; ሕንፃ; መሬት; areál
+before|минтақаи; замини; заминҳои; биноҳои; бинои; ҳудуди
+front|ที่ดินประเภท; การใช้ที่ดินประเภท; ที่ดินเพื่อ; ที่ดิน; พื้นที่; ย่าน; เขต; บริเวณ; อาคาร; สถานที่; โซน; แหล่ง; กลุ่ม; ประเภท; ເຂດ; ພື້ນທີ່; ທີ່ດິນ; ອາຄານ; ສະຖານທີ່; តំបន់; ដី; អគារ; កន្លែង
+back|用地; 建设用地; 建設用地; 设施用地; 設施用地; 设施; 設施; 施設; 施設用地; 地区; 地區; 地域; 区域; 區域; 区; 區; 地; 建筑; 建築; 建物; 建筑物; 建築物; 场地; 場地; 场所; 場所; 类; 類; 类用地; 項目; 项目; 专用地; 專用區; 專用地; 専用地; 専用地域; 系用地; 敷地; 土地; ゾーン; エリア; ビル; 街区; 街區; 용지; 지역; 지구; 시설; 시설용지; 시설지구; 부지; 구역; 건물; 건축물; 토지; 단지; 용도; 용도지역; 공간; 用途; 使用; 利用; ဇုန်; ဧရိယာ; မြေ; နယ်မြေ; အဆောက်အအုံ

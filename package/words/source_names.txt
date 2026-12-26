@@ -1,0 +1,811 @@
+# Names of land uses, buildings and places from the presets of the OpenStreetMap iD editor (ISC licence) and from Wikidata (CC0).
+# Only names with one clear use that the word model alone reads otherwise. Lines: language|use|names
+af|COMMUNITY|Gemeenskapsentrum; Liefdadigheidskantoor; Maatskaplike sentrum; NRO-kantoor
+af|EDUCATION|Navorsingskantoor
+af|HOTEL|RV Park
+af|LEISURE|Ateljee; Binnespeelsentrum; Dobbelhuis; Gemakseienksap; Konverensiesentrum; Kunssentrum; Onthaallokaal; Vasmeerplek
+af|OFFICE|Argitek; Boekhouer
+af|OTHER|Waterwerke
+af|PUBLIC|Tronkgebied; Veldwagtershut
+af|RETAIL|Biertuin; Brandstofstasie; Karwas; Kosgebied; Tuinsentrum
+af|WORSHIP|Godsdienskantoor; Plek van aanbidding
+am|COMMUNITY|መንግስታዊ ያልሆነ ድርጅት; ማኅበር; የማህበረሰብ ማዕከል
+am|EDUCATION|ምርምር ቢሮ
+am|HEALTH|የእንስሳት መድሃኒት ቤት; የጥርስ ሃኪም
+am|HOTEL|ሆስቴል; ሞቴል; እንግዳ ማረፊያ
+am|LEISURE|ስቱዲዮ; ስታዲዩም; ባሕል; የምሽት ክለብ; የእንስሳት ግቢ; ፊልም
+am|LOGISTICS|የዕቃ ቤት
+am|NONE|ሀይቅ; በረሃ; ተራራ; እርሻ; ውሃ
+am|OFFICE|ሒሳብ ሠራተኛ; ቴሌኮሙኒኬሽን; አርኪቴክት; አይ.ቲ.; ኢንሹራንስ; ኩባንያ; የማስታወቂያ ድርጅት; የሪል እስቴት ወኪል; የስራ ቅጥር ኤጀንሲ; ጋዜጣ; ጠበቃ
+am|OTHER|አየር ማረፊያ
+am|PUBLIC|እሳትና ድንገተኛ አደጋዎች መከላከያ; እስር ቤት; ፖሊስ; ፖስታ ቤት
+am|RETAIL|ቡና ቤት; ፐብ
+an|NONE|grancha
+ang|HEALTH|Lǣċehūs
+ann|NONE|mun̄
+arc|NONE|ܡܝܐ
+as|HOME|ঘৰ
+as|NONE|দলং
+ast|COMMUNITY|Albergue de probes
+ast|HEALTH|Matrona
+ast|INDUSTRY|Taller d'automóviles
+ast|LEISURE|Centru d'arte
+ast|NONE|Enterramientos
+ast|OFFICE|Axencia de publicidá
+ast|OTHER|Estación d'intercambiu; Estación de tresferencia de basoria; Tresporte
+ast|PUBLIC|Guardes forestales; Xulgáu
+ast|RETAIL|Llaváu de coches; Xardinería
+az|MIXED|qədim şəhər
+bcl|HOME|harong
+bcl|LEISURE|isports
+be-tarask|OTHER|электрычнасьць
+be@tarask|HEALTH|Аптамэтрыст; Вэтэрынар; Госьпіс; Павітуха; Падаляґ; Псыхатэрапэўт; Спэцыяліст па слыху
+be@tarask|LEISURE|Гонкавы трэк (ня мота)
+be@tarask|NONE|Цьвінтар
+be@tarask|RETAIL|Кветкі; Піўны двор; Садавіна; гародніна
+bew|NONE|panté
+bew|OTHER|bulak kapal
+bew|PUBLIC|Bestir umum
+bew|RETAIL|Bèngkèl roti
+bg|COMMUNITY|Бежански лагер; Хранителна банка
+bg|HOTEL|Паркинг за каравани; Планинска хижа
+bg|INDUSTRY|Сервиз за автомобили
+bg|OFFICE|Брокер
+bg|OTHER|ВяЕЦ
+bg|PUBLIC|Дипломатически офис; Поща; пощенска станция
+bg|RETAIL|Автомобили втора употреба; Градински център; Железария; Колбаси; Коли под наем; Плод-зеленчук
+bho|NONE|नहर
+bjn|LEISURE|Taman banyu
+bjn|OTHER|lestrék
+bjn|RETAIL|Risturan hancap surung
+bn|COMMUNITY|এনজিও অফিস
+bn|INDUSTRY|গাড়ি মেরামতের দোকান
+bn|LEISURE|থিম পার্ক; পাঠাগার; প্রদর্শনশালা; শিল্প কেন্দ্র
+bn|NONE|খেলার মাঠ; জল
+bn|PUBLIC|টাউন হল; দমকল; দুতাবাস
+bn|RETAIL|কসাই; গাড়ি ভাড়া; গ্যাস স্টেশন; ফুল ব্যবসায়ী; মল; সরাইখানা
+br|COMMUNITY|Bank boued; Bod tud hep ti; Burev AMG; Kamp repuidi; Kreizenn sokial; servij publik
+br|EDUCATION|Aozadur enklask skiantel; Arnodva enklask; Kreizenn stummañ; desaverezh
+br|HEALTH|Bredyac'haour; Gwiliouderezh; Klevedour
+br|HOTEL|Kreizenn dudi
+br|INDUSTRY|Karrdi kirri
+br|LEISURE|Kreizenn ar c'hendalc'hioù; Levraoueg; Palier arz; Park dour; Porzh-bageal
+br|OFFICE|Ajañs-tiez; Ijiner; Kazetenn; Mentoniour
+br|OTHER|Kreizenn dermek dre c'haz; Kreizenn dermek dre c'hlaou; Kreizenn dermek dre eoul-douar; Kreizenn dre zour; Park rodoù-avel; Pulluc'hva al lastez; Purlec'h; Tachenn greizenn dredan; Uzin dour mat da evañ
+br|PUBLIC|Burev ar prokulor meur; Burev liammañ; Tachenn doull-bac'h; Ti an tailhoù; Ti-barn
+br|RETAIL|Porzh Servij; Rabati; Stal dafar labour-douar
+br|WORSHIP|Tachenn abati
+bs|HEALTH|Stanica hitne pomoći
+bs|LEISURE|Centar za umjetnost
+bs|OTHER|Saobraćaj
+bs|PUBLIC|Administrativni ured
+bs|RETAIL|Centar za baštovanstvo
+ca|EDUCATION|Oficines d'R+D; centre de recerca
+ca|HEALTH|Llevador; residència de gent gran
+ca|HOME|allotjament
+ca|HOTEL|Bungalow / Cabanya
+ca|INDUSTRY|Mina a cel obert
+ca|LEISURE|Element d'esbarjo; Zona d'esports d'hivern
+ca|LOGISTICS|Lloguer de magatzem; Oficina de classificació
+ca|NONE|Casa d'una granja; Zona de jocs infantils
+ca|OFFICE|Agència de publicitat
+ca|PUBLIC|Base d'Agents Rurals; Oficina de tràmits locals
+cdo|EDUCATION|Éu-dê-huòng
+cdo|LEISURE|ông-dông
+cdo|NONE|Chèng; ông-ò̤
+cdo|OTHER|Diêng
+cdo|PUBLIC|gŭng-sê̤ṳ
+cdo|RETAIL|gă-pĭ-tiăng
+chr|HEALTH|ᏅᏬᏘ
+chr|NONE|ᎠᏥᎳ ᏅᏃᎯ; ᎤᏪᏴ; ᏅᏃᎯ; ꭰꮉ
+ckb|COMMUNITY|بانکی خواردن
+ckb|HEALTH|ددانساز; مامان; نۆڕینگە; ڤێتێرنەری
+ckb|HOTEL|باڵەخانەی میوانخانە
+ckb|LEISURE|ستۆدیۆ; پەڕتووکخانە; گازینۆ
+ckb|LOGISTICS|باڵەخانەی کۆگا
+ckb|NONE|هەوشەنگ
+ckb|PUBLIC|نووسینگەی پۆستە
+ckb|RETAIL|سەرتاشخانە
+cr|NONE|ᐧᐊᔒ; ᓃᐲᔾ; ᓰᐲ
+cs|COMMUNITY|Uprchlický tábor
+cs|HEALTH|Stanice záchranné služby; Ušní
+cs|HOME|Kolej / internát
+cs|HOTEL|Horská chata
+cs|LEISURE|Místo konání akcí; sportoviště
+cs|NONE|Psí park
+cs|PUBLIC|administrativní budova
+cs|RETAIL|Jídelní plocha
+cy|COMMUNITY|Banc Bwyd; Camp Ffoaduriaid; Cysgod i Bobl Ddigartref; Gwasanaeth Gofal Dydd; Swyddfa Gorff Aflywodraethol
+cy|EDUCATION|Swyddfa Ymchwil
+cy|HEALTH|Bydwraig; Canolfan Geni; Canolfan Rhoi Gwaed; Cyfleuster Adsefydlu; Gorsaf Ambiwlans; Hosbis
+cy|HOME|Caban
+cy|HOTEL|Caban Mynydd; Gwersyll; Parc Carafan; Tŷ Gwyliau; Tŷ Llety
+cy|INDUSTRY|iard longau
+cy|LEISURE|Canolfan Celfyddydau; Llawr Iâ; Lleoliad Digwyddiadau; Llyfrgell; Parc Dŵr; Prif Stand; Ystafell Ddianc
+cy|LOGISTICS|Gwasanaeth Rhentu Storfeydd; Swyddfa Ddidoli Post
+cy|NONE|Garejis
+cy|OTHER|Canolfan Ailgylchu; Fferm Gwynt; Is-orsaf
+cy|PUBLIC|Adeilad Dinesig; Swyddfa Bost; Swyddfa Gyswllt
+cy|RETAIL|Canolfan Garddio; Gwasanaeth Rhentu Ceir
+cy|WORSHIP|Neuadd Teyrnas Tyst Jehofa; Tŷ Cyfarfod Crynwyr
+da|COMMUNITY|Dagcenter; Flygtningelejr; Hjemløseherberg
+da|HEALTH|Ambulancestation; Fødselscenter; Jordemoder; Rådgivningscenter
+da|HOTEL|Bjerghytte
+da|LEISURE|Indendørs legeland; sportsanlæg
+da|LOGISTICS|Lagerhotel; godstransport
+da|NONE|beskyttet område; offentligt rum
+da|OFFICE|Ejendomsadministration / udlejningskontor
+da|OTHER|Genbrugsplads
+da|PUBLIC|Rangerstation; Statsligt kontor
+da|RETAIL|Solcenter
+de|COMMUNITY|Autonomes Zentrum; Gemeinschaftszentrum; Lebensmittelausgabe; Sozialzentrum
+de|EDUCATION|Kinderbetreuung; Nachhilfeanbieter
+de|HEALTH|Geburtshaus; Hebamme
+de|HOME|Mobilheim
+de|LEISURE|Bahn (Nicht Motorsport); Innenliegender Spielbereich; Messezentrum; Sportstätte; The­a­ter
+de|NONE|Kulturboden
+de|OFFICE|Bank-Filiale
+de|OTHER|Abfertigungshalle; Eisenbahn-Station; Schiffsanleger
+de|PUBLIC|Postfiliale; Ranger-Station; diplomatisches Verbindungsbüro
+de|RETAIL|Autovermietung
+de|WORSHIP|Büro einer Glaubensgemeinschaft
+dga|NONE|koɔ
+dsb|CENTRE|nutśikowne město
+dty|NONE|नदि
+dv|HOTEL|ހޮޓާ
+dv|INDUSTRY|ކާާރު ހަދައިދޭ ގަރާޖް; ސިނާާޢީ ޢިމާރާތްތައް
+dv|LEISURE|ކުުޅިވަރު މަރުކަޒު; ލައިބްރަރީ; ސިނަމާ; ސްޓޭޑިއަމް; ޔޮޓު މެރީނާ
+dv|NONE|ސަހަރާ
+dv|OFFICE|ބޭންކު
+dv|OTHER|ކުނި އުކާލާ ސަރަޙައްދު; އެއާރޕޯޓް ގިމަތަ
+dv|PUBLIC|އަސްކަރީ ސަރަޙައްދު; ސަރުކާރު އިމާރާތްތައް; ސަރުކާރު އޮފީސްތައް
+dv|RETAIL|ރެސްޓޯރަންޓް; ބާރ; ފާސްޓް ފުޑް; ސުޕަރމާރކެޓް
+dv|WORSHIP|އަޅުކަންކުރާ ތަންތަން
+el|COMMUNITY|Γραφείο ΜΚΟ; Δομή Προσφύγων; Καταφύγιο Αστέγων; Μη Κερδοσκοπικός Οργανισμός; Τράπεζα Τροφίμων
+el|EDUCATION|Σχολή Μουσικής; Σχολή Οδήγησης; Φροντιστήριο Προετοιμασίας / Ιδιαίτερα Μαθήματα
+el|HEALTH|Κέντρο Αιμοδοσίας; Κέντρο Αποκατάστασης; Μαία; Μαιευτήριο; Ξενώνας Ασθενών; Σταθμός Ασθενοφόρων; Συμβουλευτικό Κέντρο; Φυσιοθεραπευτής
+el|HOTEL|Εξοχική Κατοικία; Ορειβατικό Καταφύγιο; βιομηχανία φιλοξενίας
+el|LEISURE|Αγωνιστικός Χώρος; Βιβλιοθήκη; Δωμάτιο Απόδρασης; Κέντρο Ιππασίας; Μίνι Γκολφ; Νεροτσουλήθρες; Παγοδρόμιο; Παιδική Χαρά Εσωτερικού Χώρου; Πλανητάριο; Στοιχείο Αναψυχής; Στούντιο
+el|LOGISTICS|Γραφείο Ταξινόμησης Αλληλογραφίας
+el|OFFICE|Γραφείο Τοπογράφου Μηχανικού; Διαφημιστική; Κατάστημα Παρόχου Ενέργειας; Κτίριο Γραφείων; Χώρος Συνεργασίας
+el|OTHER|Αιολική Φάρμα; Κέντρο Ανακύκλωσης; Φωτοβολταϊκό πάρκο; οργανισμός κοινής ωφελείας
+el|PUBLIC|Γραφείο Διασύνδεσης; Γραφείο Εισαγγελέα; Γραφείο Πολιτικού Κόμματος; Διπλωματική Υπηρεσία; Σωφρονιστικό Κατάστημα; Υπηρεσία Μητρώου; Φορολογική Υπηρεσία
+el|RETAIL|Αγροτικές Προμήθειες; Κέντρο Κήπου; Καθαριστήριο; Νυχού; Πλυντήρια με Αυτοεξυπηρέτηση; Σαλόνι Μαυρίσματος
+el|WORSHIP|Βασιλική αίθουσα των Μαρτύρων του Ιεχωβά
+eo|COMMUNITY|Azilo por senhejmuloj; Kampadejo por rifuĝantoj; Manĝ-disdonejo (manĝabanko); publika servo
+eo|EDUCATION|Oficejo de scienca esplorado
+eo|HEALTH|Akuŝisto; Naskiĝ-centro; Rekapabligejo
+eo|HOME|Kabano (parte-masonita)
+eo|HOTEL|Kampad-veturila parkumejo
+eo|INDUSTRY|Aŭtomobil-riparejo
+eo|LEISURE|Belart-centro; Domo de ceremonioj; Glitkurejo; Kurejo/biciklejo/konkursejo (nemotora); Salono de ludoj; sportejo; Ĉambro de enigmoj; Ĉesporteja konstruaĵo
+eo|LOGISTICS|Poŝta disspecigejo
+eo|MIXED|historia urboparto
+eo|NONE|Konstruejo (post industria tereno); Tombejo (ĉirkaŭpreĝeja); paŝtejo
+eo|OFFICE|Dungoficejo; Oficejo de impost-konsilo
+eo|OTHER|Akvotrinkebligejo; Ricikliga centro; organizaĵo pri publika servo
+eo|PUBLIC|Fajrobrigadejo; Oficejo de imposto; registara organizaĵo
+eo|RETAIL|Bierĝardeno; Salono de ung-flegado
+eo|WORSHIP|Renkontejo de Kvakeristoj
+es|COMMUNITY|Campamento de refugiados; centro joven
+es|EDUCATION|Oficina de investigación
+es|HEALTH|Centro de orientación; Edificación hospitalaria
+es|HOME|edificio de departamentos
+es|HOTEL|Parque de autocaravanas; Refugio de montaña
+es|LEISURE|Centro ecuestre
+es|LOGISTICS|Oficina de clasificación de correos
+es|NONE|Terreno industrial abandonado
+es|OFFICE|Oficina de servicios públicos de agua
+es|PUBLIC|Oficina administrativa; Oficina de enlace
+es|WORSHIP|Casa de reuniones Cuáquera
+et|COMMUNITY|Heategevusühingu büroo; Kodutute varjupaik; MTÜ kontor; Põgenikelaager; Toidupank; Vabaühenduse kontor
+et|EDUCATION|Teadus- ja arendustegevuse kontor
+et|HEALTH|Nõustamiskeskus; Sünnitusmaja; Verekeskus; Ämmaemand
+et|HOTEL|Külaliskorter; Mägimajake
+et|INDUSTRY|Tapamaja; vabrik
+et|LEISURE|Liuväli; Põgenemistuba; Raamatukogu; Ratsabaas; Ratsakeskus; Suur mängutuba; Talispordiala; Veepark; Väikesadam; Ürituste toimumiskoht
+et|LOGISTICS|Miniladu; Postitöötlemiskeskus; Väike rendiladu
+et|NONE|Koertepark
+et|OFFICE|Ajalehekirjastus; Raamatupidamisteenus; Rahandus
+et|OTHER|Ühistranspordipeatus
+et|PUBLIC|Looduskeskus; Maksuamet; Perekonnaseisubüroo (aegunud silt); Raekoda; Valitsuse kontor
+et|RETAIL|Aianduskeskus; Autorent; Küünestuudio; Saksa-tüüpi väliõhu õllebaar; Toidutänav; Universaalkauplus; Õlleaed
+et|WORSHIP|Jehoova tunnistajate kuningriigisaal; Kloostriala; Kveekerite palvemaja; Usuühingu büroo
+eu|COMMUNITY|Elikagai-banku; Etxegabeentzako aterpetxea; GKE bulegoa; Gizarte-instalazio
+eu|HEALTH|Erietxea
+eu|HOME|Urbanizazio (hirigintza)
+eu|HOTEL|opor-leku
+eu|INDUSTRY|Findegi
+eu|LEISURE|Arte Zentro; Liburutegi; Ur-parkea; ur-parke
+eu|LOGISTICS|banaketa-zentro
+eu|NONE|haran; parke nazional
+eu|OTHER|Birziklatze zentrua
+eu|PUBLIC|Basozain geltokia; Epaitegia; Eraikin zibila; Erregistro bulegoa
+eu|RETAIL|Bazkaltzeko eremua; Estetika zentroa; Janari azkarra; saltegi handi
+fa|HEALTH|توانبخشی; شنوایی سنجی; ماما
+fa|HOTEL|پارکینگ ماشین کاروان
+fa|MIXED|توسعه ترانزیت-محور; شهرک قدیمی
+fa|NONE|زمین بازی
+fa|OFFICE|ناحیه تجاری مرکزی
+fa|OTHER|شرکت خدماتی; محل دفن زباله
+fa|PUBLIC|اداره مالیات و درآمد
+fa|RETAIL|بیرگارتن (حیاط با سرو آبجو - ریشه در مونیخ آلمان)
+fa|WORSHIP|تالار پادشاهی شاهدان یهوه
+fa-IR|COMMUNITY|بانک غذا
+fa-IR|OTHER|مزرعه خورشیدی
+fi|COMMUNITY|Pakolaisleiri; Ruoka-apu; Voittoa tavoittelemattoman järjestön toimisto
+fi|EDUCATION|Koulutushallinnon toimisto; lukio
+fi|HEALTH|Kätilö; Saattokoti; Verenluovutus
+fi|HOTEL|Asuntoautopysäköinti; Lomahuoneisto; Vuokramökki; Vuoristomaja
+fi|LEISURE|Kirjasto; Pakohuone; Pukkari; Pääkatsomorakennus; Tapahtumatila; Venesatama
+fi|LOGISTICS|Postinlajittelukeskus
+fi|NONE|Keskeneräinen rakennus; julkinen tila
+fi|OFFICE|Ammattiliitto; Asunto-osakeyhtiön tai vuokranantajayrityksen toimisto; Veroneuvonta; Yhteisöllinen työtila
+fi|OTHER|Lentokenttä; Siirtokuormausasema; Tuulipuisto; televiestintä
+fi|PUBLIC|Maistraatti; Metsävartiosto; Syyttäjäntoimisto; Tuomioistuin; Yhteydenpitotoimisto
+fi|RETAIL|Manikyyri; Olutpuutarha; Parturi
+fi|WORSHIP|Kveekarien kokoontumistila
+fmp|PUBLIC|Nd??ten?
+fo|LEISURE|mentan
+fr|COMMUNITY|Banque alimentaire; Bureau d'association; Camp de réfugiés; Foyer pour sans-abri
+fr|EDUCATION|Centre de formation
+fr|HEALTH|Centre de réadaptation; Sage-femme; Station d'ambulance
+fr|HOME|grand ensemble
+fr|HOTEL|Refuge de montagne; hôtellerie-restauration
+fr|LEISURE|Bâtiment du stade; Équipement de loisir; Établissement accueillant des événements
+fr|LOGISTICS|Bureau de tri de courrier
+fr|NONE|Aire de jeux pour enfants; Lieu de sépulture attenant à un lieu de culte
+fr|OFFICE|Agence de publicité; Architecte; Comptable; Journal
+fr|OTHER|Ferme d'éoliennes; Parc solaire; Sous-station; alimentation en eau potable; entreprise de service public
+fr|PUBLIC|Centre d'accueil du parc; Centre des impôts
+fr|RETAIL|Fleuriste; Jardinerie; Location de voiture; Magasin d'agriculture; Primeur; distribution automobile
+fr|WORSHIP|Salle de réunion de la société religieuse des amis
+frr|MIXED|ualstääd
+fy|NONE|strân
+fy|OTHER|Feardaam/-kade
+fy|PUBLIC|Brânwacht
+fy|RETAIL|Flugge hap; Itenshal; Merkplak
+fy|WORSHIP|Kleasterterrein
+ga|COMMUNITY|Oifig Charthanachta; Oifig Eagraíochta Neamhbhrabúis; institiúid
+ga|EDUCATION|Foirgneamh Choláiste; coláiste
+ga|HEALTH|Cnáimhseach; Fiaclóir; Optaiméadraí; Síciteiripeoir; Teiripeoir Urlabhra; Tréidlia
+ga|HOME|campa oibre; suanlios
+ga|HOTEL|Óstán Cois Bóthair
+ga|LEISURE|Gairdín Ainmhithe; Leabharlann; Mairíne; Pictiúrlann
+ga|LOGISTICS|Caladh; iompar lastais
+ga|MIXED|seanbhaile
+ga|NONE|Díon; Foirgneamh Á Tógáil; Garraí; Seid
+ga|OFFICE|Gníomhaireacht Fograíochta; Gníomhaireacht Fostaíochta
+ga|OTHER|fóntas poiblí
+ga|PUBLIC|Consalacht; Foirgneamh Poiblí; Gardaí; Póilíní; Teach Cúirte; aireacht
+gan|LEISURE|室內兒童遊樂場所; 表演; 運動
+gan-hant|RETAIL|4S店
+gcr|NONE|kannal
+gd|HOTEL|Turasachd
+gd|LEISURE|spòrs
+gd|OTHER|port-adhair
+gl|HEALTH|residencia de maiores; Área hospitalaria
+gl|HOME|campo de traballo
+gl|LEISURE|Birlos; Elemento de lecer
+gl|LOGISTICS|Alugueiro de almacéns
+gl|NONE|Parque para cans; Pasteiro
+gl|OFFICE|Oficina de servizos públicos de auga; Oficina de xestor fiscal; Oficina de xornal
+gl|PUBLIC|Estación de garda de bosques; Oficina de impostos e rentas; Xulgado
+gl|RETAIL|Almacén ó por maior; Centro de xardinaría
+gl|WORSHIP|Casa da Sociedade Relixiosa dos Amigos; Oficina relixiosa
+gu|NONE|નદી; રણ
+gv|OTHER|bree
+ha|HEALTH|likita
+ha|LOGISTICS|tashar jirgin ruwa
+ha|NONE|Gidan Gishiri
+ha|PUBLIC|Gidan Yari
+hak|HOTEL|Fan-tiam
+hak|NONE|Thièn
+hak|OTHER|kî-chhòng
+hak|RETAIL|Pak-fo Kûng-sṳ̂; Sṳ-chhòng; Yo̍k-ho̍k
+haw|HOTEL|hōkele
+haw|WORSHIP|hale pule nui
+he|HEALTH|הוספיס; מוסד שיקומי; תחנת אמבולנס
+he|HOME|בית
+he|HOTEL|דירה לאורחים; מגרש קרוונים; מתקן נופש
+he|LOGISTICS|מזח
+he|MIXED|פיתוח מוטה-תחבורה ציבורית
+he|NONE|אגן; אחו; אסם; בניין הרוס; גג; גשר; דשא; הר; כרם; נהר; עמק; רפת
+he|OFFICE|לשכת איגודי עובדים
+he|OTHER|מפעל טיפול בשפכים
+he|PUBLIC|משרד עריכת מס; משרד תובע מחוזי; תחנת פקחים
+he|RETAIL|פאב; קצב
+he-IL|HEALTH|הוספיס (סופני); מתקן שיקום
+he-IL|OFFICE|מתחם עבודה משותף
+hi|NONE|जल
+hi|WORSHIP|मठ
+hr|COMMUNITY|Izbjeglički kamp; Pučka kuhinja; Sklonište za beskućnike; Socijalni radnik
+hr|HEALTH|Garaža hitne pomoći; Primalja; Rodilište; Savjetovalište
+hr|HOTEL|Planinarska kuća
+hr|LEISURE|Mjesto održavanja događanja; Staza za utrkivanje (nemotorizirane discipline); Vodeni park; Zološki vrt; sportski objekt
+hr|LOGISTICS|Poštanska sortirnica
+hr|OFFICE|Knjigovodstvo; Konzultantski ured
+hr|OTHER|Zgrada za usluge prijevoza
+hr|PUBLIC|Porezna uprava; Ured za vezu
+hr|RETAIL|Studio za nokte; Uradi sam; Željezarija
+hr|WORSHIP|Kuća za susrete Drušva prijatelja kvekera
+hu|COMMUNITY|Egyesület irodája; Hajléktalanszálló; Menekülttábor; Élelmiszerbank
+hu|HEALTH|Bába; Szülészet; Véradóközpont
+hu|HOTEL|Hegyi menedékház; Lakókocsi-hely; Nyaralóház
+hu|LEISURE|Kishajókikötő; Kiállítási központ; Könyvtár; Művészeti központ; Strand (épített); sportegyesület
+hu|LOGISTICS|Tárolóhely bérbeadása
+hu|NONE|Kutyafuttató; Templom körüli temető
+hu|OFFICE|Földmérő; Munkaügyi központ; Újságszerkesztőség; Ügyvéd
+hu|OTHER|Kompkikötő; Napelempark; Szennyvíztisztító telep
+hu|PUBLIC|Kapcsolattartó iroda; Nemzeti park látogatóközpontja; Ügyészség
+hu|RETAIL|Hentes; Mosoda; Sörkert; Önkiszolgáló mosoda
+hu|WORSHIP|Kvéker barátok találkozóhelye
+hy|NONE|լեռ
+hy|RETAIL|Բար
+id|COMMUNITY|Bank Makanan; Kantor Amal; Kantor Komunitas; Kantor LSM; Tempat Penampungan Tunawisma; Tenda Sementara
+id|EDUCATION|Kantor Riset; Les Bimbel; Lingkungan Penelitian; Tempat Les Bahasa
+id|HEALTH|Bidan; Spesialis Pendengaran
+id|HOTEL|Bumi Perkemahan; Kontrakan / Kos-kosan; Shelter Gunung; Vila Liburan / Pondok Liburan
+id|INDUSTRY|Pabrik biasa
+id|LEISURE|Ruangan Melarikan Diri (Permainan); Taman Air; Tempat Bermain dalam Ruangan
+id|LOGISTICS|Jasa Penitipan Barang
+id|NONE|Budidaya Air; tempat umum
+id|OFFICE|Agen Tenaga Kerja; Kantor Hukum; Kantor PAM; Koperasi
+id|OTHER|Instalasi Penyedia Air Minum; PLTU (batu bara); PLTU (minyak)
+id|PUBLIC|Bangunan Damkar; Bangunan Komunitas; Bangunan Umum; Penghubung; Rutan
+id|RETAIL|Penyewaan Mobil; Taman Jajan; Toko Pertanian; Toko Tanaman; tukang daging
+ig|HOME|Esteeti
+ii|NONE|ꁌꑗ
+ilo|NONE|nailian a parke
+is|COMMUNITY|Athvarf heimilislausra; Mataraðstoð; Skrifstofa góðgerðasamtaka
+is|EDUCATION|Menntastofnun; Rannsóknarstofa
+is|HEALTH|Endurhæfingaraðstaða; Fæðingarheimili; Iðjuþjálfi; Ljósmóðir; Líknarsel
+is|HOME|Heimavist; Hálf-aðskilin bygging
+is|HOTEL|Afþreyingarþorp; Frístundahús; Gestahús; Gestaíbúð; Hjólhýsagarður; Tjaldsvæði
+is|INDUSTRY|Sláturhús
+is|LEISURE|Bátahöfn; Danssalur; Leikvangur; Listamiðstöð; Stjörnuver
+is|LOGISTICS|Geymsluleiga
+is|MIXED|sögulegur miðbær
+is|NONE|Akurlendi; Hundagarður
+is|OFFICE|Atvinnumiðlun; Auglýsingastofa
+is|OTHER|Skólphreinsistöð; Vatnsveita
+is|PUBLIC|Landvarðastöð; Opinber stofnun; Ræðismaður; Skattstofa; Skráningarskrifstofa; Slökkvistöð
+is|RETAIL|Bjórgarður; Bílaleiga; Grænmetissali; Landbúnaðarvöruverslun; Slátrari; Þvottur
+is|WORSHIP|Bænahús gyðinga
+it|COMMUNITY|servizio pubblico
+it|EDUCATION|Asilo nido / Assistenza all'infanzia
+it|HEALTH|Centro nascita
+it|HOME|edificio d'appartamenti
+it|LEISURE|Centro espositivo; Centro giochi al chiuso
+it|LOGISTICS|Box a noleggio; Ufficio di smistamento postale
+it|NONE|Serie di garage; prateria
+it|OFFICE|Agenzia pubblicitaria; Centro assistenza fiscale; Commercialista; Studio di architettura; quartiere degli affari
+it|OTHER|approvvigionamento idrico; stazione metropolitana
+it|PUBLIC|Agenzia delle entrate; Autorità locale
+it|RETAIL|Cura delle unghie; Fioraio; Materiali da edilizia; Onicotecnica
+it|WORSHIP|Sala del Regno dei testimoni di Geova
+iu|HEALTH|ᑖᒃᑎ
+iu|HOME|ᐃᓪᓗ
+iu|NONE|ᐃᒪᖅ; ᑕᓯᖅ; ᑰᒃ
+ja|CENTRE|タウン・センター
+ja|COMMUNITY|NGO事務所; フードバンク
+ja|HEALTH|カウンセリングセンター; スピーチセラピスト; バースセンター; リハビリ施設; 救急車の基地
+ja|HOTEL|貸別荘（戸建て）
+ja|INDUSTRY|露天掘り
+ja|LEISURE|アイススケート場; イベント施設; ゲームセンター; ダンスホール; テーマパーク; ボウリング場; マリーナ; ミニゴルフ; メインスタンド; 乗馬施設; 図書館; 屋内キッズスペース
+ja|LOGISTICS|郵便集配所
+ja|OFFICE|エネルギー供給者; コワーキングスペース; 保険会社・代理店; 公証役場; 広告代理店; 水回り工事店; 職業安定所; 財団
+ja|OTHER|ソーラーファーム; リサイクルセンター
+ja|PUBLIC|イギリス等の出生; レンジャーの詰所; 公共施設（建物）; 死亡などの登録所
+ja|RETAIL|建築資材店
+ja|WORSHIP|エホバの証人の王国会館; クエーカーフレンズ集会所
+jam|INDUSTRY|Indoschri
+jam|PUBLIC|milichri
+jv|INDUSTRY|Indhustri
+ka|NONE|მთა
+kab|MIXED|tiɣremt tamzikt
+kbp|NONE|lɩm; pɔɔ
+kge|HOME|lombahan
+kk|COMMUNITY|Қауымдастық (одақ)
+kk|EDUCATION|Бөбекжай; Ғылыми-зерттеу ұйымы
+kk|HOTEL|Жалдамалы коттедж; Таудағы үй; Трейлерлер тұрағы
+kk|INDUSTRY|Карьер аумағы
+kk|LEISURE|Көрме орталығы; Мұзайдын; Той-жиын өткізетін орын; Өнер орталығы
+kk|NONE|Балалар алаңы
+kk|OFFICE|Заңгерлік қызметтер
+kk|PUBLIC|АХАЖ / азаматтардың хал актілерін жазу
+kk|RETAIL|Дәріхана; Сыра бағы
+kk|WORSHIP|Дзиндзя; Квакерлердің кездесу үйі
+kn|HEALTH|ಚಿಕಿತ್ಸಾಲಯ; ಪಶುವೈದ್ಯಕೀಯ
+kn|LEISURE|ಒಡವೆಮನೆ; ಕಲಾಮಂದಿರ; ಚಿತ್ರಮಂದಿರ
+kn|NONE|ನದಿ
+kn|PUBLIC|ಅಂಚೆ ಕಚೇರಿ; ಅಗ್ನಿಶಾಮಕ ಕೇಂದ್ರ; ಪೊಲೀಸು; ಬಂದೀಖಾನೆ ಮೈದಾನ; ರಾಯಭಾರ
+kn|RETAIL|ಧೋಬಿಖಾನೆ
+ko|COMMUNITY|난민촌; 노숙인 보호 시설; 푸드 뱅크
+ko|EDUCATION|보육 / 육아; 연구 사무소
+ko|HEALTH|구급차 스테이션; 재활 시설; 조산원; 청능사; 호스피스
+ko|HOME|노역수용소; 오두막
+ko|HOTEL|RV 공원; 게스트 아파트 / 콘도; 별장; 산악 루지
+ko|LEISURE|갤러리; 댄스 홀; 도서관; 레저 지물; 마리나; 미니 골프; 미술관; 방탈출; 승마 센터; 아이스 링크; 아쿠아리움; 아트 센터; 여가; 연극; 영화; 오락실; 워터파크; 전시회장; 천체투영관; 체조; 행사장
+ko|LOGISTICS|우편집중국
+ko|NONE|묘역 (종교시설 내부)
+ko|OFFICE|수도 사업소
+ko|OTHER|솔라팜; 재활용 센터
+ko|PUBLIC|연락 사무소; 외교 사무소; 정당 사무소; 호적 등기소
+ko|RETAIL|PC방
+ko|WORSHIP|도관; 신사; 여호와의 증인 왕국회관
+kus|NONE|ku'om
+la|COMMUNITY|institutio
+la|HOME|castra operaria
+la|OTHER|electrificina
+lad|LOGISTICS|Magazen
+lb|LEISURE|Sportsveräin
+lb|WORSHIP|Relioun
+lfn|LEISURE|sporte
+li|HOME|hoes
+ln|HOME|ndáko
+lo|LEISURE|ກິລາ
+lt|COMMUNITY|Benamių prieglauda; Bendruomenės centras; Labdaros biuras
+lt|EDUCATION|Tyrimų tarnyba
+lt|HEALTH|Dantistas; Gimdymo namai; Greitosios pagalbos stotis
+lt|HOTEL|Atostogų kotedžas; Svečių apartamentai / butas; Svečių namai
+lt|LEISURE|Golfo aikštynas; Menų centras; Prieplauka; Vandens parkas; Čiuožykla; Šokių salė
+lt|NONE|Angaras; Pastato griuvėsiai; Statomas pastatas; Žaidimų aikštelė
+lt|OFFICE|Draudimo įstaiga; Įdarbinimo agentūra
+lt|OTHER|Nuotekų valymo įmonė; Pastotė
+lt|PUBLIC|Administracinis biuras; Girininkų stotis; Pilietinis pastatas; Rotušė; Teismo rūmai; Vyriausybės biuras; valdžios institucija
+lt|RETAIL|Aludė; Gėlės; Skalbykla; Sodo centras
+lv|COMMUNITY|Kopienas centrs; Pārtikas banka; iestāde
+lv|HEALTH|Dakteris; Dzemdību nams; Ātrās palīdzības stacija
+lv|INDUSTRY|alus darītava
+lv|LEISURE|Deju zāle; Mākslas Centrs; Sacensību trase (ne-motorsportam); Sporta laukums; sporta zāle
+lv|OFFICE|Apdrošināšanas birojs; komercsabiedrība; zvanu centrs
+lv|OTHER|Šķirošanas centrs
+lv|PUBLIC|Ieņēmumu birojs; Pasta nodaļa; Tiesas nams; Ugunsdzēsēju stacija; administratīva ēka
+lv|RETAIL|Auto dīleris; Bārs; Iepirkšanās centrs; Veļas mazgātuve; Ātrās ēdināšanas iestāde; Ēdnīca
+lzh|LEISURE|人文
+mcn|RETAIL|bàngárìnà
+mg|INDUSTRY|Asa tanana
+mg|NONE|kianja; rano
+mg|WORSHIP|Trano fiangonana
+mi|EDUCATION|mātauranga
+mi|HOTEL|Puninga
+mi|LEISURE|Whare Pikitia; Whare pukapuka
+mi|LOGISTICS|Te Taunga
+mi|NONE|Papa tākaro; maunga
+mi|OTHER|Taupuni Hangarua; Te pāmu hau
+mi|PUBLIC|Hōro ā-Tāone
+mi|RETAIL|Ngā Toa; Ngā Tūnga Waka Rēti
+mi|WORSHIP|Whare hāhi
+mk|COMMUNITY|Банка на храна; Бегалски камп; Дневен престој; Месна заедница
+mk|EDUCATION|Истражувачка служба
+mk|HEALTH|Бабица; Дом за изнемоштени лица; Забар; Крводарителски центар; Породилно; Рехабилитација; Центар за советување
+mk|HOTEL|Викендичка; Планинарски дом
+mk|LEISURE|Кугларница; Лизгалиште
+mk|LOGISTICS|Изнамјување складиштен простор; Служба за поштенска отпрема
+mk|NONE|Игралиште
+mk|OFFICE|Даночен советник; Задолжбина; Правник; Сметководствено биро
+mk|OTHER|Ветропарк; Погон за горење отпад; Рецикларница; Сончева фарма
+mk|PUBLIC|Канцеларија за врски; Матична служба; Служба за даноци и приходи; Шумарска куќарка
+mk|RETAIL|Градинарски центар; Пивска градина
+mk|WORSHIP|Соборен дом на Јеховините сведоци
+ml|NONE|കടവ്; ജലം; നദി
+ml|WORSHIP|മതം
+mnc|HOME|ᠪᠣᠣ
+mnc|NONE|ᡨᠠᠨ
+mr|NONE|दरी
+ms|COMMUNITY|Pejabat Kebajikan
+ms|INDUSTRY|Kedai membaiki kereta
+ms|LOGISTICS|pengangkutan barangan
+ms|NONE|medan bandar
+ms|OFFICE|Pejabat Pembekal Tenaga
+ms|OTHER|Pencawang
+ms|PUBLIC|Pejabat Pendaftar; Stesen Renjer
+ms|WORSHIP|Pejabat Agama; Tokong Tao; tempat keramat
+mt|MIXED|ċentru storiku
+mt|OTHER|ajruport
+mwl|LEISURE|çporto
+my|LEISURE|ဖျော်ဖြေရေး
+nan|CENTRE|Chhī-tiong-sim
+nan|COMMUNITY|Chè-tō͘
+nan|HEALTH|I-ha̍k
+nan|INDUSTRY|Chè-chō-gia̍p
+nan|LEISURE|Hì-kio̍k; Êng-kang
+nan|NONE|Tâm-tē
+nan|OTHER|Chúi-tō; Tiān-sìn; khong-káng
+nan|PUBLIC|Kaⁿ-ga̍k
+nan|RETAIL|Io̍h-ha̍k; Sió-bē; Sé-saⁿ
+nan|WORSHIP|Hu̍t-sī
+nb|NONE|offentlig rom
+ne|NONE|तट; बगर
+new|HOME|छेँ
+new|NONE|आऱु; तां; लँ; लः
+nl|COMMUNITY|Kantoor van NGO; Opvangcentrum voor Daklozen; buurtcentrum
+nl|HEALTH|Bevalcentrum; Geboortehotel; Geboortehuis
+nl|HOME|werkkamp
+nl|LEISURE|sportaccommodatie
+nl|MIXED|functiemenging
+nl|OFFICE|Boekhouder
+nl|PUBLIC|Belastingskantoor
+nl-BE|WORSHIP|Kantoor van religieuse organisatie
+no|COMMUNITY|Flyktningeleir; Matsentral; Overnatting for hjemløse; Veldedighetskontor
+no|HEALTH|Fødestue; Jordmor
+no|HOTEL|Bobilpark
+no|LEISURE|Arrangementsted; Treningssenter
+no|LOGISTICS|Minilager; Sorteringssenter
+no|NONE|Låve
+no|OFFICE|Bemanningsbyrå; Medarbeiderområde
+no|OTHER|Gjenvinningssenter
+no|PUBLIC|Skogvokterstasjon
+no|RETAIL|Bruktbiler
+nqo|HOME|ߟߎ
+nqo|NONE|ߓߊ; ߖߌ
+nrm|WORSHIP|èrligion
+nv|LEISURE|n'al ki
+olo|LEISURE|sportu
+om|LEISURE|Ispoortii
+om|NONE|hara
+or|HOME|ଘର
+or|NONE|ଜଳ; ନଦୀ
+os|MIXED|зæронд сахар
+pa|HOTEL|ਹੋਸਟਲ
+pa|LEISURE|ਲਾਇਬ੍ਰੇਰੀ
+pa|OTHER|ਉਰਜਾ
+pa|WORSHIP|ਧਰਮ
+pa-PK|OTHER|فیری روٹ
+pa-PK|RETAIL|فیسٹ فوڈ
+pcd|PUBLIC|police (institucion)
+pcd|WORSHIP|Arligion
+pl|COMMUNITY|Centrum społecznościowe; Miejsce spotkań grupy środowiskowej; Obóz uchodźców; Placówka pomocy społecznej; centrum młodzieżowe
+pl|EDUCATION|Punkt opieki nad dziećmi
+pl|HEALTH|Centrum krwiodawstwa; Położna
+pl|HOTEL|Domek/domki letniskowe; Mieszkanie na wynajem; Schronisko górskie
+pl|LEISURE|Centrum targowo-wystawiennicze; Lodowisko; Miejsce imprez; Port jachtowy; Sala taneczna; Salon gier; Tor wyścigowy (sporty niemotorowe)
+pl|OFFICE|Architekt; Prawnik; Zarządca nieruchomości
+pl|OTHER|Stacja kolejowa (pasażerska); zajezdnia autobusowa
+pl|PUBLIC|Biuro łącznikowe; Teren więzienia
+pl|RETAIL|Centrum ogrodnicze; Komis samochodowy; Ogródek piwny
+pnb|NONE|میدان تفریح
+ps|PUBLIC|عامه اداره
+pt|EDUCATION|Centro de explicações; Centro de investigação
+pt|HOME|Casa de madeira
+pt|HOTEL|Apartamento de alojamento local
+pt|INDUSTRY|Oficina de automóveis
+pt|LOGISTICS|Aluguer de depósitos
+pt|NONE|Abrigo para vacas; Baldio industrial; silo-auto
+pt|OFFICE|Empresa (não especificada); Fornecedor de água; Gestão de condomínios; central de atendimento
+pt|OTHER|Central a carvão; Central a gás; Central solar; empresa de serviços públicos; estação de metropolitano; porto de balsa
+pt|PUBLIC|Escritório da administração local; Gabinete de ligação; Gabinete de procuradoria; Repartição de finanças; esquadra
+pt|RETAIL|Jardim de cerveja; Lavandaria de autosserviço
+pt-BR|COMMUNITY|Abrigo para moradores de rua; Sede de ONG
+pt-BR|HOTEL|Chalé; Estacionamento de trailers
+pt-BR|LEISURE|Danceteria
+pt-BR|LOGISTICS|Escritório de classificação de correspondência
+pt-BR|OFFICE|Consultoria; Peritagem
+pt-BR|OTHER|Usina de carvão
+pt-BR|PUBLIC|Edifício institucional; Estação de patrulha; Prédio público
+pt-BR|RETAIL|Centro de Jardinagem; Floricultura
+pt-BR|WORSHIP|Casa de reunião dos amigos; Jardins do mosteiro
+pwn|NONE|pana
+qu|EDUCATION|wawa wasi
+qu|HOME|wasi
+qu|NONE|Ayamarka
+rm|NONE|Santeri
+ro|COMMUNITY|instituție
+ro|EDUCATION|Birou de Cercetare
+ro|HOTEL|Apartament de Închiriat
+ro|LEISURE|Centru de Artă
+ro|NONE|Acoperiș; Parc de Câini
+ro|OFFICE|Oficiu Telecom
+ro|RETAIL|Măcelărie; Salon de Unghii; Spălătorie; stație de alimentare
+ro|WORSHIP|Loc de Rugăciune
+ru|COMMUNITY|Лагерь беженцев; Пищевой банк
+ru|EDUCATION|института
+ru|HEALTH|Акушерство; Роддом; Станция скорой помощи
+ru|HOTEL|Горный домик; Коттедж под аренду; Стоянка трейлеров
+ru|LEISURE|Детская игровая площадка в помещении; Каток; Место проведения мероприятий; Центр верховой езды
+ru|OFFICE|Организация оценки и статистики; Офис поставщика электроэнергии; Редакция газеты
+ru|OTHER|Пункт приёма вторичного сырья; Солнечная ферма
+ru|PUBLIC|ЗАГС / регистраторы смерти и браков; Офис политической партии
+ru|WORSHIP|Дом встреч квакеров; Место поклонения
+rw|NONE|pariki
+sa|NONE|जलम्
+sat|NONE|ᱪᱟᱥ; ᱫᱟᱜ; ᱯᱳᱞ
+sc|COMMUNITY|Campu de pròfugos; Istrutura pro servìtzios sotziales; Tzentru de die de servìtzios sotziales; Ufìtziu de benefitzèntzia; Ufìtziu de un'ONG
+sc|EDUCATION|Ufìtziu de chirca
+sc|HEALTH|Dutore; Tzentru de consulèntzia
+sc|HOTEL|Pinnetu alpinu; Posada
+sc|LEISURE|Abbàrgiu; Elementu de tempus lìberu; Marina (portu minore); Parcu de abba
+sc|LOGISTICS|Nolu de ispàtzios de depòsitu
+sc|NONE|Padente amministradu
+sc|OFFICE|Agentzia de publitzidade; Istùdiu de architetura
+sc|OTHER|Tzentru de ritziclu
+sc|PUBLIC|Ufìtziu de collegamentu; Ufìtziu de sas tassas e de sos tributos
+sc|RETAIL|Lavanderia a sa sola; Tzentru de innieddigadura; Tzentru pro sas ungras
+sc|WORSHIP|Domo de addòbiu de sos Cuàcheros
+scn|COMMUNITY|centru suciali
+scn|INDUSTRY|rama d'innustria
+scn|LEISURE|casa di jocu
+scn|NONE|banchina
+scn|OTHER|ariuportu
+scn|RETAIL|pompa dâ binzina
+sco|EDUCATION|research institute
+sco|MIXED|Auld Toun
+sco|NONE|Plainstane
+sco|RETAIL|caterin industry
+sco|WORSHIP|releegion
+sd|HOME|جاءِ
+se|CENTRE|gávpotguovddáš
+se|NONE|gieddi
+sgs|INDUSTRY|Indostrėjė
+sgs|LEISURE|spuorts; tētros
+sh|COMMUNITY|Socijalni rad
+shn|LEISURE|သူၼ်သတ်း; ၾလိမ်ႇ
+si|NONE|ඇල; ජලය
+si|WORSHIP|ආගම
+sk|COMMUNITY|Spoločenské centrum; Ubytovňa pre bezdomovcov; Utečenecký tábor
+sk|HOME|Karavan (statický)
+sk|HOTEL|Kemp pre karavany / obytné vozy; Rezort
+sk|LEISURE|Herňa pre deti; Knižnica; Miesto konania akcií; Úniková miestnosť; športovisko
+sk|OFFICE|Daňový poradca; Geodet / Statik; Správa nehnuteľností
+sk|RETAIL|Záhradné centrum
+sk|WORSHIP|Dom stretávania kvakerov
+sl|CENTRE|središče kraja
+sl|COMMUNITY|Begunsko taborišče; Pisarna nepridobitne organizacije; Razdeljevalnica hrane
+sl|EDUCATION|Raziskave
+sl|HEALTH|Center za darovanje krvi; Svetovalni center
+sl|HOTEL|Gorska koča; Parkirišče za avtodome
+sl|LEISURE|Kegljišče; Prireditveni prostor; Razstavno središče; Tekmovalna steza (neasfaltirana); Umetniško središče
+sl|LOGISTICS|Najem shrambnih prostorov
+sl|MIXED|tranzitno usmerjeni razvoj
+sl|NONE|Skedenj
+sl|OFFICE|Prostor za sodelo
+sl|PUBLIC|Območje zapora; Upravna enota; Čuvaj parka
+sl|RETAIL|Izposoja avtomobilov; Orodjarna; Sadje in zelenjava; Vrtni center
+sl|WORSHIP|Zborna hiša kvekerjev
+sma|PUBLIC|pollise
+sms|CENTRE|kuvddlõs
+sms|LEISURE|konseʹrttpõrtt
+so|INDUSTRY|Garaash
+so|LEISURE|Deked; Maktabad; Shaneemo
+so|OTHER|Gagida Dayaaradeed; koronto
+so|PUBLIC|Xafiis Dowladeed
+so|RETAIL|Cuntooyinka Fudud
+sq|INDUSTRY|Kantieri detar
+sq|NONE|kopsht; zonë e mbrojtur
+sr|COMMUNITY|Дом културе; Избеглички камп; Канцеларија НВО; Народна кухиња; Непрофитна канцеларија; Прихватилиште за бескућнике
+sr|EDUCATION|Истраживачка канцеларија
+sr|HEALTH|Зубар; Породилиште
+sr|HOME|Брвнара
+sr|HOTEL|Викендица; Планинска кућа; Простор за камповање
+sr|LEISURE|Ескејп рум; Клизалиште; Коњички центар; Куглана; Рекреативно обележје
+sr|LOGISTICS|Поштански сортажни центар
+sr|NONE|Парк за псе
+sr|OFFICE|Водоснабдевање; Синдикат
+sr|OTHER|Ветро-фарма; Зградa за саобраћај; Рециклажни центар; Стајалиште
+sr|PUBLIC|Ватрогасна станица; Зграда ватрогасне станице; Канцеларија за везу; Пореска канцеларија; Регистрациона канцеларија; Шумарска станица
+sr|RETAIL|Баштенски центар; Гвожђара; Цвећар
+sr|WORSHIP|Верска канцеларија; Краљевска дворана Јеховиних сведока
+stq|EDUCATION|Bäidenstuun
+sv|COMMUNITY|Dagverksamhet
+sv|EDUCATION|barnträdgård
+sv|HEALTH|Audionomi (hörsel); Barnmorska; Förlossning
+sv|HOTEL|Fjällstation
+sv|LEISURE|Inomhuslekland; Konstcenter; Ridskola
+sv|LOGISTICS|magasinsbyggnad
+sv|NONE|Hundpark; skyddat område; Övergivet industriområde (Brownfield)
+sv|OFFICE|Bokhållare; Stiftelse; Vattenleverantör
+sv|OTHER|Område för kraftproduktion
+sv|PUBLIC|anstalt
+sv|RETAIL|Ölträdgård
+sv|WORSHIP|Kväkarevännernas möteshus
+sw|NONE|daraja
+syl|HOME|ꠊꠞ
+szl|OTHER|banhow
+szy|PUBLIC|hitay
+ta|COMMUNITY|உணவு வங்கி
+ta|EDUCATION|ஆராய்ச்சி அலுவலகம்
+ta|HEALTH|அறவுளி; அவசர ஊர்தி நிலையம்; நலம்
+ta|HOTEL|ஆர்வி பூங்கா; விருந்தினர் இல்லம்
+ta|INDUSTRY|ஆலை
+ta|LEISURE|உயிரியல் பூங்கா; கலைக்கூடம்; கோல்ஃப் கோர்ஸ்; தண்ணீர் பூங்கா; மரினா
+ta|NONE|மலை; விளையாட்டுத் திடல்
+ta|OFFICE|விளம்பர முகவர்; வேலைவாய்ப்பு முகவர்
+ta|PUBLIC|தீயணைப்பு நிலையம்; தூதரகம்; நகராட்சிமன்றம்; நிருவாக அலுவலகம்; பதிவு அலுவலகம்
+ta|RETAIL|பப்
+tay|HOME|gaga skbaley sali
+te|EDUCATION|బడి
+te|LEISURE|ఆటలు; గ్రంథాలయం; జూ
+te|PUBLIC|తపాలా కార్యాలయం; పోలీసు
+te|RETAIL|పబ్
+te|WORSHIP|మతం
+th|COMMUNITY|คลังอาหาร; ค่ายผู้ลี้ภัย; สำนักงานการกุศล; สิ่งอำนวยความสะดวกทางสังคม
+th|EDUCATION|สถานรับเลี้ยงเด็ก; สำนักงานวิจัย
+th|HEALTH|ที่พักผู้ป่วย; นักทัศนมาตร; ผดุงครรภ์; ศูนย์คลอดกำเนิด; ศูนย์ให้คำปรึกษา
+th|HOTEL|บ้านพักบนภูเขา; ลานจอดรถบ้าน RV; ห้องชุดอยู่อาศัยตากอากาศ; เกสต์เฮาส์
+th|INDUSTRY|ร้านซ่อมรถยนต์
+th|LEISURE|คุณลักษณะนันทนาการ; ท้องฟ้าจำลอง; บ่อนการพนัน; มินิกอล์ฟ; ยิมเนเซียม; ร้านเกมตู้; ลานจอดเรือ; ลานเต้นรำ; ศูนย์การประชุม; ศูนย์ขี่ม้า; ศูนย์นิทรรศการ; สถานที่จัดงาน; สวนน้ำ; หอศิลป์; ห้องสมุด; อาคารศาลา; เอสเคปรูม
+th|LOGISTICS|สำนักงานคัดแยกไปรษณีย์; ห้องเช่าสำหรับเก็บของ
+th|OFFICE|ตัวแทนโฆษณา; สำนักงานจัดการทรัพย์สิน / เช่าซื้อ
+th|OTHER|ฟาร์มกังหันลม; ฟาร์มแสงอาทิตย์; ศูนย์รีไซเคิล; อาคารโดยสารเรือโดยสาร; โรงประปา
+th|PUBLIC|สถานีเจ้าหน้าที่; สำนักงานการทูต; สำนักงานบริหาร; สำนักงานประสานงาน; สำนักงานพรรคการเมือง; สำนักงานอัยการ; สำนักทะเบียน
+th|RETAIL|ช่างทำผม; บริการล้างรถ
+th|WORSHIP|คริสตจักร; บ้านสหายเควกเกอร์; พื้นที่อาราม; หอประชุมราชอาณาจักรของพยานพระยะโฮวา
+ti|NONE|ሕርሻ
+tig|NONE|ደብር
+tk|OTHER|Elektronika we aragatnaşyk inženerligi
+tl|HOME|tahanan
+tl|NONE|lawa
+tok|NONE|pali kasi
+tok|PUBLIC|lawa ma
+tpi|INDUSTRY|Indastri
+tpi|OTHER|ples balus
+tr|COMMUNITY|Evsizler Barınağı; Mülteci Kampı; Toplum Merkezi
+tr|HEALTH|Alternatif Tıp; Dişçi; Ses Uzmanı; İyileştirme Merkezi
+tr|HOTEL|Dağ Köşkü; Konuk Evi
+tr|LEISURE|Etkinlikler Meydanı; Kaçış Odası; Sanat Merkezi; Su Parkı; Yat Limanı
+tr|LOGISTICS|Depo Kiralama Mağazası; Posta Sıralama Ofisi
+tr|MIXED|taşımacılık odaklı kalkınma
+tr|NONE|Kulübe; Su Kültürü
+tr|OFFICE|Enerji Kurumu Şubesi; Harita Mühendisliği; Mimarlık Ofisi; Vergi Danışmanlığı
+tr|OTHER|Geri Dönüşüm Merkezi; Çöp Sahası; şalt sahası
+tr|PUBLIC|Cumhuriyet Savcılığı; Korucu İstasyonu; Nüfus Dairesi; Vergi Dairesi; bakanlık; İrtibat Ofisi
+tr|RETAIL|Araç Kiralama; Bira bahçesi; Güzellik Salonu; Çiçekçi
+tr|WORSHIP|Dini Ofis; Dinsel Alan; Quaker Arkadaşlar Buluşma Evi
+uk|COMMUNITY|Банк харчів; Притулок для безхатченків; Табір біженців
+uk|EDUCATION|Дослідницька лабораторія
+uk|HEALTH|Реабілітаційний заклад
+uk|HOTEL|Караван-парк; Мебльована квартира/Комплекс; Хатинка в горах; Шале
+uk|LEISURE|Ігровий центр; Мистецький центр; Центр верхової їзди
+uk|LOGISTICS|Поштова сортувальна станція
+uk|MIXED|Транзитно-орієнтований розвиток
+uk|NONE|Парк для собак
+uk|OFFICE|Інженер
+uk|PUBLIC|Канцелярія; Контора лісництва; Координаційний центр; Фіскальна служба
+uk|WORSHIP|Будинок зустрічей друзів квакерів; Зал Царства Свідків Єгови
+ur|HEALTH|ڈاکٹر
+ur|LEISURE|دار الکتب; دارالکتب
+ur|NONE|بازی گاہ
+uz|OTHER|Kommunal xoʻjalik
+vi|COMMUNITY|Hội trường; Trại Tị nạn
+vi|HEALTH|Bà đỡ; Chữa Chân; Nha sĩ; Nhà An dưỡng Cuối đời; Nhà thính học; Trung tâm Phụ sản; Y học Thay thế; nha khoa; y tế công cộng; Đo mắt
+vi|HOME|Trại lao động; nhà phố
+vi|HOTEL|Bãi Đậu Nhà lưu động; Nhà trọ; Túp lều trên Núi
+vi|INDUSTRY|Tiệm Sửa Xe
+vi|LEISURE|Công viên Chủ đề; Công viên Nước; Khu Trò chơi Điện tử; Phòng Khiêu vũ; Phòng tranh; nhà thi đấu; Đường Đua (Không phải Đua Xe)
+vi|LOGISTICS|Cho thuê Chỗ Để đồ; vận chuyển hàng hóa
+vi|MIXED|Phát triển theo định hướng giao thông công cộng
+vi|NONE|Ga ra; Nghĩa địa tại Nhà thờ; quảng trường; thảm thực vật; thảo điền
+vi|OFFICE|Cơ sở Quảng cáo; Dich vụ Khai thuế; Văn phòng Bất động sản; Văn phòng Kiến trúc sư; Văn phòng Nhà cung cấp Nước uống; Văn phòng Tin học
+vi|OTHER|Cấp nước; Trang trại Gió; quản lý chất thải; viễn thông
+vi|PUBLIC|Cơ quan Địa phương; Sân Nhà tù; Sở Thuế vụ; Trạm Kiểm lâm; Tòa nhà Công cộng; Tòa nhà Tiện nghi Công cộng; Văn phòng Công tố viên; Văn phòng Hộ tịch; Văn phòng Liên lạc; Văn phòng Ngoại giao
+vi|RETAIL|Máy rửa xe; Rửa xe; Siêu thị Hữu cơ; Tiệm Công nghiệp; Tiệm Áo cưới; Trung tâm Làm vườn; Trung tâm Ẩm thực; Vườn Bia; thị trường
+vi|WORSHIP|Phòng Nước Trời của Nhân Chứng Giê-hô-va; Sân Tu viện; tu viện
+vro|INDUSTRY|Tüüstüs
+vro|PUBLIC|Sõandus
+wuu|LEISURE|空余辰光
+yi|NONE|טאל
+yi|WORSHIP|שול
+yue|COMMUNITY|志顠機構寫字樓; 脤糧倉
+yue|HEALTH|職業治療師
+yue|LEISURE|亭樓; 大看臺; 星象廳
+yue|NONE|地堂
+yue|OFFICE|薦人館
+yue|PUBLIC|衙門
+zh|OFFICE|物业管理/租赁
+zh-CN|COMMUNITY|粥厂
+zh-CN|HOTEL|客栈
+zh-CN|LEISURE|会议中心
+zh-CN|OFFICE|咨询顾问
+zh-CN|PUBLIC|森林管护站
+zh-HK|COMMUNITY|食物銀行
+zh-HK|LEISURE|亭樓建築物; 天象廳; 賽道（非賽車）
+zh-HK|OFFICE|地產
+zh-HK|PUBLIC|郊野公園遊客中心
+zh-HK|RETAIL|露天啤酒店
+zh-TW|HEALTH|諮商中心
+zh-TW|HOTEL|山中小屋
+zh-TW|LEISURE|藝文中心; 電子遊樂場
+zh-TW|LOGISTICS|儲物空間出租
+zh-hant|OTHER|公用事業
+zu|NONE|IsiKwele soMuzi

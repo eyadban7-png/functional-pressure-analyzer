@@ -1,0 +1,244 @@
+# Land use names as planning offices write them, from national classifications and city layers in many languages.
+# language|use|name; name     HOME and NONE both mean "no jobs". They were not used to teach the word model.
+de|HOME|Reines Wohngebiet; Allgemeines Wohngebiet; Kleinsiedlungsgebiet; Wohnbaufläche; Wohnbebauung
+de|MIX_HOME|Mischgebiet; Gemischte Baufläche; Urbanes Gebiet; Fläche gemischter Nutzung
+de|INDUSTRY|Industriegebiet; Gewerbegebiet; Industrie- und Gewerbefläche
+de|RETAIL|Einkaufszentrum; Großflächiger Einzelhandel; Handel und Dienstleistungen; Verbrauchermarkt
+de|OFFICE|Büro und Verwaltung; Bürogebäude
+de|NONE|Landwirtschaft; Wald; Grünfläche; Friedhof; Straßenverkehr; Verkehrsfläche; Wasserfläche; Gehölz; Brachland
+de|EDUCATION|Schule; Hochschule; Kindertagesstätte
+de|HEALTH|Krankenhaus; Gesundheitswesen
+de|WORSHIP|Kirche; Religiöse Einrichtung
+de|LEISURE|Sportanlage; Kultur
+fr|HOME|Habitat individuel; Habitat collectif discontinu; Zones urbaines denses; Logements
+fr|RETAIL|Commerces; Zone d'activités commerciales; Hypermarché; Restaurants et cafés
+fr|INDUSTRY|Zones industrielles; Activités artisanales; Usine
+fr|OFFICE|Bureaux; Activités tertiaires; Siège social d'entreprise
+fr|NONE|Terres arables; Forêts; Cimetière; Espaces verts urbains; Parc de stationnement; Terrain à bâtir; Voirie
+fr|HEALTH|Hôpital; Clinique; Cabinet médical
+fr|EDUCATION|Lycée; Collège; École maternelle; Université
+fr|LOGISTICS|Entrepôt; Plateforme logistique
+fr|PUBLIC|Mairie; Gendarmerie; Services de l'État
+es|HOME|Residencial unifamiliar; Vivienda colectiva; Residencial densidad media; Casa habitación
+es|RETAIL|Comercial; Centro comercial; Comercio al por menor; Restaurante y bar; Alimentos y bebidas; Mercado municipal
+es|INDUSTRY|Industrial; Industria ligera; Taller mecánico; Nave industrial
+es|OFFICE|Oficinas; Servicios financieros; Oficinas corporativas
+es|EDUCATION|Educativo; Equipamiento educativo; Escuela primaria; Universidad
+es|HEALTH|Sanitario; Hospital general; Centro de salud
+es|NONE|Suelo rústico; Zona verde; Baldío; Lote baldío; Espacio público; Vialidad; Agropecuario
+es|HOTEL|Hotelero; Alojamiento turístico
+es|MIX_HOME|Uso mixto; Habitacional con comercio en planta baja; Habitacional mixto
+es|WORSHIP|Templo; Iglesia; Culto religioso
+pt|HOME|Residencial horizontal; Habitação; Residencial multifamiliar
+pt|RETAIL|Comércio varejista; Comércio e serviços; Padaria; Supermercado; Shopping center
+pt|INDUSTRY|Indústria; Zona industrial; Oficina mecânica
+pt|NONE|Terreno vazio; Área verde; Agricultura; Estacionamento
+pt|EDUCATION|Ensino; Escola; Creche
+pt|HEALTH|Saúde; Posto de saúde
+it|HOME|Residenziale; Tessuto urbano residenziale; Edilizia residenziale
+it|RETAIL|Commerciale; Commercio al dettaglio; Centro commerciale; Ristorazione
+it|INDUSTRY|Zona industriale; Attività produttive; Artigianato
+it|OFFICE|Direzionale; Uffici; Terziario
+it|NONE|Agricolo; Verde pubblico; Bosco; Parcheggio; Cimitero
+it|EDUCATION|Istruzione; Scuola elementare
+it|HOTEL|Alberghiero; Turistico ricettivo
+tr|HOME|Konut alanı; Gelişme konut alanı; Yerleşik konut alanı
+tr|RETAIL|Ticaret alanı; Çarşı; Alışveriş merkezi
+tr|MIX_HOME|Ticaret + Konut; Konut + Ticaret alanı
+tr|INDUSTRY|Sanayi alanı; Küçük sanayi alanı; Organize sanayi bölgesi
+tr|EDUCATION|Eğitim alanı; İlkokul alanı; Üniversite alanı
+tr|HEALTH|Sağlık alanı; Hastane
+tr|WORSHIP|İbadet alanı; Cami
+tr|NONE|Park alanı; Tarım arazisi; Otopark; Mezarlık alanı; Orman alanı; Yol
+tr|PUBLIC|Belediye hizmet alanı; Resmi kurum alanı
+tr|HOTEL|Turizm tesis alanı; Otel
+ru|HOME|Жилая застройка; Индивидуальное жилищное строительство; Многоэтажная жилая застройка
+ru|RETAIL|Магазины; Торговля; Общественное питание; Торговый центр; Рынки
+ru|OFFICE|Деловое управление; Офисы; Банковская и страховая деятельность
+ru|INDUSTRY|Производственная деятельность; Промышленная зона; Лёгкая промышленность
+ru|LOGISTICS|Склады; Складские площадки
+ru|EDUCATION|Образование и просвещение; Детский сад; Школа
+ru|HEALTH|Здравоохранение; Больница; Поликлиника
+ru|WORSHIP|Религиозное использование; Церковь
+ru|HOTEL|Гостиничное обслуживание; Гостиница
+ru|NONE|Сельскохозяйственное использование; Лес; Парк; Кладбище; Автостоянка; Земли запаса
+uk|HOME|Житлова забудова; Садибна забудова
+uk|RETAIL|Торгівля; Магазин; Заклади харчування
+uk|INDUSTRY|Промисловість; Виробнича зона
+uk|EDUCATION|Освіта; Школа
+pl|HOME|Zabudowa mieszkaniowa jednorodzinna; Zabudowa mieszkaniowa wielorodzinna
+pl|RETAIL|Zabudowa usługowo-handlowa; Handel; Sklep; Gastronomia
+pl|INDUSTRY|Tereny przemysłowe; Zabudowa produkcyjna; Obiekty produkcyjne
+pl|LOGISTICS|Magazyny; Składy i magazyny
+pl|OFFICE|Biura; Budynek biurowy
+pl|EDUCATION|Usługi oświaty; Szkoła podstawowa
+pl|NONE|Tereny rolnicze; Lasy; Zieleń urządzona; Cmentarz; Parking
+nl|HOME|Woongebied; Wonen
+nl|RETAIL|Detailhandel; Detailhandel en horeca; Winkelcentrum
+nl|OFFICE|Kantoren; Kantoor; Zakelijke dienstverlening
+nl|INDUSTRY|Bedrijventerrein; Industrieterrein
+nl|EDUCATION|Onderwijs; Basisschool
+nl|NONE|Agrarisch; Bos; Groen; Begraafplaats; Parkeerterrein; Verkeer
+sv|HOME|Bostäder; Flerbostadshus
+sv|RETAIL|Handel; Detaljhandel; Livsmedelsbutik
+sv|OFFICE|Kontor
+sv|INDUSTRY|Industri; Industriområde
+sv|EDUCATION|Skola; Förskola
+sv|NONE|Jordbruk; Skog; Parkering; Naturmark
+el|HOME|Κατοικία; Αμιγής κατοικία
+el|RETAIL|Εμπόριο; Εμπορικά καταστήματα; Εστίαση
+el|OFFICE|Γραφεία; Τράπεζες
+el|INDUSTRY|Βιομηχανία; Βιοτεχνία
+el|EDUCATION|Εκπαίδευση; Σχολείο
+el|NONE|Αγροτική γη; Δάσος; Πράσινο; Νεκροταφείο
+fa|HOME|مسکونی; ویلایی مسکونی
+fa|RETAIL|تجاری; فروشگاه; رستوران; خدمات تجاری
+fa|OFFICE|اداری; دفتر کار
+fa|INDUSTRY|صنعتی; کارگاهی; کارخانه
+fa|EDUCATION|آموزشی; دبستان; دانشگاه
+fa|HEALTH|درمانی; بهداشتی درمانی; بیمارستان
+fa|WORSHIP|مذهبی; مسجد
+fa|NONE|فضای سبز; باغ و کشاورزی; پارکینگ; بایر
+fa|MIX_HOME|مسکونی تجاری; تجاری - مسکونی
+ur|HOME|رہائشی; رہائشی علاقہ
+ur|RETAIL|دکانیں; بازار
+ur|INDUSTRY|صنعتی علاقہ; کارخانہ
+ur|EDUCATION|تعلیمی; سکول
+ur|NONE|زرعی زمین; قبرستان
+ar|RETAIL|أغذية ومشروبات; محلات تجارية; مطاعم ومقاهي; صيدلية; مجمع تجاري; سوبر ماركت; بقالة; مغسلة ملابس; صالون حلاقة
+ar|OFFICE|مبنى مكاتب; مقر شركة; شركات ومؤسسات; خدمات مالية ومصرفية
+ar|INDUSTRY|ورش سيارات; مصنع; صناعي خفيف; منطقة صناعية
+ar|LOGISTICS|مستودعات; مخازن
+ar|HOME|سكن خاص; عمارة سكنية; فلل سكنية; مجمع سكني
+ar|MIX_HOME|سكني تجاري; تجاري سكني
+ar|MIX_OFFICE|تجاري مكتبي
+ar|EDUCATION|مدرسة ابتدائية; روضة أطفال; جامعة
+ar|HEALTH|مستشفى; مركز صحي; عيادات طبية; مستوصف
+ar|WORSHIP|مسجد; جامع
+ar|HOTEL|شقق فندقية; فندق; شقق مفروشة
+ar|PUBLIC|مبنى حكومي; مركز شرطة; بلدية; دفاع مدني
+ar|LEISURE|صالة رياضية; متحف; مركز ثقافي; سينما
+ar|NONE|أرض فضاء; حديقة عامة; مواقف سيارات; أراضي زراعية; مقبرة; شارع
+he|HOME|מגורים; אזור מגורים א
+he|RETAIL|מסחר; מרכז מסחרי
+he|OFFICE|משרדים; תעסוקה ומשרדים
+he|INDUSTRY|תעשייה; מלאכה
+he|EDUCATION|מבני חינוך; בית ספר
+he|NONE|שטח חקלאי; יער; חניה; בית קברות
+hi|HOME|आवासीय; आवासीय क्षेत्र
+hi|RETAIL|वाणिज्यिक; दुकान; बाजार
+hi|INDUSTRY|औद्योगिक; औद्योगिक क्षेत्र
+hi|EDUCATION|शैक्षणिक; विद्यालय
+hi|HEALTH|अस्पताल
+hi|NONE|कृषि भूमि; वन; पार्क
+bn|HOME|আবাসিক; আবাসিক এলাকা
+bn|RETAIL|বাণিজ্যিক; দোকান
+bn|INDUSTRY|শিল্প এলাকা; কারখানা
+bn|NONE|কৃষি জমি
+id|HOME|Perumahan; Permukiman; Kawasan perumahan
+id|RETAIL|Perdagangan dan jasa; Pertokoan; Pasar tradisional; Rumah makan
+id|OFFICE|Perkantoran; Perkantoran swasta
+id|INDUSTRY|Industri; Kawasan industri; Pabrik
+id|LOGISTICS|Pergudangan; Gudang
+id|EDUCATION|Pendidikan; Sekolah dasar
+id|HEALTH|Kesehatan; Rumah sakit
+id|WORSHIP|Peribadatan; Masjid
+id|PUBLIC|Pemerintahan; Kantor pemerintah
+id|NONE|Sawah; Hutan; Ruang terbuka hijau; Pemakaman; Perkebunan; Jalan
+ms|HOME|Kediaman; Perumahan
+ms|RETAIL|Komersial; Perniagaan; Kedai
+ms|INDUSTRY|Perindustrian; Kilang
+ms|NONE|Pertanian; Tanah kosong
+vi|HOME|Đất ở; Đất ở đô thị; Nhà ở; Khu dân cư
+vi|RETAIL|Đất thương mại dịch vụ; Cửa hàng; Nhà hàng; Chợ
+vi|OFFICE|Văn phòng
+vi|INDUSTRY|Đất khu công nghiệp; Nhà máy
+vi|EDUCATION|Đất giáo dục; Trường học
+vi|HEALTH|Bệnh viện; Đất y tế
+vi|NONE|Đất nông nghiệp; Đất trồng lúa; Rừng; Công viên; Nghĩa trang
+th|HOME|ที่อยู่อาศัย; ที่อยู่อาศัยหนาแน่นมาก
+th|RETAIL|พาณิชยกรรม; ร้านอาหาร; ตลาด
+th|INDUSTRY|อุตสาหกรรม; โรงงาน
+th|EDUCATION|สถาบันการศึกษา; โรงเรียน
+th|WORSHIP|วัด; สถาบันศาสนา
+th|HEALTH|โรงพยาบาล
+th|NONE|เกษตรกรรม; ป่าไม้; สวนสาธารณะ
+zh|HOME|居住用地; 住宅用地; 二类居住用地
+zh|RETAIL|商业用地; 商业服务业设施用地; 零售商业用地; 餐饮用地; 购物中心
+zh|OFFICE|商务用地; 办公楼; 商務辦公
+zh|INDUSTRY|工业用地; 一类工业用地; 工业区
+zh|LOGISTICS|物流仓储用地; 仓库
+zh|EDUCATION|教育科研用地; 中小学用地; 大学
+zh|HEALTH|医疗卫生用地; 医院
+zh|PUBLIC|行政办公用地; 政府机关
+zh|LEISURE|体育用地; 文化设施用地; 图书馆
+zh|WORSHIP|宗教设施用地; 寺庙
+zh|NONE|公园绿地; 农田; 林地; 停车场; 水域; 道路用地
+ja|HOME|第一種低層住居専用地域; 第一種中高層住居専用地域; 住宅; 共同住宅; 戸建住宅
+ja|RETAIL|商業地域; 近隣商業地域; 店舗; 飲食店; 商業施設
+ja|OFFICE|事務所; 業務施設; オフィス
+ja|INDUSTRY|工業地域; 準工業地域; 工業専用地域; 工場
+ja|LOGISTICS|倉庫; 運輸倉庫施設; 物流施設
+ja|EDUCATION|学校; 文教厚生施設; 大学
+ja|HEALTH|病院; 医療施設
+ja|HOTEL|宿泊施設; ホテル
+ja|PUBLIC|官公庁施設; 市役所
+ja|NONE|田; 畑; 山林; 公園; 駐車場; 道路用地; 水面
+ja|MIX_HOME|店舗併用住宅; 店舗兼住宅
+ko|HOME|제1종일반주거지역; 단독주택; 공동주택; 아파트
+ko|RETAIL|일반상업지역; 근린상업지역; 판매시설; 음식점; 제1종근린생활시설
+ko|OFFICE|업무시설; 사무실
+ko|INDUSTRY|일반공업지역; 공장; 공업용지
+ko|LOGISTICS|창고시설; 물류센터
+ko|EDUCATION|교육연구시설; 학교용지; 학교
+ko|HEALTH|의료시설; 병원
+ko|WORSHIP|종교시설; 교회
+ko|HOTEL|숙박시설; 호텔
+ko|NONE|자연녹지지역; 임야; 전; 답; 공원; 주차장; 도로
+sw|HOME|Makazi; Eneo la makazi
+sw|RETAIL|Biashara; Maduka; Soko
+sw|INDUSTRY|Viwanda; Kiwanda
+sw|EDUCATION|Elimu; Shule
+sw|NONE|Kilimo; Msitu
+am|HOME|መኖሪያ; የመኖሪያ ቤት
+am|RETAIL|ንግድ; ገበያ
+am|INDUSTRY|ኢንዱስትሪ; ፋብሪካ
+am|EDUCATION|ትምህርት ቤት
+ro|HOME|Locuințe individuale; Zonă rezidențială
+ro|RETAIL|Comerț; Magazin; Zonă comercială
+ro|INDUSTRY|Zonă industrială; Fabrică
+ro|NONE|Teren agricol; Pădure; Spații verzi
+hu|HOME|Lakóterület; Kisvárosias lakóterület
+hu|RETAIL|Kereskedelmi terület; Bolt; Bevásárlóközpont
+hu|INDUSTRY|Ipari terület; Gazdasági ipari terület
+hu|EDUCATION|Iskola; Óvoda
+hu|NONE|Mezőgazdasági terület; Erdő; Temető; Parkoló
+cs|HOME|Bydlení; Plochy bydlení
+cs|RETAIL|Obchod; Nákupní centrum; Restaurace
+cs|INDUSTRY|Průmysl; Výroba a skladování; Průmyslová zóna
+cs|EDUCATION|Školství; Základní škola
+cs|NONE|Zemědělská půda; Les; Veřejná zeleň; Hřbitov
+fi|HOME|Asuinalue; Asuinkerrostalo
+fi|RETAIL|Kauppa; Liikerakennus; Ravintola
+fi|OFFICE|Toimisto; Toimistorakennus
+fi|INDUSTRY|Teollisuusalue; Teollisuusrakennus
+fi|EDUCATION|Koulu; Päiväkoti
+fi|NONE|Metsä; Maatalousalue; Hautausmaa; Pysäköintialue
+da|HOME|Boligområde; Etageboliger
+da|RETAIL|Butik; Detailhandel; Indkøbscenter
+da|OFFICE|Kontorerhverv
+da|NONE|Landbrug; Skov; Kirkegård
+no|HOME|Boligbebyggelse; Boliger
+no|RETAIL|Forretning; Kjøpesenter; Dagligvarebutikk
+no|OFFICE|Kontor
+no|INDUSTRY|Industri; Næringsområde industri
+no|EDUCATION|Undervisning; Barnehage; Skole
+no|NONE|Landbruksområde; Skog; Grav og urnelund; Kjøreveg
+en|RETAIL|Food and Beverage; F&B; Supermarket; Beauty Salon; Commercial - Retail; Convenience Store; Strip Mall
+en|OFFICE|Class A Office; Corporate Headquarters
+en|HEALTH|Medical Office
+en|INDUSTRY|Light Industrial; M-1 Manufacturing; Auto Repair Workshop
+en|HOME|Low Density Residential; R-1 Single Family Residential; Townhouse; Duplex
+en|NONE|Vacant Commercial Land; Agricultural; Right of Way; Cemetery; Surface Parking
+en|LEISURE|Movie Theater; Fitness Center; Public Library
+en|PUBLIC|City Hall; Police Station; Court House

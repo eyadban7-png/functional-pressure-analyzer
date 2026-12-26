@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this tool or its results, please cite it as below."
+title: "Functional Pressure Analyzer"
+type: software
+version: 1.0.2
+date-released: 2026-12-26
+repository-code: "https://github.com/eyadban7-png/functional-pressure-analyzer"
+license-url: "https://github.com/eyadban7-png/functional-pressure-analyzer/blob/main/LICENSE.md"
+authors:
+  - family-names: Alsulami
+    given-names: "Eyad Bandar"
+abstract: >-
+  A tool for ArcGIS Pro with one input, a land use layer. It draws the buildings, finds their heights from the newest
+  open map and satellite images, estimates the jobs in each building, and outlines the zones where jobs press most.
+keywords:
+  - urban planning
+  - GIS
+  - employment density
+  - land use
+  - building heights
+  - Sentinel-2
