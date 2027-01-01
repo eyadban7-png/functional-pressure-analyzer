@@ -1,4 +1,5 @@
-// The city of the page: real buildings, heights, jobs and pressure zones of the San Francisco run. Plain WebGL 2.
+// The city of the page: all buildings, heights, jobs and pressure zones of the San Francisco run. Plain WebGL 2.
+// Buildings with jobs come first. The homes and others follow in files of their own, so the page is there at once.
 const HEAD = `#version 300 es
 precision highp float; precision highp int;
 uniform mat4 uView; uniform vec3 uEye; uniform float uRise, uPlan, uZone, uDim, uTime;
@@ -26,6 +27,7 @@ void main() {
   if (vNear < .004) discard;
   vec3 n = normalize(cross(dFdx(vAt), dFdy(vAt))); if (dot(n, uEye - vAt) < 0.) n = -n;
   float roof = smoothstep(.6, .9, n.y), z = clamp(vAt.y / max(vHigh, .001), 0., 1.);
+  float lit = step(.01, vJobs);                                                   // nobody works there: no light
   vec3 lamp = ramp(vJobs);
   float side = .55 + .45 * dot(n, normalize(vec3(.55, .2, .75)));
   float floors = vAt.y / (.0042 * UP), along = dot(vAt.xz, normalize(vec2(-n.z, n.x) + 1e-5)) / .0055;
@@ -35,6 +37,7 @@ void main() {
   float wall = mix(.72, pane, fine);
   vec3 c = mix(lamp * wall * side * mix(1.25, .7, z), lamp * (.34 + .5 * vJobs) + vec3(.010, .011, .020), roof);
   c += lamp * .5 * roof * smoothstep(.72, 1., vJobs);
+  c = mix(vec3(.150, .128, .186) * mix(side * mix(.55, 1.1, z), 1.12, roof), c, lit);
   float zone = smoothstep(-20., 40., inside(vAt.xz));
   c *= mix(1., mix(.20, 1.32, zone), uZone);
   c *= mix(1., .3, uDim);
@@ -118,7 +121,7 @@ const picture = (url) => new Promise((yes, no) => { const i = new Image(); i.onl
 export async function city(canvas, base = '') {
   const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance' });
   if (!gl) throw Error('no WebGL 2');
-  const [land, ground, built, heat, zone, town] = await Promise.all([...['land', 'ground', 'built', 'heat', 'zone'].map(n => picture(base + n + '.webp')), buildings(base + 'city.bin')]);
+  const [land, ground, built, heat, zone, jobs] = await Promise.all([...['land', 'ground', 'built', 'heat', 'zone'].map(n => picture(base + n + '.webp')), buildings(base + 'city.bin')]);
   const program = (vs, fs) => {
     const p = gl.createProgram();
     for (const [type, text] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const s = gl.createShader(type); gl.shaderSource(s, text); gl.compileShader(s); gl.attachShader(p, s);
@@ -137,7 +140,8 @@ export async function city(canvas, base = '') {
   const shape = (data, index, parts) => { const a = gl.createVertexArray(); gl.bindVertexArray(a); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
     for (const [i, n, type, norm, stride, off] of parts) { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, type, norm, stride, off); }
     if (index) { gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, index, gl.STATIC_DRAW); } return a; };
-  const body = shape(town.at, town.index, [[0, 2, gl.UNSIGNED_SHORT, true, 8, 0], [1, 4, gl.UNSIGNED_BYTE, true, 8, 4]]);
+  const solid = (b) => ({ ends: b.ends, body: shape(b.at, b.index, [[0, 2, gl.UNSIGNED_SHORT, true, 8, 0], [1, 4, gl.UNSIGNED_BYTE, true, 8, 4]]) });
+  const town = [solid(jobs)];
   const plane = shape(new Float32Array([-60, -60, 60, -60, -60, 60, 60, 60]), null, [[0, 2, gl.FLOAT, false, 0, 0]]);
   const sheet = shape(new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), null, [[0, 2, gl.FLOAT, false, 0, 0]]);
 
@@ -158,7 +162,9 @@ export async function city(canvas, base = '') {
   function pass(p, from, to, set) { gl.useProgram(p.p); gl.bindFramebuffer(gl.FRAMEBUFFER, to ? to.f : null); gl.viewport(0, 0, to ? to.w : W, to ? to.h : H);
     from.forEach((t, i) => { gl.activeTexture(gl.TEXTURE8 + i); gl.bindTexture(gl.TEXTURE_2D, t.t); gl.uniform1i(p.u['t' + 'ABC'[i]], 8 + i); }); set(p.u); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
 
-  function draw(s) {              // s: x, y (km from the middle), far, turn, tilt, shiftX, shiftY, rise, plan, zone, dim, time, share
+  const more = async (url) => { town.push(solid(await buildings(url))); };     // homes and others
+
+  function draw(s) {              // s: x, y (km from the middle), far, turn, tilt, shiftX, shiftY, rise, homes, plan, zone, dim, time, share
     const eye = [s.x + s.far * Math.sin(s.turn) * Math.cos(s.tilt), s.far * Math.sin(s.tilt), s.y + s.far * Math.cos(s.turn) * Math.cos(s.tilt)];
     const view = lens(eye, [s.x, 0, s.y], .60, W / H, s.shiftX, s.shiftY);
     gl.bindFramebuffer(gl.FRAMEBUFFER, scene.f); gl.viewport(0, 0, W, H); gl.enable(gl.DEPTH_TEST); gl.clearColor(.040, .026, .046, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
@@ -167,7 +173,9 @@ export async function city(canvas, base = '') {
       const { p, u } = P[k]; if (k === 'town' && s.rise <= 0) continue; gl.useProgram(p); gl.uniformMatrix4fv(u.uView, false, view); gl.uniform3fv(u.uEye, eye);
       for (const [n, v] of [['uRise', s.rise], ['uPlan', s.plan], ['uZone', s.zone], ['uDim', s.dim], ['uFar', s.far]]) if (u[n]) gl.uniform1f(u[n], v);
       ['tLand', 'tGround', 'tBuilt', 'tHeat', 'tZone'].forEach((n, i) => u[n] && gl.uniform1i(u[n], i));
-      if (k === 'town') { gl.bindVertexArray(body); gl.drawElements(gl.TRIANGLES, town.ends[Math.min(town.ends.length, town.ends.length * s.share | 0) - 1], gl.UNSIGNED_INT, 0); }
+      if (k === 'town') town.forEach(({ body, ends }, i) => {
+        const rise = i ? Math.min(s.rise, s.homes[i - 1] || 0) : s.rise, n = Math.min(ends.length, ends.length * (i ? s.share[1] : s.share[0]) | 0);
+        if (rise <= 0 || !n) return; gl.uniform1f(u.uRise, rise); gl.bindVertexArray(body); gl.drawElements(gl.TRIANGLES, ends[n - 1], gl.UNSIGNED_INT, 0); });
       else { gl.bindVertexArray(plane); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
     }
     gl.disable(gl.DEPTH_TEST); gl.bindFramebuffer(gl.READ_FRAMEBUFFER, scene.f); gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, targets[0].f); gl.blitFramebuffer(0, 0, W, H, 0, 0, W, H, gl.COLOR_BUFFER_BIT, gl.NEAREST);
@@ -175,6 +183,6 @@ export async function city(canvas, base = '') {
     blur(A, b, 1 / b.w, 0, 1); blur(b, B, 0, 1 / b.h, 0); blur(B, c, 1 / c.w, 0, 0); blur(c, C, 0, 1 / c.h, 0);
     pass(P.last, [A, B, C], null, u => gl.uniform1f(u.uTime, s.time));
   }
-  return { size, draw, gl, count: town.ends.length };
+  return { size, draw, more, gl, get count() { return town.map(t => t.ends.length); } };
 }
 export { lerp, clamp, soft };

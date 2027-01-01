@@ -22,7 +22,8 @@ const VIEWS = {
   get:   { x: 1.3, y: .3, far: 13, turn: .35, tilt: .62, side: 0, low: 0, rise: 1, plan: 0, zone: 1, dim: .9 }
 };
 const parts = [...document.querySelectorAll('[data-view]')];
-let scene, now, turn = 0, intro = calm ? 1 : 0, last = 0, awake = false, quality = 1, slow = 0;
+let scene, now, turn = 0, intro = calm ? 1 : 0, last = 0, awake = false, quality = 1, slow = 0, share = 1;
+const homes = [];                                                   // how far each file of homes has risen
 
 function aim() {
   const mid = scrollY + innerHeight / 2, at = parts.map(p => { const r = p.getBoundingClientRect(); return r.top + scrollY + Math.min(r.height, innerHeight) / 2; });
@@ -40,10 +41,11 @@ function frame(time) {
   const k = calm ? 1 : 1 - Math.exp(-dt * 6); let moving = 0;
   for (const n in goal) { const d = goal[n] - now[n]; now[n] += d * k; moving = Math.max(moving, Math.abs(d)); }
   if (intro < 1) { intro = Math.min(1, intro + dt / 3.4); moving = 1; }
-  if (slow > 30 && quality > .5 && intro >= 1) { quality -= .15; slow = 16; }
+  homes.forEach((h, i) => { if (h < 1 && intro > .5) { homes[i] = calm ? 1 : Math.min(1, h + dt / 2.6); moving = 1; } });
+  if (slow > 30 && intro >= 1) { if (share > .3) share -= .25; else if (quality > .5) quality -= .15; slow = 16; }     // a slow computer: fewer homes, then fewer pixels
   const px = Math.min(devicePixelRatio || 1, innerWidth < 800 ? 1.75 : 1.5) * quality;
   scene.size(Math.round(innerWidth * px), Math.round(canvas.clientHeight * px));
-  scene.draw({ ...now, turn: now.turn + turn, rise: now.rise * soft(intro), far: now.far * (1 + .22 * (1 - soft(intro))), time: 0, share: innerWidth < 800 ? .6 : 1 });
+  scene.draw({ ...now, turn: now.turn + turn, rise: now.rise * soft(intro), far: now.far * (1 + .22 * (1 - soft(intro))), time: 0, homes: homes.map(soft), share: [innerWidth < 800 ? .6 : 1, share] });
   if (moving > .0008) requestAnimationFrame(frame); else { awake = false; last = 0; }
 }
 function wake() { if (scene && !awake) { awake = true; last = 0; requestAnimationFrame(frame); } }
@@ -58,6 +60,9 @@ addEventListener('pointerdown', e => { if (e.button === 0 && !e.target.closest('
 addEventListener('pointermove', e => { if (held === null) return; turn += (held - e.clientX) * .004; held = e.clientX; root.classList.add('held'); wake(); });
 for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => { held = null; root.classList.remove('held'); });
 
-city(canvas).then(s => { scene = s; root.classList.add('live'); canvas.addEventListener('webglcontextlost', () => root.classList.remove('live')); wake(); })
+async function rest() {                                            // the homes come after the first view stands
+  for (const file of innerWidth < 800 || navigator.connection?.saveData ? ['homes-1.bin'] : ['homes-1.bin', 'homes-2.bin']) { await scene.more(file); homes.push(0); wake(); }
+}
+city(canvas).then(s => { scene = s; root.classList.add('live'); canvas.addEventListener('webglcontextlost', () => root.classList.remove('live')); wake(); rest().catch(e => console.warn('Homes are not shown:', e.message)); })
   .catch(e => { console.warn('The city is shown as a picture:', e.message); });
-if (location.hash === '#test') window.fpa = { views: VIEWS, still: () => !awake, get now() { return now; } };
+if (location.hash === '#test') window.fpa = { views: VIEWS, still: () => !awake && homes.length >= (innerWidth < 800 ? 1 : 2) && homes.every(h => h >= 1), get now() { return now; } };
