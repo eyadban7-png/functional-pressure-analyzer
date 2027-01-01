@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Functional Pressure Analyzer: a toolbox for ArcGIS Pro.
 
-One input: a land use layer. The tool draws the buildings, finds their heights, counts jobs and maps the zones.
+One input: a land use layer. The tool draws all buildings, finds their heights, counts jobs and maps the zones. A layer of
+buildings can be given too; then the tool uses it.
 """
 import os
 import sys
@@ -15,10 +16,11 @@ if HERE not in sys.path:
 for _name in [m for m in sys.modules if m == 'fpa' or m.startswith('fpa.')]:
     del sys.modules[_name]                  # refreshing the toolbox picks up an updated copy
 
-from fpa import __version__, classify, run  # noqa: E402
+from fpa import __version__, classify, inputs, run  # noqa: E402
 from fpa.net import SourceUnavailable  # noqa: E402
 
 OPTIONS = 'Options (you can skip these)'
+HEIGHTS = 'Heights in your buildings layer (found for you)'
 BLANK = '(empty)'
 
 
@@ -44,8 +46,8 @@ def _parameter(name, label, kind, **change):
 class AnalyzeFunctionalPressure(object):
     def __init__(self):
         self.label = 'Analyze Functional Pressure'
-        self.description = 'Give it a land use layer. It draws the buildings, finds their heights, estimates the jobs ' \
-                           'in each building and shows where jobs press most on the city.'
+        self.description = 'Give it a land use layer. It draws all buildings of the city, finds their heights, estimates ' \
+                           'the jobs in each building and shows where jobs press most on the city.'
         self.canRunInBackground = False
 
     # ------------------------------------------------------------ form
@@ -53,6 +55,8 @@ class AnalyzeFunctionalPressure(object):
     def getParameterInfo(self):
         landuse = _parameter('landuse', 'Land use layer', 'GPFeatureLayer', parameterType='Required')
         landuse.filter.list = ['Polygon']
+        buildings = _parameter('buildings', 'Buildings layer, if you have one', 'GPFeatureLayer')
+        buildings.filter.list = ['Polygon']
         field = _parameter('landuse_field', 'Land use field (found for you)', 'Field', category=OPTIONS)
         field.parameterDependencies = ['landuse']
         field.filter.list = ['Text', 'Short', 'Long']
@@ -66,13 +70,20 @@ class AnalyzeFunctionalPressure(object):
         total = _parameter('known_total', 'Total jobs, if you know the number', 'GPDouble', category=OPTIONS)
         folder = _parameter('folder', 'Folder for the results', 'DEFolder', category=OPTIONS)
         show = _parameter('open_report', 'Open the report at the end', 'GPBoolean', value=True, category=OPTIONS)
+        height = _parameter('height_field', 'Height field', 'Field', category=HEIGHTS)
+        height.parameterDependencies = ['buildings']
+        height.filter.list = ['Double', 'Single', 'Short', 'Long', 'Text']
+        unit = _parameter('height_unit', 'This field is in', 'GPString', category=HEIGHTS)
+        unit.filter.type = 'ValueList'
+        unit.filter.list = [inputs.METRES, inputs.FEET, inputs.FLOORS]
 
         out = [_parameter('out_buildings', 'Buildings', 'DEFeatureClass', parameterType='Derived', direction='Output'),
                _parameter('out_zones', 'Functional pressure zones', 'DEFeatureClass', parameterType='Derived',
                           direction='Output'),
                _parameter('out_heat', 'Job heat map', 'DERasterDataset', parameterType='Derived', direction='Output'),
                _parameter('out_report', 'Report', 'DEFile', parameterType='Derived', direction='Output')]
-        return [landuse, field, names, share, total, folder, show] + out
+        # What is new comes last, so that scripts written for version 1 still run. The form shows both layers first.
+        return [landuse, field, names, share, total, folder, show, buildings, height, unit] + out
 
     def isLicensed(self):
         return True
@@ -85,7 +96,7 @@ class AnalyzeFunctionalPressure(object):
         if fresh(p['landuse']) and p['landuse'].value and not fresh(p['landuse_field']):
             known = [f.name for f in _fields(p['landuse'].value)]
             if p['landuse_field'].valueAsText not in known:
-                p['landuse_field'].value = run.landuse_field(p['landuse'].value)
+                p['landuse_field'].value = inputs.landuse_field(p['landuse'].value)
         if p['landuse'].value and not p['landuse_field'].value:
             p['names'].values = None
         elif p['landuse'].value and (
@@ -93,6 +104,13 @@ class AnalyzeFunctionalPressure(object):
             # A table given together with the field, from Python or the history, is the user's own and is kept.
             mine = p['names'].values if fresh(p['names']) else None
             p['names'].values = _name_rows(p['landuse'].value, p['landuse_field'].valueAsText, mine)
+        if fresh(p['buildings']) and not fresh(p['height_field']):
+            found, unit = inputs.height_field(p['buildings'].value) if p['buildings'].value else (None, None)
+            p['height_field'].value, p['height_unit'].value = found, unit if found else None
+        elif fresh(p['height_field']) and p['height_field'].value and not p['height_unit'].value:
+            p['height_unit'].value = inputs.METRES
+        for name in ('height_field', 'height_unit'):
+            p[name].enabled = bool(p['buildings'].value)
 
     def updateMessages(self, parameters):
         p = {x.name: x for x in parameters}
@@ -103,8 +121,16 @@ class AnalyzeFunctionalPressure(object):
             elif not p['landuse_field'].value:
                 p['landuse'].setErrorMessage('The tool did not find land use names in this layer. If they are there, open '
                                              'Options and choose the land use field.')
+        if p['buildings'].value and not p['buildings'].hasError():
+            sr = arcpy.Describe(p['buildings'].value).spatialReference
+            if sr is None or sr.name in ('', 'Unknown'):
+                p['buildings'].setErrorMessage('This layer has no coordinate system. Set it with the tool Define Projection.')
+            elif not p['height_field'].value:
+                p['buildings'].setWarningMessage('No height was found in this layer. The tool measures the heights in satellite '
+                                                 'images. If there is a height field, open "Heights in your buildings layer" and '
+                                                 'choose it.')
         rows = p['names'].values or []
-        if len(rows) > run.MAX_CLASSES:
+        if len(rows) > inputs.MAX_CLASSES:
             p['landuse_field'].setErrorMessage('This field has %d different values. Choose the field with the land use '
                                                'names.' % len(rows))
         elif rows:
@@ -130,15 +156,24 @@ class AnalyzeFunctionalPressure(object):
     def execute(self, parameters, messages):
         p = {x.name: x for x in parameters}
         uses = {u.label: u.code for u in classify.load_uses().values()}
-        field = p['landuse_field'].valueAsText or run.landuse_field(p['landuse'].value)
+        field = p['landuse_field'].valueAsText or inputs.landuse_field(p['landuse'].value)
         rows = p['names'].values or _name_rows(p['landuse'].value, field)
+        buildings = p['buildings'].value
+        height, unit = p['height_field'].valueAsText, p['height_unit'].valueAsText
+        if buildings and not height:
+            height, unit = inputs.height_field(buildings)
         settings = run.Settings(
             p['landuse'].value, field,
             {'' if r[0] in (None, BLANK) else str(r[0]): uses.get(str(r[1]), 'UNKNOWN') for r in rows},
             p['folder'].valueAsText or _home() or os.path.expanduser('~\\Documents'),
-            share=(p['top_share'].value or 10) / 100.0, known_total=p['known_total'].value)
+            share=(p['top_share'].value or 10) / 100.0, known_total=p['known_total'].value, buildings=buildings,
+            height_field=height, height_unit=unit or inputs.METRES)
         messages.addMessage('Functional Pressure Analyzer %s' % __version__)
         messages.addMessage('Land use names are read from the field "%s".' % field)
+        if buildings:
+            messages.addMessage('Your buildings layer is used. ' + (
+                'Heights are read from the field "%s" (%s).' % (height, settings.height_unit.lower()) if height else
+                'It has no height field, so the tool measures the heights.'))
         arcpy.SetProgressor('step', 'Starting', 0, 100, 1)
         automatic, arcpy.env.autoCancelling = arcpy.env.autoCancelling, False      # _stage checks the Cancel button
         try:
@@ -148,7 +183,7 @@ class AnalyzeFunctionalPressure(object):
                 raise
             messages.addMessage('Cancelled. Nothing was saved.')
             return
-        except run.ToolError as e:                              # an error message is enough to end as failed: raising
+        except inputs.ToolError as e:                              # an error message is enough to end as failed: raising
             messages.addErrorMessage(str(e))                    # an error too would print lines of code under it
             return
         except SourceUnavailable as e:
@@ -161,8 +196,15 @@ class AnalyzeFunctionalPressure(object):
             p[name].value = result['layers'][key]
         p['out_report'].value = result['report']
         _summary(messages, result)
-        if _add_to_map(result['layer_file']) and p['open_report'].value:
-            os.startfile(result['report'])
+        shown = _add_to_map(result['layer_file'])
+        if shown is not None:
+            if not shown:
+                messages.addMessage('No map is open now. To see the results, open a map and add this file: ' + result['layer_file'])
+            if _add_scene(result['scene_file']):
+                messages.addMessage('The whole city in 3D is in your project too: open "%s" in the Catalog pane, under Maps.' %
+                                    result['scene'])
+            if p['open_report'].value:
+                os.startfile(result['report'])
 
     def postExecute(self, parameters):
         return
@@ -215,14 +257,24 @@ def _summary(messages, r):
 
 
 def _add_to_map(layer_file):
-    """Add the styled results to the open map. False when the tool runs outside ArcGIS Pro."""
+    """Add the styled results to the open map. False when no map is open, None when the tool runs outside ArcGIS Pro."""
     try:
         view = arcpy.mp.ArcGISProject('CURRENT').activeMap
     except (OSError, RuntimeError):
+        return None
+    if view is None:
         return False
-    if view is not None:
-        view.addLayer(arcpy.mp.LayerFile(layer_file), 'TOP')
+    view.addLayer(arcpy.mp.LayerFile(layer_file), 'TOP')
     return True
+
+
+def _add_scene(scene_file):
+    """Put the 3D city into the open project, without opening it. False when that is not possible."""
+    try:
+        arcpy.mp.ArcGISProject('CURRENT').importDocument(scene_file)
+        return True
+    except (OSError, RuntimeError, ValueError, AttributeError):
+        return False
 
 
 _found = {}                                 # names read last, since the form asks for them several times in a row
@@ -232,7 +284,7 @@ def _values(layer, field):
     about = arcpy.Describe(layer)
     key = (about.catalogPath, field, getattr(about, 'whereClause', ''), getattr(about, 'FIDSet', ''))
     if _found.get('key') != key or time.time() - _found['at'] > 30:
-        _found.update(key=key, values=run.class_values(layer, field), at=time.time())
+        _found.update(key=key, values=inputs.class_values(layer, field), at=time.time())
     return _found['values']
 
 

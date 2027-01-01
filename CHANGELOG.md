@@ -1,5 +1,43 @@
 # Changes
 
+## 2.0.0 · 1 January 2027
+
+This version draws the whole city.
+
+**Buildings**
+
+- All buildings are in the result, also those without jobs, such as homes. Buildings without jobs are grey.
+- Neighbourhoods that your layer leaves out are drawn too, in the middle of the city and at its edge.
+- A second building map fills the places where the first one has nothing. In part of Cairo the tool now draws 74,400 buildings. Without this map it would be 29,200.
+- Outlines that a computer drew, and buildings that no map has, now get the sides of their lot. Before, some of them looked like loose boxes.
+- Large buildings that no map has are traced from the satellite images with right angles.
+- Long halls that stand across several lots, as in a market, are drawn as they stand and not as one box per lot.
+- Car parks and cemeteries that look like a roof in the low sun of winter are left out. The tool also looks at the images of the whole year and of six years ago.
+- Where the map of a neighbourhood lies some metres beside its land, the whole neighbourhood is moved back.
+- Houses in a row and houses on narrow lots are drawn one by one.
+- A large walled site that people drew as one building is now drawn as the separate buildings inside it.
+- Very large yards that the map shows as one building, such as a container yard, are left out.
+- A tower that is still being built does not count with its planned height any more. The tool looks for its shadow in the newest images.
+- Districts that were pulled down are left out. The tool compares the newest images with images from six years ago.
+- A new building model. It learned from 160 city areas, and its labels were cleaned of buildings that are gone.
+- The floors of a tower on a wide base are not counted over the whole base any more.
+
+**New**
+
+- You can add your own layer of buildings with heights. The tool then uses your outlines, and measures only the heights that are missing.
+- A 3D map of the city, with every building at its height. A bookmark takes you to each zone.
+- The map has two looks. From far away it shows the heat map and the zones on a trace of all buildings, from close by the buildings in the colours of their use. The borders of the zones are always on top.
+- The report lists large buildings on land that your layer calls empty.
+- The tool uses the graphics card of the computer. Nothing has to be installed for that.
+- Reading the satellite images is much less work for the computer, because open connections are used again.
+
+**Fixed**
+
+- Buildings and land in different coordinate systems now fit together, also when they need different transformations.
+- Land with a damaged outline is read correctly or passed over. Before, it could stop the run or close ArcGIS Pro.
+- Satellite images that cannot be opened are passed over. Before, one of them could stop the reading.
+- A run over a whole city could now and then close ArcGIS Pro, because the memory in which ArcGIS keeps layers broke. The tool now keeps its working layers in a temporary file.
+
 ## 1.0.2 · 26 December 2026 · first public version
 
 - The tool has a licence.

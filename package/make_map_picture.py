@@ -8,6 +8,7 @@ import os
 import sys
 
 import arcpy
+from PIL import Image
 
 WIDE, HIGH, DPI = 2400, 1200, 144
 
@@ -23,6 +24,10 @@ def main(project, folder, lon, lat, scale, target):
     view = shown.defaultView
     view.camera.setExtent(arcpy.Extent(at.X - x, at.Y - y, at.X + x, at.Y + y, spatial_reference=system))
     view.exportToPNG(os.path.abspath(target), WIDE, HIGH, DPI)
+    picture = Image.open(target).convert('RGBA')                    # the ground of a zone is see-through: on white paper
+    paper = Image.new('RGBA', picture.size, 'white')
+    paper.alpha_composite(picture)
+    paper.convert('RGB').save(target, optimize=True)
 
 
 if __name__ == '__main__':

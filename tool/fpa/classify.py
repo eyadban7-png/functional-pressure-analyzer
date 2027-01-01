@@ -129,6 +129,13 @@ def read_name(value):
     return _any_language(value)
 
 
+def is_open(value):
+    """True for land without buildings by its name, such as parks, roads and empty land. Homes are not open land."""
+    name = _without_code(_JOINED.sub(' ', str(value)))
+    return read_name(value)[0] == 'NONE' and not _HOMES.search(normalise(name)) and words.classify(name)[0] != 'HOME'
+
+
+_HOMES = re.compile(r'سكن|فيلا|فلل|عماره|عمارات|عمائر|اسكان|شقق|منازل|بيوت|\bresid|housing|apartment|dwelling|\bvillas?\b|\bhomes?\b|\bhouses?\b|\bflats\b|famil')
 _JOINED = re.compile('(?<=[a-zà-ÿ])(?=[A-ZÀ-Þ])')               # SportGround is Sport Ground
 _ADDRESS = re.compile(r'://|www\.|@|\.(pdf|jpe?g|png|tiff?|html?|dwg|shp|docx?)\b', re.I)                   # a link or a file, no name
 

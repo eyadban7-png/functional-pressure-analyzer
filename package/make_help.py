@@ -11,21 +11,32 @@ TOOL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 NAME = 'FunctionalPressureAnalyzer'
 
 SUMMARY = (
-    'Give it one layer: your land use map. The tool draws the buildings, finds how high each one is, reads its use from your '
-    'layer in any language, and estimates how many jobs it holds.',
-    'You get two results: a layer of buildings with their use, height and jobs, and the functional pressure zones, where most '
-    'jobs and activities come together, with a heat map of the jobs.',
+    'Give it one layer: your land use map. The tool draws every building of the city, finds how high each one is, reads its '
+    'use from your layer in many languages, and estimates how many jobs it holds.',
+    'You get the functional pressure zones, where most jobs and activities come together, a heat map of the jobs, and a layer '
+    'with all buildings, their use, height and jobs. Buildings without jobs are in it too. The city is also there in 3D.',
 )
 USAGE = (
-    'You need polygons with the name of each land use, such as "Commercial", "Office" or "Residential". Any language works.',
-    'You need an internet connection. The buildings come from the newest building map and the newest satellite images on the '
-    'day you run the tool, so a later run shows the city as it is then.',
-    'A city of 100 square kilometres takes a few minutes. The first run can take longer.',
-    'The jobs are an estimate from the size and use of the buildings. They are not a count of workers.',
+    'You need polygons with the name of each land use, such as "Commercial", "Office" or "Residential". The tool reads the '
+    'names in many languages.',
+    'If you have a layer of buildings, you can add it. The tool then uses your buildings and does not draw its own.',
+    'You need an internet connection. The buildings come from the newest open building maps and the newest satellite images on '
+    'the day you run the tool, so a later run shows the city as it is then.',
+    'A city of 100 square kilometres takes about 10 minutes on a laptop with a graphics card. A large city can take an hour '
+    'or more.',
+    'The jobs are an estimate from the size and use of the buildings. They are not a count of workers. Outlines and heights '
+    'are estimates too.',
 )
 SETTINGS = {
     'landuse': ('Your land use map: a layer of polygons. This is the only thing the tool needs from you.',
                 'If some polygons are selected, or the layer has a filter, only those are used.'),
+    'buildings': ('You can leave this empty. The tool then draws all buildings itself and measures their heights.',
+                  'If you have a layer of building polygons, choose it here. The tool then uses your buildings, with the '
+                  'heights in your layer.'),
+    'height_field': ('The field with the height of each building, or with its number of floors. The tool finds it for you. '
+                     'Change it if it is not the right one.',
+                     'Where a building has no height, the tool measures it.'),
+    'height_unit': ('What the numbers in the height field mean: metres, feet or floors. The tool finds this too.',),
     'landuse_field': ('The field with the name of each land use. The tool finds it for you. Change it if it is not the right '
                       'one.',),
     'names': ('How the tool reads each name in your layer. It fills this table for you.',
@@ -37,7 +48,7 @@ SETTINGS = {
                     'The zones do not move.',),
     'folder': ('Where to save the results. The tool makes a new folder there for every run, so older results stay.',),
     'open_report': ('Opens the report in your browser when the tool is done.',),
-    'out_buildings': ('Buildings with their use, height, floors, floor area and jobs.',),
+    'out_buildings': ('All buildings with their use, height, floors, floor area and jobs. A building without jobs has 0.',),
     'out_zones': ('The functional pressure zones with their jobs, area and main use.',),
     'out_heat': ('Jobs per hectare around each place.',),
     'out_report': ('A web page with the maps, the zones and how the result was made.',),
@@ -68,8 +79,9 @@ def write():
     about = ('<dataIdInfo><idCitation><resTitle>%s</resTitle></idCitation><idAbs>%s</idAbs><searchKeys>%s</searchKeys>'
              '<idCredit>%s</idCredit></dataIdInfo></metadata>\n')
     keys = ''.join('<keyword>%s</keyword>' % k for k in (
-        'land use', 'buildings', 'building height', 'jobs', 'heat map', 'city centre', 'urban planning'))
-    credit = 'Building map: Overture Maps Foundation, OpenStreetMap contributors. Images: Copernicus Sentinel-2.'
+        'land use', 'buildings', 'building height', 'jobs', 'heat map', '3D city', 'city centre', 'urban planning'))
+    credit = ('Building maps: Overture Maps Foundation, OpenStreetMap contributors, Google Open Buildings, Microsoft Building '
+              'Footprints, VIDA. Images: Copernicus Sentinel-2.')
     parameters = ''.join(
         '<param name="%s" displayname="%s" type="%s" direction="%s" datatype="%s" expression="%s">'
         '<dialogReference>%s</dialogReference><pythonReference>%s</pythonReference></param>' % (

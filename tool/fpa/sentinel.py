@@ -58,6 +58,8 @@ class Scene(object):
         self.epsg = int(code)
         first = 'red' in a
         self.files = {k: a[k if first else OTHER[k]]['href'] for k in OTHER}
+        if not all(f.startswith('http') for f in self.files.values()):
+            raise ValueError('its files cannot be read')        # a few old images are only kept in another form
         t = a['red' if first else OTHER['red']]['proj:transform']
         self.west, self.north = float(t[2]), float(t[5])
         self.sun_height, self.sun_direction = p.get('view:sun_elevation'), p.get('view:sun_azimuth')
@@ -180,10 +182,31 @@ class Picture(object):
 _OPEN = {}
 
 
+def forget():
+    """Give back the memory of a run."""
+    with _LOCK:
+        _HELD.clear()
+    _OPEN.clear()
+
+
 def _picture(url):
     if url not in _OPEN:
         _OPEN[url] = Picture(url)
     return _OPEN[url]
+
+
+def skies(pool, scenes, r0, r1, c0, c1):
+    """`clear` for many images. One that cannot be read shows nothing. An error only when none of them can be read."""
+    def one(scene):
+        try:
+            return clear(scene, r0, r1, c0, c1)
+        except SourceUnavailable as e:
+            return e
+    out = list(pool.map(one, scenes))
+    lost = [v for v in out if isinstance(v, SourceUnavailable)]
+    if lost and len(lost) == len(out):
+        raise lost[0]
+    return [np.zeros((r1 // 2 - r0 // 2, c1 // 2 - c0 // 2), dtype=bool) if isinstance(v, SourceUnavailable) else v for v in out]
 
 
 def clear(scene, r0, r1, c0, c1):

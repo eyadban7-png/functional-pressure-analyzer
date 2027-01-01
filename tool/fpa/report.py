@@ -6,8 +6,8 @@ import io
 import numpy as np
 from scipy import ndimage
 
-from . import classify, model, overture, scan, sentinel
-from .layers import DENSITY_BREAKS, DENSITY_COLORS, INDEX_BREAKS, NAVY, RAMP, TEAL
+from . import classify, geo, model, more, overture, scan, sentinel
+from .layers import DENSITY_BREAKS, DENSITY_COLORS, INDEX_BREAKS, NAVY, QUIET, RAMP, TEAL
 
 MAP_PIXELS = 1500
 LISTED = 20                    # zones in the table, and numbered on the main map
@@ -23,7 +23,9 @@ def rounded(v, figures=3):
 
 
 def percent(v, digits=0):
-    return '%.*f%%' % (digits, 100 * v)
+    """A share that is too small for the digits shown is not written as nothing."""
+    least = 10.0 ** -digits
+    return '%s%.*f%%' % (('under ', digits, least) if 0 < 100 * v < least / 2 else ('', digits, 100 * v))
 
 
 # ---------------------------------------------------------------- maps
@@ -124,10 +126,10 @@ class Canvas(object):
 # ---------------------------------------------------------------- buildings in 3D
 
 class Scene(object):
-    """Buildings with their height and use, for the 3D picture."""
+    """Buildings with their height and use, for the 3D picture. The use -1 stands for buildings without jobs."""
 
-    def __init__(self, shapes, height, use, x, y):
-        self.shapes, self.height, self.use, self.x, self.y = shapes, height, use, x, y
+    def __init__(self, shapes, height, use):
+        self.shapes, self.height, self.use, self.x, self.y = shapes, height, use, shapes.x, shapes.y
 
     def draw(self, x, y, width, colors, pixels=1500):
         """Bird's-eye picture of the buildings around a point, `width` metres across. None where there are too few."""
@@ -143,10 +145,15 @@ class Scene(object):
             return None
         light = np.array([-0.55, -0.83])                    # sun from the front left
         faces, paint, top = [], [], 0.0
-        for i in near[np.argsort(-back[near])].tolist():    # far buildings first
-            base = np.array([int(colors[self.use[i]][k:k + 2], 16) for k in (1, 3, 5)]) / 255.0
+        near = near[np.argsort(-back[near])]                # far buildings first
+        part = self.shapes.select_many(near)
+        rings = [[] for _ in near]
+        for k in np.flatnonzero(part.ring_area >= 0).tolist():
+            rings[part.owner[k]].append(part.xy[part.ring_start[k]:part.ring_start[k + 1]])
+        for i, outlines in zip(near.tolist(), rings):
+            base = np.array([int((colors[self.use[i]] if self.use[i] >= 0 else QUIET[0])[k:k + 2], 16) for k in (1, 3, 5)]) / 255.0
             rise = float(self.height[i]) * np.cos(tilt)
-            for polygon in _outlines(self.shapes[i]):
+            for polygon in outlines:
                 px, py = polygon[:, 0] - x, polygon[:, 1] - y
                 u, v = px * cos - py * sin, (px * sin + py * cos)
                 area = float((u * np.roll(v, -1) - np.roll(u, -1) * v).sum())
@@ -179,16 +186,6 @@ class Scene(object):
         out = io.BytesIO()
         fig.savefig(out, format='png', dpi=100, facecolor=fig.get_facecolor())
         return base64.b64encode(out.getvalue()).decode('ascii')
-
-
-def _outlines(wkb):
-    """Outer rings of a WKB polygon or multipolygon, without the closing point."""
-    from .run import Polygons
-    p = Polygons.from_wkb([wkb])
-    rings = [p.xy[a:b] for a, b in zip(p.ring_start[:-1], p.ring_start[1:])]
-    area = [model._ring_area(r) for r in rings]
-    sign = np.sign(max(area, key=abs)) if area else 1
-    return [r for r, v in zip(rings, area) if v * sign > 0]
 
 
 # ---------------------------------------------------------------- page
@@ -242,7 +239,7 @@ def write(r, index, total_density, mask, grid, parcels, scene, path):
             'ZONE_KEY': _zone_key(), 'ZONES': _zones(zones), 'SCENE': _scene(r, zones, total_density, grid, scene, order),
             'USES': _uses(r, order), 'INDEX': _figure('Map of the pressure index', rank),
             'INDEX_KEY': _legend(RAMP, ['0-20', '20-40', '40-60', '60-80', '80-100'], 'Pressure index'),
-            'BUILDINGS': _buildings(r), 'NAMES': _names(r), 'HOW': _how(r), 'LIMITS': _limits(r), 'TESTS': _tests(r),
+            'BUILDINGS': _buildings(r), 'CHECK': _check(r), 'NAMES': _names(r), 'HOW': _how(r), 'LIMITS': _limits(r), 'TESTS': _tests(r),
             'SOURCES': _sources(r)}.items():
         page = page.replace('{{%s}}' % key, value)
     with open(path, 'w', encoding='utf-8') as f:
@@ -263,7 +260,8 @@ def _cards(r, zones):
         'space use of US buildings: about %s' % rounded(r['other_total'])
     cards = [
         (rounded(r['jobs']), 'jobs (estimate)', note),
-        (format(r['buildings'], ','), 'buildings with jobs', 'each with its use, height and jobs'),
+        (format(r['all_buildings'], ','), 'buildings, each with its height',
+         '%s of them have jobs' % format(r['buildings'], ',')),
         (percent(share), 'of all jobs are in the primary %s' % ('zone' if len(first) == 1 else 'zones'),
          '%d primary %s, %s hectares' % (len(first), 'zone' if len(first) == 1 else 'zones', format(int(round(land)), ','))),
         (percent(r['coverage']), 'of the land with jobs has buildings', 'no jobs are counted on the rest')]
@@ -300,10 +298,10 @@ def _scene(r, zones, density, grid, scene, order):
     if png is None:
         return ''
     shown = order[:8]
-    return '<h2>The buildings in the busiest place</h2><p>This is what the tool drew: each building with its height and ' \
-        'its use. The picture is %s km wide and looks to the north-west.</p>%s<div class="keys">%s</div>' % (
+    return '<h2>The buildings in the busiest place</h2><p>Each building with its height and its use. The picture is %s km ' \
+        'wide and looks to the north-west.</p>%s<div class="keys">%s</div>' % (
             '%.1f' % (width / 1000), _figure('3D picture of the buildings', png),
-            _legend([colors[j] for j in shown], [r['sectors'][j].name for j in shown]))
+            _legend([colors[j] for j in shown] + [QUIET[0]], [r['sectors'][j].name for j in shown] + ['No jobs']))
 
 
 def _uses(r, order):
@@ -315,29 +313,66 @@ def _uses(r, order):
 
 
 def _buildings(r):
-    names = {model.FLOORS_RECORDED: 'Number of floors written on the building map',
-             model.FLOORS_FROM_HEIGHT: 'Height written on the building map',
-             model.FLOORS_FROM_SATELLITE: 'Height measured by the tool in the newest satellite images',
-             model.FLOORS_DEFAULT: 'No height found: the usual number of floors for this use'}
-    top = max(r['floor_source'].values())
-    rows = [(names[k], _bar(r['floor_source'][k], top, percent(r['floor_source'][k], 1))) for k in names]
-    text = 'The building map is of %s.' % scan.date_text(r['release'][:10]) if r['release'] else \
-        'The building map could not be read in this run.'
-    if r['image'] and not r['release']:
-        text += ' The tool drew all %s buildings from the satellite images. The newest one is of %s. Small buildings are ' \
-                'missing, and buildings close together look like one.' % (format(r['added'], ','), scan.date_text(r['image']))
-    elif r['image']:
-        text += ' The newest satellite image is of %s. The tool drew %s buildings that the map did not have, left out %s ' \
-                'that are no longer there, and gave %s a new height because they are much taller now.' % (
-                    scan.date_text(r['image']), format(r['added'], ','), format(r['gone'], ','), format(r['grown'], ','))
+    """Where the outlines and the heights come from."""
+    drawn = {'Building map': 'Outline from the building map, drawn by people',
+             'Building map (drawn by AI)': 'Outline from the building map, drawn by a computer',
+             'Building map and lot lines': 'Drawn by the tool from the building map and the lines of your land',
+             'Satellite image and lot lines': 'Missing on the map: drawn from the satellite images and the lines of your land',
+             'Satellite image': 'Missing on the map: drawn from the satellite images',
+             'Your building layer': 'Your buildings layer'}
+    total = float(sum(r['drawn_by'].values()))
+    share = lambda counts, names: [(names.get(k, k), format(n, ','), _bar(n, max(counts.values()), percent(n / total, 1)))
+                                   for k, n in counts.most_common()]
+    lines = []
+    if r['own']:
+        lines.append('The buildings are those of your layer %s.' % html.escape(r['own']))
+    elif r['release']:
+        lines.append('The building map is of %s.' % scan.date_text(r['release'][:10]))
     else:
-        text += ' The satellite images could not be read in this run.'
-    left = '' if not r['unknown_parcels'] else '<p>%s pieces of land (%.1f km²) were left out because their name is not ' \
-        'known.</p>' % (format(r['unknown_parcels'], ','), r['unknown_km2'])
-    return '<p>%s</p>' % text + _table(['Where the height comes from', 'Share of jobs'], rows, set()) + (
-        '<p class="soft">Building data of a zone is High when most of its jobs (60%) are in buildings with floors or height '
-        'written on the map, and buildings stand on 80% of its job land. It is Low when most heights are only the usual '
-        'ones, or buildings stand on less than half of the land. Otherwise it is Medium.</p>') + left
+        lines.append('The building map could not be read in this run, so all buildings come from the satellite images. Small '
+                     'buildings are missing, and buildings close together look like one.')
+    if r['image']:
+        lines.append('The newest satellite image is of %s.' % scan.date_text(r['image']))
+    elif not r['own']:
+        lines.append('The satellite images could not be read in this run.')
+    if r['gone'] == 1:
+        lines.append('One building of the map is not there any more, so the tool left it out.')
+    elif r['gone']:
+        lines.append('%s buildings of the map are not there any more, so the tool left them out.' % format(r['gone'], ','))
+    for word, key in (('taller', 'grown'), ('lower', 'lower')):
+        if r[key] == 1:
+            lines.append('One is much %s now than on the map, so it has a new height.' % word)
+        elif r[key]:
+            lines.append('%s are much %s now than on the map, so they have a new height.' % (format(r[key], ','), word))
+    one = r['unknown_parcels'] == 1
+    left = '' if not r['unknown_parcels'] else '<p>%s (%.1f km²) %s no jobs in this result, because %s name is not known.</p>' % (
+        'One piece of land' if one else '%s pieces of land' % format(r['unknown_parcels'], ','), r['unknown_km2'],
+        'has' if one else 'have', 'its' if one else 'their')
+    return '<p>%s</p>' % ' '.join(lines) + _table(['Where the outline comes from', 'Buildings', 'Share'],
+                                                  share(r['drawn_by'], drawn), {1}) + _table(
+        ['Where the height comes from', 'Buildings', 'Share'], share(r['height_from'], {
+            'Building map: floors': 'Number of floors written on the building map',
+            'Building map: height': 'Height written on the building map',
+            'Satellite image': 'Measured by the tool in the newest satellite images',
+            'Usual height for this use': 'Not found: the usual number of floors for this use',
+            'Buildings around it': 'Not found: the usual height of the buildings around it'}), {1}) + (
+        '<p class="soft">Building data of a zone is High when most of its jobs (60%) are in buildings with a written height or '
+        'number of floors, and buildings stand on 80% of its job land. It is Low when most heights are only the usual ones, or '
+        'buildings stand on less than half of the land. Otherwise it is Medium.</p>') + left
+
+
+def _check(r):
+    """Buildings on land that the layer calls empty: a sign that the layer is out of date there."""
+    if not r['built']:
+        return ''
+    rows = []
+    for b in r['built'][:8]:
+        lon, lat = geo.utm_to_lonlat(np.array([b['x']]), np.array([b['y']]), r['epsg'])
+        rows.append(('<bdi>%s</bdi>' % html.escape(b['name']), format(b['buildings'], ','), rounded(b['floor_area']),
+                     '%d m high, at %.5f, %.5f' % (round(b['height']), lat[0], lon[0])))
+    return '<h2>Worth checking in your layer</h2><p>Your layer calls this land empty or open, but large buildings stand on it. ' \
+        'They have no jobs in this result. If your layer is out of date there, give the land its new use and run the tool ' \
+        'again.</p>' + _table(['Name in your layer', 'Large buildings', 'Floor area (m²)', 'The largest one'], rows, {1, 2})
 
 
 def _names(r):
@@ -358,7 +393,9 @@ def _items(lines):
 def _how(r):
     return '<ol>%s</ol>' % ''.join('<li>%s</li>' % t for t in (
         'It reads the land use names and finds which ones have jobs. Homes, open land and roads have none.',
-        'It draws the buildings on that land from the newest building map, then checks them in the newest satellite images.',
+        'It takes the buildings from your layer and looks only for missing heights.' if r['own'] else
+        'It draws all buildings, with and without jobs. The newest building map, the lines of your land and the newest '
+        'satellite images together give the outline.',
         'It finds the height of each building and turns it into floors.',
         'Each building takes the use of the land it stands on. Floor area = building area × floors with jobs.',
         'Jobs = floor area ÷ the floor area that one job needs in this use.',
@@ -378,7 +415,9 @@ def _limits(r):
         'In tests against counted jobs in San Francisco and Washington, the estimate was about twice the count, but the '
         'busy places were the same.',
         'A new or changed building shows after the next clear satellite image or map update, not on the same day.',
-        'Heights from satellite images are less exact than written ones. Small buildings can be missed.',
+        'Heights from satellite images are less exact than written ones, and very tall towers look lower than they are.',
+        'Where your land has small lots, the outlines are most exact. On large pieces of land, small buildings that the map '
+        'does not have can be missed.',
         'The zones are a result of this method. They are not an official border and do not measure traffic.',
         'Jobs outside your layer are not known, so places near its edge can look less busy than they are.'])
 
@@ -394,6 +433,8 @@ def _tests(r):
 
 def _sources(r):
     lines = ['Building map: Overture Maps, release %s. %s.' % (r['release'], overture.ATTRIBUTION)] if r['release'] else []
+    if r['second']:
+        lines.append('Second building map: %s.' % more.ATTRIBUTION)
     if r['image']:
         lines.append('Satellite images: %s. Dates: %s.' % (sentinel.ATTRIBUTION, ', '.join(r['images'])))
     lines.append('Floor area for one job: Employment Density Guide, 3rd edition, Homes and Communities Agency, 2015. For '
@@ -482,6 +523,7 @@ the table below.</p>
 
 <h2>The buildings</h2>
 {{BUILDINGS}}
+{{CHECK}}
 {{NAMES}}
 
 <h2>How it works</h2>

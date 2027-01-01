@@ -42,6 +42,9 @@ class Model(object):
             self.w = {k: f[k].astype(np.float32) for k in f.files}
         self.pool = ThreadPoolExecutor(threads or max((os.cpu_count() or 4) - 2, 2))
 
+    def close(self):
+        self.pool.shutdown(wait=False)
+
     def _each(self, work, n, step):
         list(self.pool.map(work, range(0, n, max(step, 1))))
 

@@ -2,7 +2,7 @@
 
     python train.py <data folder> <hours> <out.pt> [start.pt]
 
-The version in the tool was trained for 3.6 hours on one graphics card with 8 GB of memory.
+The version in the tool was trained for 5.5 hours on one graphics card with 8 GB of memory.
 """
 import csv
 import json
@@ -23,16 +23,32 @@ from network import Net
 HERE = os.path.dirname(os.path.abspath(__file__))
 SIDE, FINE = 1024, 4
 PATCH, BATCH, WORKERS = 128, 10, 8
+MANY = 8                        # most images of one place
+SHIFT, SQUARE = 3, 256          # cells: the building map may lie so far beside the images, one move for every square
+STAY = 4e-4                     # what a move costs, so that the buildings do not wander
 RATE = 2e-3
+TALL = int(40 ** 0.5 * 12)      # recorded height of 40 m as it is stored; some places are chosen for their towers
 IN_MEMORY = 70                  # cities held at once; one is exchanged every few seconds
-KEYS = ('images', 'usable', 'share', 'height', 'complete', 'sun')
+KEYS = ('images', 'usable', 'height', 'sun')
 
 
 # ---------------------------------------------------------------- data
 
 def load(path, test=False):
+    """One city. `known` tells for every image pixel what the map is good for: 0 it may miss buildings, 1 it is complete, 2 the
+    place changed since the map was made, so nothing is learned there."""
     with np.load(path) as f:
-        return {k: f[k] for k in KEYS + (('centre', 'area', 'recorded', 'wsf3d', 'microsoft') if test else ())}
+        city = {k: f[k] for k in KEYS + (('centre', 'area', 'recorded', 'wsf3d', 'microsoft') if test else ())}
+    beside = lambda kind: os.path.join(os.path.dirname(path), kind, os.path.basename(path))
+    with np.load(beside('second')) as f:
+        city['share'] = f['share']
+        city['known'] = f['complete'].repeat(32, axis=0).repeat(32, axis=1).astype(np.uint8)
+    with np.load(beside('change')) as f:
+        gone = f['gone'].repeat(FINE, axis=0).repeat(FINE, axis=1)
+        city['known'][f['doubtful']] = 2
+    city['share'][gone], city['height'][gone] = 0, 0
+    city['towers'] = np.argwhere(city['height'].reshape(64, 64, 64, 64).max(axis=(1, 3)) >= TALL) * 16 + 8
+    return city
 
 
 class Cities(object):
@@ -73,9 +89,12 @@ class Cities(object):
 
 
 def patch(city, rng):
-    """One place with two to six of its images, in random order."""
+    """One place with two to eight of its images, in random order."""
+    towers = city['towers'] if rng.random() < 0.15 else []
     for _ in range(12):                                 # mostly places with buildings
         r, c = rng.integers(0, SIDE - PATCH + 1, 2)
+        if len(towers):
+            r, c = np.clip(towers[rng.integers(len(towers))] - rng.integers(16, PATCH - 16, 2), 0, SIDE - PATCH)
         fine = slice(r * FINE, (r + PATCH) * FINE), slice(c * FINE, (c + PATCH) * FINE)
         if city['share'][fine][::8, ::8].mean() > 8 or rng.random() < 0.06:
             break
@@ -85,7 +104,7 @@ def patch(city, rng):
     x = city['images'][(slice(None), slice(None)) + at][use]
     usable = city['usable'][(slice(None),) + at][use]
     share, height = city['share'][fine], city['height'][fine]
-    known = city['complete'].repeat(32, axis=0).repeat(32, axis=1)[at]
+    known = city['known'][at]
     sun = city['sun'][use].copy()
     if rng.random() < 0.5:                              # mirror: east becomes west
         x, usable, share, height, known = (a[..., ::-1] for a in (x, usable, share, height, known))
@@ -95,8 +114,8 @@ def patch(city, rng):
     for _ in range(turns):
         sun = np.stack([-sun[:, 1], sun[:, 0]], axis=1)
 
-    def fill(a):                                        # empty images up to six, marked as not usable
-        return np.concatenate([a, np.zeros((6 - len(a),) + a.shape[1:], a.dtype)])
+    def fill(a):                                        # empty images up to eight, marked as not usable
+        return np.concatenate([a, np.zeros((MANY - len(a),) + a.shape[1:], a.dtype)])
     return (fill(x), fill(usable), fill(sun)) + tuple(np.ascontiguousarray(a) for a in (share, height, known))
 
 
@@ -110,16 +129,37 @@ def prepare(x, usable, sun, device):
 
 # ---------------------------------------------------------------- learning
 
-def losses(share, height, true_share, true_height, known):
-    """Building share, overlap, and height where it is recorded. Empty land counts only where the map is complete."""
+@torch.no_grad()
+def aligned(share, *truth):
+    """The mapped values moved to where the images show the buildings. The map and the images can lie some metres apart, so every
+    square is moved by up to three cells each way to where it agrees best with the model."""
+    (n, h, w), most = share.shape, 2 * SHIFT + 1
+    wide = [F.pad(v[:, None].float(), (SHIFT,) * 4, 'replicate')[:, 0] for v in truth]
+    squares = lambda v, size: torch.fft.rfft2(v.unfold(1, size, SQUARE).unfold(2, size, SQUARE), s=(SQUARE + 14,) * 2)
+    fit = torch.fft.irfft2(squares(share.clamp(-4, 4), SQUARE).conj() * squares(wide[0] / 252, SQUARE + 2 * SHIFT),
+                           s=(SQUARE + 14,) * 2)[..., :most, :most] / SQUARE ** 2
+    move = torch.arange(most, device=share.device)
+    far = (move - SHIFT) ** 2
+    best = (fit - STAY * (far[:, None] + far)).flatten(-2).argmax(-1)                       # (n, rows, columns)
+    best = torch.stack([best // most, best % most], -1)
+    best = best.repeat_interleave(SQUARE, 1).repeat_interleave(SQUARE, 2)
+    at = torch.arange(n, device=share.device)[:, None, None]
+    row = torch.arange(h, device=share.device)[None, :, None] + best[..., 0]
+    column = torch.arange(w, device=share.device)[None, None] + best[..., 1]
+    return [v[at, row, column] for v in wide]
+
+
+def losses(share, height, true_share, true_height, known, doubt):
+    """Building share, overlap, and height where it is recorded. Empty land counts only where the map is complete, and
+    counts less, by `doubt`, where the model is sure of a building: the map may miss it."""
     t = true_share.float() / 252
     known = F.interpolate(known[:, None].float(), scale_factor=FINE)[:, 0]
-    w = known + (1 - known) * (t > 0)
+    w = ((known == 1) | (known == 0) & (t > 0)).float() * (1 - doubt * ((t == 0) & (share.detach() > 1.4)))
     cell = (F.binary_cross_entropy_with_logits(share, t, reduction='none') * w).sum() / w.sum().clamp(min=1)
     p, q = torch.sigmoid(share) * w, t * w
     overlap = 1 - (2 * (p * q).sum((1, 2)) + 30) / (p.sum((1, 2)) + q.sum((1, 2)) + 30)
     metres = (true_height.float() / 12) ** 2
-    w = (1 + metres / 12).clamp(max=6) * ((true_height > 0) & (t > 0.5))            # high buildings count more
+    w = (1 + metres / 10).clamp(max=10) * ((true_height > 0) & (t > 0.5) & (known < 2))     # high buildings count more
     high = (F.smooth_l1_loss(height, torch.log1p(metres), reduction='none', beta=0.3) * w).sum() / w.sum().clamp(min=1)
     return cell, overlap.mean(), high
 
@@ -150,17 +190,24 @@ def score(net, cities, device):
     out = {}
     for name, city in cities.items():
         share, height = predict(net, city, device)
-        true, known = city['share'] / 252.0, city['complete'].repeat(128, axis=0).repeat(128, axis=1)
+        true, known = city['share'] / 252.0, (city['known'] == 1).repeat(FINE, axis=0).repeat(FINE, axis=1)
         a, b = (true > 0.5) & known, (share > 0.5) & known
         blocks = [(v * known).reshape(128, 32, 128, 32).mean(axis=(1, 3)).ravel() for v in (true, share)]
-        r = dict(overlap=(a & b).sum() / max((a | b).sum(), 1), area=blocks[1].sum() / max(blocks[0].sum(), 1e-6),
-                 blocks=np.corrcoef(*blocks)[0, 1])
+        moved = aligned(torch.logit(torch.from_numpy(share).to(device).clamp(1e-3, 1 - 1e-3))[None],
+                        torch.from_numpy(city['share']).to(device)[None])[0][0].cpu().numpy()
+        c = (moved > 126) & known
+        r = dict(overlap=(a & b).sum() / max((a | b).sum(), 1), moved=(c & b).sum() / max((c | b).sum(), 1),
+                 right=(c & b).sum() / max(b.sum(), 1), found=(c & b).sum() / max(c.sum(), 1),
+                 area=blocks[1].sum() / max(blocks[0].sum(), 1e-6), blocks=np.corrcoef(*blocks)[0, 1])
         at = city['centre']
         ok = (at >= 2).all(axis=1) & (at < SIDE * FINE - 2).all(axis=1) & np.isfinite(city['recorded']) & (city['area'] > 80)
         if ok.sum() > 300:
             i, j = at[ok, 1].astype(int), at[ok, 0].astype(int)
             seen = ndimage.uniform_filter(height * share, 5)[i, j] / np.maximum(ndimage.uniform_filter(share, 5)[i, j], 0.05)
             real, area = city['recorded'][ok], city['area'][ok]
+            high = real > 40
+            if high.sum() > 20:
+                r['towers'] = [np.median(seen[high] / real[high]), int(high.sum())]
             for key, v in (('height', seen), ('wsf3d', city['wsf3d'][ok]), ('microsoft', city['microsoft'][ok])):
                 g = np.isfinite(v)
                 r[key] = [np.median(abs(v[g] - real[g])), (v[g] * area[g]).sum() / (real[g] * area[g]).sum(),
@@ -176,7 +223,8 @@ def main(folder, hours, target, start=None):
     if start:
         net.load_state_dict(torch.load(start, map_location=device)['ema'])
     mean.load_state_dict(net.state_dict())
-    step = torch.optim.AdamW(net.parameters(), lr=RATE, weight_decay=0.02)
+    step = torch.optim.AdamW(net.parameters(), lr=RATE, weight_decay=0.02, fused=device == 'cuda')
+    means, weights = ([v for v in m.state_dict().values() if v.dtype.is_floating_point] for m in (mean, net))
     scaler = torch.amp.GradScaler(device)
     begin, n, seen, last = time.time(), 0, np.zeros(3), time.time()
     print('%d cities to learn from, %d for the test' % (len(cities.paths), len(cities.test)), flush=True)
@@ -186,9 +234,14 @@ def main(folder, hours, target, start=None):
             break
         for g in step.param_groups:
             g['lr'] = RATE * min(1, n / 500) * (0.5 + 0.5 * math.cos(math.pi * done)) + 1e-6
+        x, usable = prepare(x, usable, sun, device)
+        x[:, :, :6] *= 1 + 0.04 * torch.randn(x.shape[:2] + (1, 1, 1), device=device)           # no two images are equally bright
         with torch.autocast(device, dtype=torch.float16):
-            a, b = net(*prepare(x, usable, sun, device))
-        parts = losses(a.float(), b.float(), *(torch.from_numpy(v).to(device) for v in (share, height, known)))
+            a, b = net(x, usable)
+        a, b, share, height, known = (a.float(), b.float()) + tuple(torch.from_numpy(v).to(device) for v in (share, height, known))
+        if start or done > 0.04:                        # the model must know buildings before it can place them
+            share, height = aligned(a.detach(), share, height)
+        parts = losses(a, b, share, height, known, 0.6 if start or done > 0.15 else 0.0)
         step.zero_grad(set_to_none=True)
         scaler.scale(parts[0] + 0.5 * parts[1] + 0.5 * parts[2]).backward()
         scaler.unscale_(step)
@@ -198,13 +251,11 @@ def main(folder, hours, target, start=None):
         n += 1
         seen += [p.item() for p in parts]
         with torch.no_grad():
-            keep = min(0.999, (n + 1) / (n + 50))
-            for p, q in zip(mean.state_dict().values(), net.state_dict().values()):
-                p.lerp_(q, 1 - keep) if p.dtype.is_floating_point else p.copy_(q)
+            torch._foreach_lerp_(means, weights, 1 - min(0.999, (n + 1) / (n + 50)))
         if n % 500 == 0:
             print('step %d: cells %.3f, overlap %.3f, height %.3f' % ((n,) + tuple(seen / 500)), flush=True)
             seen[:] = 0
-        if time.time() - last > 900:
+        if time.time() - last > 2400:
             last = time.time()
             torch.save({'ema': mean.state_dict(), 'it': n}, target)
             print(json.dumps(score(mean, cities.test, device)), flush=True)

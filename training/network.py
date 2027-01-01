@@ -33,7 +33,7 @@ class Net(nn.Module):
     """Every image is read alone first. The mean and the largest value over time then go through a U-shaped network, so the
     number and the order of the images do not matter."""
 
-    def __init__(self, width=(64, 128, 224, 320), first=32):
+    def __init__(self, width=(80, 160, 288, 416), first=32):
         super().__init__()
         a, b, c, d = width
         self.f0 = nn.Sequential(nn.Conv2d(8, first, 3, padding=1, bias=False), nn.BatchNorm2d(first), nn.ReLU(inplace=True))

@@ -194,13 +194,18 @@ class Grid(object):
         m = c1 > c0
         return who[0::2][m], r[0::2][m], c0[m], c1[m]
 
+    def cells(self, xy, ring_start, owner):
+        """Every cell whose centre lies inside each polygon: number of the polygon, and place in the flattened grid."""
+        o, r, c0, c1 = self.spans(xy, ring_start, owner)
+        n = c1 - c0
+        first = r * self.cols + c0 - np.r_[0, np.cumsum(n)[:-1]]
+        return np.repeat(o, n), np.repeat(first, n) + np.arange(n.sum())
+
     def cover(self, xy, ring_start, owner):
         """Cells whose centre lies inside any of the polygons."""
-        _, r, c0, c1 = self.spans(xy, ring_start, owner)
-        change = np.zeros((self.rows, self.cols + 1), dtype=np.int64)
-        np.add.at(change, (r, c0), 1)
-        np.add.at(change, (r, c1), -1)
-        return np.cumsum(change, axis=1)[:, :-1] > 0
+        out = np.zeros(self.rows * self.cols, dtype=bool)
+        out[self.cells(xy, ring_start, owner)[1]] = True
+        return out.reshape(self.shape)
 
 
 def choose_radius(study_km2):

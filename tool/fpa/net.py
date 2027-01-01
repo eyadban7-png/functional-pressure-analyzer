@@ -3,9 +3,10 @@
 Uses only `requests`, which ships with ArcGIS Pro. The Windows certificate store is loaded as well as
 certifi, so the tool also works behind office networks that inspect TLS traffic.
 """
+import functools
 import json
+import re
 import ssl
-import threading
 import time
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 
@@ -27,51 +28,90 @@ class TooLarge(RuntimeError):
     """The study area is too large for one run."""
 
 
+@functools.lru_cache(1)
+def _certificates():
+    """The certificates of certifi as bytes, which are read much faster than its text file."""
+    with open(requests.certs.where(), encoding='utf-8') as f:
+        found = re.findall('-----BEGIN CERTIFICATE-----.+?-----END CERTIFICATE-----', f.read(), re.S)
+    return b''.join(ssl.PEM_cert_to_DER_cert(c) for c in found)
+
+
+def _trust():
+    """The certificates that a server is checked against: those of Windows and those of certifi."""
+    context = ssl.create_default_context()
+    try:
+        context.load_verify_locations(cadata=_certificates())
+    except (ValueError, ssl.SSLError):
+        context.load_verify_locations(requests.certs.where())
+    return context
+
+
 class _SystemTrustAdapter(HTTPAdapter):
+    """Loads the certificates once. `requests` alone loads them for every connection, which takes ArcGIS Pro 3.0 a second."""
+
     def init_poolmanager(self, *args, **kwargs):
-        kwargs['ssl_context'] = ssl.create_default_context()
+        kwargs['ssl_context'] = _trust()
         return super().init_poolmanager(*args, **kwargs)
 
     def proxy_manager_for(self, *args, **kwargs):
-        kwargs['ssl_context'] = ssl.create_default_context()
+        kwargs['ssl_context'] = _trust()
         return super().proxy_manager_for(*args, **kwargs)
 
+    def cert_verify(self, conn, url, verify, cert):
+        super().cert_verify(conn, url, verify, cert)
+        if verify is True:                      # not when an office names a file of its own
+            conn.ca_certs = None
 
-_local = threading.local()
+
+FRESH = 60                       # seconds after which nobody knows whether an unused connection still stands
+_idle = {}                       # for every host the sessions that no thread uses now, and when they were used last
 
 
-def session():
-    """One session per thread."""
-    s = getattr(_local, 'session', None)
-    if s is None:
-        s = requests.Session()
-        s.headers['User-Agent'] = USER_AGENT
-        s.mount('https://', _SystemTrustAdapter(pool_connections=4, pool_maxsize=4))
-        _local.session = s
+def _session(idle):
+    """A session for one request. A new connection takes several trips to the server, so an open one is used again."""
+    try:
+        used, s = idle.pop()
+        if time.time() - used < FRESH:
+            return s
+    except IndexError:
+        pass
+    s = requests.Session()
+    s.headers['User-Agent'] = USER_AGENT
+    s.mount('https://', _SystemTrustAdapter(pool_connections=4, pool_maxsize=4))
     return s
 
 
 def _request(url, headers=None, attempts=4, body=None):
-    error = None
+    host, error = _host(url), None
+    idle = _idle.setdefault(host, [])
     for i in range(attempts):
+        s = _session(idle)
         try:
             if body is None:
-                r = session().get(url, headers=headers, timeout=TIMEOUT)
+                r = s.get(url, headers=headers, timeout=TIMEOUT)
             else:
-                r = session().post(url, json=body, timeout=TIMEOUT)
-            if r.status_code in RETRY_STATUS:
-                error = 'HTTP %d' % r.status_code
-            else:
-                r.raise_for_status()
-                return r
-        except requests.HTTPError as ex:
-            raise SourceUnavailable('%s refused the request (%s).' % (_host(url), ex.response.status_code))
+                r = s.post(url, json=body, timeout=TIMEOUT)
         except requests.RequestException as ex:
             error = type(ex).__name__
-            _local.session = None
+            s.close()
+            idle.clear()                        # the line may be broken for all of them
+        else:
+            idle.append((time.time(), s))
+            if r.status_code < 400:
+                return r
+            if r.status_code not in RETRY_STATUS:
+                raise SourceUnavailable('%s refused the request (%s).' % (host, r.status_code))
+            error = 'HTTP %d' % r.status_code
         if i < attempts - 1:
             time.sleep(0.6 * 2 ** i)
-    raise SourceUnavailable('%s did not respond (%s).' % (_host(url), error))
+    raise SourceUnavailable('%s did not respond (%s).' % (host, error))
+
+
+def close():
+    """Close the connections that wait for another request."""
+    while _idle:
+        for _, s in _idle.popitem()[1]:
+            s.close()
 
 
 def _host(url):

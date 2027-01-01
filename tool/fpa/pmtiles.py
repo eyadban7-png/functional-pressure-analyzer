@@ -1,8 +1,7 @@
 """Read selected tiles from a remote PMTiles v3 archive.
 
-Overture publishes its buildings both as GeoParquet and as PMTiles. The GeoParquet files are compressed with
-ZSTD, which the Python that ships with ArcGIS Pro 3.0 cannot unpack. PMTiles uses gzip, so it opens in every
-ArcGIS Pro version without installing anything.
+Overture publishes its buildings both as GeoParquet, which the tool reads first (parquet.py), and as PMTiles, a copy for
+drawing maps with outlines that are cut at the edges of tiles. The second building map comes as PMTiles only.
 """
 import bisect
 import gzip

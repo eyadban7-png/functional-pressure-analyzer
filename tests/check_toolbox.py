@@ -7,6 +7,7 @@ Needs the Python of ArcGIS Pro and an internet connection. Without a number all 
 import os
 import sys
 import time
+from collections import Counter
 
 import arcpy
 
@@ -30,23 +31,51 @@ def downtown():
     return layer
 
 
+def scene(folder):
+    """The 3D city, put into a project the way ArcGIS Pro does it."""
+    empty = os.path.join(arcpy.GetInstallInfo()['InstallDir'], 'Resources', 'ArcToolBox', 'Services', 'routingservices', 'data',
+                         'Blank.aprx')
+    project = os.path.join(folder, 'check.aprx')
+    arcpy.mp.ArcGISProject(empty).saveACopy(project)
+    project = arcpy.mp.ArcGISProject(project)
+    project.importDocument(os.path.join(folder, 'City in 3D.mapx'))
+    KEPT.append(project)
+    return next(m for m in project.listMaps() if m.name.startswith('City in 3D'))
+
+
+KEPT = []                           # projects whose maps are looked at
+
+
 def run(folder, field=None, **options):
     started = time.time()
     result = arcpy.fpa.AnalyzeFunctionalPressure(downtown(), field, folder=folder, open_report=False, **options)
+    text = result.getMessages()                                 # every other tool writes over arcpy.GetMessages()
     buildings, zones, heat, report = (result.getOutput(i) for i in range(4))
     gdb = os.path.dirname(buildings)
     uses = {r[0]: r[1] for r in arcpy.da.SearchCursor(os.path.join(gdb, 'Use_Summary'), ['USE', 'JOBS'])}
-    rows = [r for r in arcpy.da.SearchCursor(buildings, ['USE', 'HEIGHT_M', 'FLOORS', 'JOBS', 'HEIGHT_FROM', 'SHAPE_FROM'])]
+    rows = [r for r in arcpy.da.SearchCursor(buildings, ['USE', 'HEIGHT_M', 'FLOORS', 'JOBS', 'HEIGHT_FROM', 'SHAPE_FROM',
+                                                         'AREA_M2', 'BUILDING_ID'])]
     found = [r for r in arcpy.da.SearchCursor(zones, ['ZONE_CLASS', 'JOBS', 'AREA_HA'])]
     jobs = sum(r[3] for r in rows)
     assert os.path.getsize(report) > 100000 and arcpy.Exists(heat)
     shown = arcpy.mp.LayerFile(os.path.join(os.path.dirname(gdb), 'Functional Pressure.lyrx')).listLayers()
     assert len(shown) > 5 and not any(l.isBroken for l in shown), 'a layer has lost its data'
+    city = scene(os.path.dirname(gdb))
+    assert city.mapType == 'SCENE' and len(city.listLayers()) == 3 and not city.listBrokenDataSources(), 'the scene is broken'
     assert abs(sum(uses.values()) - jobs) < 1, 'the table of uses and the buildings differ'
-    assert all(r[0] and r[1] > 0 and r[2] >= 1 and r[3] >= 0 and r[4] and r[5] for r in rows), 'a building is not complete'
-    print('%s %s: %d jobs in %d buildings, %d zones, %.0f s' % (field, sorted(options), jobs, len(rows), len(found),
-                                                               time.time() - started))
+    assert all(r[0] and r[1] > 0 and r[2] >= 1 and r[3] >= 0 and r[4] and r[5] and r[6] > 0 and r[7] for r in rows), \
+        'a building is not complete'
+    assert any(r[3] == 0 for r in rows), 'the buildings without jobs are missing'
+    problems = arcpy.management.CheckGeometry(buildings, arcpy.CreateUniqueName('problems', 'memory'), 'ESRI')[0]
+    assert arcpy.management.GetCount(problems)[0] == '0', 'an outline crosses itself'
+    assert 'cannot be' not in text and 'Newest image' in text or 'buildings' in options, text       # every source was read
+    print('%s %s: %d jobs in %d of %d buildings, %d zones, %.0f s' % (
+        field, sorted(options), jobs, sum(r[3] > 0 for r in rows), len(rows), len(found), time.time() - started), flush=True)
+    LAST.update(buildings=buildings, rows=rows, text=text)
     return jobs, found, uses
+
+
+LAST = {}                           # the buildings of the run before
 
 
 def case1(folder):
@@ -80,13 +109,41 @@ def case4(folder):
     print('   offices %d -> %d, shops %d -> %d' % (before[office], after[office], before[shops], after[shops]))
     # Buildings that stand on the land of a shop and of an office change a little: their edge on the street is shared.
     assert after[office] < 0.7 * before[office] and abs(after[shops] - before[shops]) < 0.005 * before[shops]
-    assert 'NOT A NAME' in arcpy.GetMessages()
+    assert 'NOT A NAME' in LAST['text']
+
+
+def case5(folder):
+    """A buildings layer with heights is used as it is. Here it is the result of a first run, so the estimate stays."""
+    jobs, _, _ = run(folder, 'LANDUSE')
+    first = LAST['rows']
+    again, _, _ = run(folder, 'LANDUSE', buildings=LAST['buildings'])
+    rows = LAST['rows']
+    assert 'Heights are read from the field "HEIGHT_M" (metres)' in LAST['text']
+    # A building at the edge of the city that was moved while it was drawn can now lie outside.
+    assert 0 <= len(first) - len(rows) <= 3 and {r[5] for r in rows} == {'Your building layer'}
+    assert {r[4] for r in rows} == {'Your buildings layer'} and abs(again - jobs) < 0.15 * jobs, (jobs, again)
+    assert not Counter(r[1] for r in rows) - Counter(r[1] for r in first)
+
+
+def case6(folder):
+    """A buildings layer without heights: the tool measures them. A field that is chosen by hand is read as told."""
+    run(folder, 'LANDUSE')
+    first = LAST['rows']
+    copy = arcpy.management.CopyFeatures(LAST['buildings'], os.path.join('memory', 'mine'))[0]
+    arcpy.management.AddField(copy, 'TOP', 'DOUBLE')
+    arcpy.management.CalculateField(copy, 'TOP', '!HEIGHT_M! / 0.3048')
+    arcpy.management.DeleteField(copy, ['HEIGHT_M', 'FLOORS', 'HEIGHT_FROM'])
+    run(folder, 'LANDUSE', buildings=copy)
+    assert 'It has no height field' in LAST['text'] and 0 <= len(first) - len(LAST['rows']) <= 3
+    assert sum(r[4] == 'Satellite image' for r in LAST['rows']) > 0.9 * len(first)
+    run(folder, 'LANDUSE', buildings=copy, height_field='TOP', height_unit='Feet')
+    assert abs(sum(r[1] for r in LAST['rows']) - sum(r[1] for r in first)) < 0.002 * sum(r[1] for r in first)
 
 
 if __name__ == '__main__':
     os.makedirs(sys.argv[1], exist_ok=True)         # the form, too, only accepts a folder that exists
     arcpy.ImportToolbox(TOOL_FILE)
-    picked = sys.argv[2:] or ['1', '2', '3', '4']
+    picked = sys.argv[2:] or list('123456')
     for number in picked:
         globals()['case' + number](sys.argv[1])
         print('case %s passed' % number)

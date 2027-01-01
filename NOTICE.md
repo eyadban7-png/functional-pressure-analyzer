@@ -9,17 +9,18 @@
 | Data | Licence | What it asks of you |
 | --- | --- | --- |
 | Buildings from [Overture Maps Foundation](https://docs.overturemaps.org/attribution/), which include OpenStreetMap data | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | Give credit. If you publish a data set made from it, such as the `Buildings` layer, publish it under ODbL too. |
+| Outlines from [Google Open Buildings](https://sites.research.google/gr/open-buildings/) and [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), [joined by VIDA](https://source.coop/vida/google-microsoft-osm-open-buildings) for Source Cooperative. The tool uses them where the first map has nothing. | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | Give credit, as above. |
 | [Copernicus Sentinel-2](https://sentinels.copernicus.eu/web/sentinel/terms-conditions) images, read from the open archive on Amazon Web Services, or from the one of Microsoft when the first does not answer | Free and open | Give credit. |
 
 Credit line for a map or report:
 
-> Buildings: © OpenStreetMap contributors, Overture Maps Foundation. Contains modified Copernicus Sentinel data [year of the images]. Jobs are estimates.
+> Buildings: © OpenStreetMap contributors, Overture Maps Foundation, Google, Microsoft. Contains modified Copernicus Sentinel data [year of the images]. Jobs are estimates.
 
 This is a plain summary, not legal advice. Read the licences before you publish.
 
 ## Models inside the tool
 
-- The **building model** (`data/buildings.npz`) was trained for this tool with Sentinel-2 images and with outlines and heights from Overture Maps. Those outlines are under the ODbL 1.0 (© OpenStreetMap contributors, Overture Maps Foundation). As far as the ODbL applies to this file, the file is available under the ODbL 1.0.
+- The **building model** (`data/buildings.npz`) was trained for this tool with Sentinel-2 images, with outlines and heights from Overture Maps, and with outlines from Google and Microsoft where Overture Maps has none. Those outlines are under the ODbL 1.0 (© OpenStreetMap contributors, Overture Maps Foundation, Google, Microsoft). As far as the ODbL applies to this file, the file is available under the ODbL 1.0.
 - The **word model** (`data/words.npz`) was trained for this tool with names from the OpenStreetMap iD tagging schema (ISC licence), names from Wikidata (CC0), and a list of planning words written for this tool. The names in `data/names.txt` come from that list, which also holds names met in public land use layers, from the lists used in the tests, and from the same two open sources.
 
 ## Sample data
