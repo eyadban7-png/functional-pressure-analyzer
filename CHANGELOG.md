@@ -1,5 +1,10 @@
 # Changes
 
+## 2.0.1 · 1 January 2027
+
+- The tool keeps its speed when other windows cover ArcGIS Pro. Until now Windows could move it to the slow cores of the processor. San Francisco took 26 minutes that way, and now takes 14.
+- A layer in the memory of ArcGIS with shapes that have no area can no longer close ArcGIS Pro while the tool reads it.
+
 ## 2.0.0 · 1 January 2027
 
 This version draws the whole city.

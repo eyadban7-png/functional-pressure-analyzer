@@ -10,7 +10,7 @@ from collections import Counter, OrderedDict
 import arcpy
 import numpy as np
 
-from . import __version__, city, classify, draw, gis, inputs, layers, model, net, report, sentinel
+from . import __version__, city, classify, draw, gis, inputs, layers, model, net, report, sentinel, windows
 from .shapes import rings_to_wkb
 
 STEPS = (5, 13, 40, 18, 7, 6, 11)           # share of the progress bar for each step
@@ -81,7 +81,7 @@ def run(s, say, step):
     started, made = time.time(), []
     try:
         # A harmless notice from a Python library would make ArcGIS Pro report the whole run as failed.
-        with arcpy.EnvManager(**NEUTRAL), warnings.catch_warnings():
+        with windows.full_speed(), arcpy.EnvManager(**NEUTRAL), warnings.catch_warnings():
             warnings.simplefilter('ignore')
             result = _run(s, say, step, made)
         result['seconds'] = time.time() - started

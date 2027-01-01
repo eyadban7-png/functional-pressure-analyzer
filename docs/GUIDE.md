@@ -28,8 +28,8 @@ Choose it under **Buildings layer, if you have one**. The tool then uses your ou
 
 | Layer | Pieces of land | Buildings drawn | Time |
 | --- | ---: | ---: | ---: |
-| San Francisco (sample) | 154,475 | 161,625 | 13 minutes |
-| Washington DC | 132,202 | 163,667 | 14 minutes |
+| San Francisco (sample) | 154,475 | 161,625 | 14 minutes |
+| Washington DC | 132,202 | 163,667 | 18 minutes |
 
 Measured on one laptop with an NVIDIA graphics card and good internet. Most of the time goes into looking at the satellite images and drawing the buildings. The tool uses the graphics card of your computer when it has one, and nothing has to be installed for that. Without one it takes longer.
 

@@ -4,7 +4,7 @@ A tool for ArcGIS Pro. You give it one land use layer. It draws every building o
 
 ![Job heat map and pressure zones of San Francisco](docs/images/result_map.png)
 
-**Version 2.0.0.** [Download the tool with the San Francisco sample](https://eyadban7-png.github.io/functional-pressure-analyzer/). Free to use when you name the author. Selling it or publishing it again needs permission: see the [licence](LICENSE.md).
+**Version 2.0.1.** [Download the tool with the San Francisco sample](https://eyadban7-png.github.io/functional-pressure-analyzer/). Free to use when you name the author. Selling it or publishing it again needs permission: see the [licence](LICENSE.md).
 
 Made by **Eyad Bandar Alsulami** · إياد بندر السلمي · [LinkedIn](https://www.linkedin.com/in/eyad-alsulami-782717363)
 
@@ -39,7 +39,7 @@ A short report opens at the end.
 4. Choose your land use layer.
 5. Press **Run**.
 
-To try it first, add `Sample data/San Francisco land use.lyrx` to your map. The whole city takes about 13 minutes. The [guide](docs/GUIDE.md) shows every step.
+To try it first, add `Sample data/San Francisco land use.lyrx` to your map. The whole city takes about 14 minutes. The [guide](docs/GUIDE.md) shows every step.
 
 ## It stays up to date
 

@@ -73,7 +73,7 @@ def test_holes_parts_and_missing_shapes(options):
     assert text == ['Commercial'] * 2 and len(use) == 2
 
 
-def test_damaged_outlines():
+def test_damaged_outlines(monkeypatch):
     """Outlines that run the wrong way round are read, and land without an area is passed over without a fault."""
     square = np.array([[0, 0], [40, 0], [40, 30], [0, 30]], dtype=float)
     hole = np.array([[10, 10], [10, 20], [20, 20], [20, 10]], dtype=float)
@@ -94,6 +94,17 @@ def test_damaged_outlines():
         'whole': 1200, 'turned': 1200, 'three': 3500, 'last': 1200, 'as large': 1200, 'as large, elsewhere': 1200,
         'same place, other use': 1200, 'end': 1200}
     assert oid.tolist() == [1, 2, 5, 7, 8, 9, 10, 12]
+    # A line that comes after another shape stops ArcGIS itself in about every third reading, so the text of each shape is read alone.
+    cursor, seen = arcpy.da.SearchCursor, []
+
+    def alone(table, fields, where=None, **view):
+        if 'SHAPE@JSON' in fields:
+            seen.append(sum(1 for _ in cursor(table, ['OID@'], where)))
+        return cursor(table, fields, where, **view)
+    monkeypatch.setattr(arcpy.da, 'SearchCursor', alone)
+    for _ in range(5):
+        assert read(path)[0].tolist() == oid.tolist()
+    assert len(seen) >= 5 and set(seen) == {1}
 
 
 def test_a_fault_leaves_no_results_behind(tmp_path, monkeypatch):

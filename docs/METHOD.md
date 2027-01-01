@@ -1,6 +1,6 @@
 # How it works
 
-Version 2.0.0. The figures below can be changed in the files of the folder `data`.
+Version 2.0.1. The figures below can be changed in the files of the folder `data`.
 
 ## The steps
 

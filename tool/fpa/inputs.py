@@ -174,7 +174,7 @@ def _read(layer, fields, sr, transform, progress, use):
             area.append(abs(row[2]))
             value.append(use(row[4:]))
     if doubt:
-        real = _with_area(layer, [oid[i] for i in doubt], view)
+        real = _with_area(layer, [oid[i] for i in doubt], view, lambda: progress(1.0))
         flat = {i for i in doubt if oid[i] not in real}
         oid, value, shapes, area = ([v for i, v in enumerate(column) if i not in flat] for column in (oid, value, shapes, area))
     polygons = Polygons.from_wkb(shapes)
@@ -191,25 +191,33 @@ def _read(layer, fields, sr, transform, progress, use):
     return oid, value, polygons
 
 
-def _rows_again(layer, oids, view, what='SHAPE@', many=500):
+def _rows_again(layer, oids, view, many=500):
     """The id and the shape of these rows. No others are touched, since a damaged shape can stop ArcGIS Pro itself here."""
     name = arcpy.AddFieldDelimiters(layer, arcpy.Describe(layer).OIDFieldName)
     for i in range(0, len(oids), many):
         where = '%s IN (%s)' % (name, ', '.join(str(k) for k in oids[i:i + many]))
-        with arcpy.da.SearchCursor(layer, ['OID@', what], where, **view) as rows:
+        with arcpy.da.SearchCursor(layer, ['OID@', 'SHAPE@'], where, **view) as rows:
             for row in rows:
                 yield row
 
 
-def _with_area(layer, oids, view):
-    """The ids of those rows that are more than a line. Only the text of a shape is safe to read for all of them: for a line ArcGIS
-    gives its corners as they are, or raises an error."""
-    try:
-        found = {k: json.loads(text) for k, text in _rows_again(layer, oids, view, 'SHAPE@JSON')}
-    except RuntimeError:
-        half = len(oids) // 2
-        return _with_area(layer, oids[:half], view) | _with_area(layer, oids[half:], view) if half else set()
-    return {k for k, shape in found.items() if 'curveRings' in shape or abs(_ring_area(shape)) > 1e-4}
+def _with_area(layer, oids, view, alive):
+    """The ids of those rows that are more than a line. Only the text of a shape is safe to read for them: for a line ArcGIS gives its
+    corners as they are, or raises an error. Every row gets a cursor of its own, since in a layer in the memory of ArcGIS a line
+    that comes after another shape can stop ArcGIS Pro itself."""
+    name, real = arcpy.AddFieldDelimiters(layer, arcpy.Describe(layer).OIDFieldName), set()
+    for i, oid in enumerate(oids):
+        if i % 500 == 0:
+            alive()
+        try:
+            with arcpy.da.SearchCursor(layer, ['SHAPE@JSON'], '%s = %d' % (name, oid), **view) as rows:
+                text = next(rows, (None,))[0]
+        except RuntimeError:
+            continue
+        shape = json.loads(text) if text else {'rings': []}
+        if 'curveRings' in shape or abs(_ring_area(shape)) > 1e-4:
+            real.add(oid)
+    return real
 
 
 def _ring_area(shape):

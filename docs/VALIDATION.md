@@ -1,6 +1,6 @@
 # How it was tested
 
-The runs were made in December 2026 and on 1 January 2027 with version 2.0.0, ArcGIS Pro 3.0 and the settings the tool starts with. Where a figure comes from version 1, the text says so.
+The runs were made in December 2026 and on 1 January 2027 with version 2.0.0, ArcGIS Pro 3.0 and the settings the tool starts with. Version 2.0.1 gives the same results. It is faster behind other windows and safer with damaged outlines, see the [changes](../CHANGELOG.md). Where a figure comes from version 1, the text says so.
 
 ## 1. Outlines of the buildings
 

@@ -18,6 +18,7 @@ for _name in [m for m in sys.modules if m == 'fpa' or m.startswith('fpa.')]:
 
 from fpa import __version__, classify, inputs, run  # noqa: E402
 from fpa.net import SourceUnavailable  # noqa: E402
+from fpa.report import percent, rounded  # noqa: E402
 
 OPTIONS = 'Options (you can skip these)'
 HEIGHTS = 'Heights in your buildings layer (found for you)'
@@ -244,7 +245,6 @@ def _stage(messages, n, text):
 
 
 def _summary(messages, r):
-    from fpa.report import percent, rounded
     main = [z for z in r['zones'] if z['kind'] == 'Primary']
     took = r['seconds']
     messages.addMessage('\nDone in %s.' % ('%d seconds' % round(took) if took < 100 else '%d minutes' % round(took / 60)))
